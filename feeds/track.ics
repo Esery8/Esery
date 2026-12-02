@@ -1,0 +1,646 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Track · XC & Time Trials
+NAME:JR27 · Track · XC & Time Trials
+X-WR-CALDESC:Distance meets · cross country · time trials. Running events
+  in Japan during 2027 compiled from RUNNET · Sports Entry · e-moshicom 
+ · LAWSON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026
+ .
+DESCRIPTION:Distance meets · cross country · time trials. Running events 
+ in Japan during 2027 compiled from RUNNET · Sports Entry · e-moshicom ·
+  LAWSON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#4A6FD0
+X-APPLE-CALENDAR-COLOR:#4A6FD0
+BEGIN:VEVENT
+UID:jr27-eebec26d8d1b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:TRACK · 2027 TWOLAPSファン感謝祭 · Tokyo
+LOCATION:明治京橋ビル\, 東京都中央区
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 10 Jan 2027 · Tokyo · 東京都中央区\n\nEvents: ファン
+ 感早割りチケット（1500円引き） · ファン感早割りチケ
+ ット（800円引き） · ファン感謝祭参加チケット · ファ
+ ン感学割チケット(中学生〜大学生) · ファン感学割チ
+ ケット(小学生以下)\nStart: check-in from 09:30\nVenue: 明治京
+ 橋ビル\nEntry: 1 Oct 2026 – 4 Jan 2027 · open\nFee: ¥1\,500–¥5\,
+ 000\nOrganiser: TWOLAPS TC\nAbout: TWOLAPSファンの皆さまに感謝
+ を込めて、年に1回のファンミーティングイベントを開
+ 催いたします！2027 TWOLAPS ファン感謝祭！ いつも温かい
+ 応援、本当にありがとうございます！ 日頃の感謝を込
+ めて、今年も「ファン感謝祭」を開催い…\n\nEntry (e-mosh
+ icom): https://moshicom.com/153927\n\nSources: e-moshicom · checked 2 Dec
+  2026
+URL:https://moshicom.com/153927
+CATEGORIES:Track\, XC & Time Trials,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a498b93a6ea1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:TRACK · オトナのタイムトライアル @駒沢競技場 · T
+ okyo
+LOCATION:駒沢オリンピック公園総合運動場陸上競技場\, 東
+ 京都世田谷区
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 10 Jan 2027 · Tokyo · 東京都世田谷区\n\nEvents: 未就
+ 学児400m · キッズ800m(小学生以下） · 1500m(一般・中学生
+ 以上) · 5000m(一般・中学生以上) · 5000m Braking15 (min.) · 15
+ 00m&5000m おか割ミックスミックス · 5000m おか割ダブル ·
+  5000m おか割トリプル\nStart: check-in from 10:00\nVenue: 駒沢オ
+ リンピック公園総合運動場陸上競技場\nEntry: 4 Nov 2026 –
+  4 Jan 2027 · open\nFee: ¥1\,000–¥4\,000\nOrganiser: 一般社団法
+ 人OTT\nAbout: はじめての人も、走るのが大好きなランナ
+ ーも、ボランティアもみんなでトラックレースを楽し
+ めるOTTこと「オトナのタイムトライアル」。お気軽に
+ ご参加ください！■概要 開催日時：2027年1月10日(日曜
+ 日) ・当日の流れは、未就学児400m→…\n\nOfficial: https://o
+ tona-tt.com/\nEntry (e-moshicom): https://moshicom.com/156548\n\nSources: 
+ e-moshicom · checked 2 Dec 2026
+URL:https://otona-tt.com/
+CATEGORIES:Track\, XC & Time Trials,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-893e6c270101@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:XC · 第74回信太山クロスカントリー大会in大阪和泉
+  · Osaka
+LOCATION:信太山演習場内\, 大阪府和泉市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 10 Jan 2027 · Osaka · 大阪府和泉市\n\nDistances: 20 km ·
+  10 km · 5 km · 3 km\nEvents: 20km · 10km · 5km · 3km（小学生） 
+ · 3km（中学生） · 3km（15歳以上） · 3km（ファンラン）\
+ nStart: 11:40 20km · 13:00 10km · 11:30 5km · 10:55 3km（小学生 · 
+ 10:15 3km（中学生 …\nVenue: 信太山演習場内\nEntry: 1 Aug – 
+ 31 Oct 2026 · closed\nFee: 20km6000円 10km5000円 5km4000円 3km一般30
+ 00円（割引時2500円） 小中学生1000円（割引時500円） フ
+ ァンラン1組3500円\nTime limits: 20km 2時間30分（関門あり） 
+ · 10km 1時間10分 · 5km 40分 · 3km（小学生） 30分 · 3km（中
+ 学生） 30分\nOrganiser: 信太山クロスカントリー大会実行
+ 委員会\nLast edition: 1538人\nAbout: 信太山クロスカントリー
+ 大会in大阪和泉は、通常立ち入りできない信太山演習場
+ を特別に大会会場として、未舗装のフィールドを走破
+ できるのが醍醐味です。20km・10km・5km・3kmの各コースと
+ も自然の地形を最大限に利用し、コースの半分以上に
+ …\n\nOfficial: https://www.city.osaka-izumi.lg.jp/kakukano/syougaibu/spo
+ rtssinkou/osirase/kurosukantori_taikai/23515.html\nEntry (RUNNET): https:/
+ /runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=394774&d
+ iv=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.osaka-izumi.lg.jp/kakukano/syougaibu/sportssinkou/osir
+ ase/kurosukantori_taikai/23515.html
+CATEGORIES:Track\, XC & Time Trials,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-78e79190166f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:TRACK · 第5回KeisoProject〜繋走 · Shizuoka
+LOCATION:静岡県裾野市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nMon 11 Jan 2027 · Shizuoka · 静岡県裾野市\n\nEvents: 400m(小
+ 学生3年生以下) · 1000m(一般） · 1000m(高校生以下） · 福
+ 男1000m · 福女1000m · 3000m(一般） · 3000m(高校生以下）\nSt
+ art: check-in from 08:00\nEntry: 23 Nov – 11 Dec 2026 · open\nFee: ¥50
+ 0–¥2\,000\nOrganiser: Keiso project\nAbout: 静岡県で開催してい
+ る非公認の記録会です。 静岡県で活躍している市民ラ
+ ンナーや現役の箱根ランナー、実業団選手がランナー
+ 皆さんの自己ベスト更新をサポートします。 新年一発
+ 目の記録会は是非KeisoProjectで！！第５回 KeisoProj…\n\nEnt
+ ry (e-moshicom): https://moshicom.com/158300\n\nSources: e-moshicom · che
+ cked 2 Dec 2026
+URL:https://moshicom.com/158300
+CATEGORIES:Track\, XC & Time Trials,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3dcad4775f06@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRACK · 【第115回】MxKディスタンストライアルin駒
+ 沢<非公認大会> · Tokyo
+LOCATION:駒沢オリンピック公園総合運動場陸上競技場\, 東
+ 京都世田谷区
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSat 23 Jan 2027 · Tokyo · 東京都世田谷区\n\nEvents: 5000m（
+ 社会人） · 5000m（学生） · 3000m（社会人） · 3000m（学
+ 生） · 1500m（社会人） · 1500m（学生） · 5000m+1500m（社
+ 会人） · 5000m+1500m（学生） · 3000m+1500m（社会人） · 3000
+ m+1500m（学生）\nStart: check-in from 08:30\nVenue: 駒沢オリンピ
+ ック公園総合運動場陸上競技場\nEntry: 22 Nov 2026 – 13 Jan 
+ 2027 · open\nFee: ¥1\,650–¥5\,500\nOrganiser: Team MxK\nAbout: 駒沢
+ 陸上競技場にて非公認の大会として開催します！目標
+ タイム別にペースメーカーをご用意するので、自己ベ
+ スト更新を目指すのに最適です！陸連登録やシューズ
+ の厚さ制限（20mm以下）などはなく、氏名等入りのゼッ
+ ケンおよびチップ計測となります。第1…\n\nOfficial: http:
+ //team-mk.net/mkdc/\nEntry (e-moshicom): https://moshicom.com/158715\n\nSo
+ urces: e-moshicom · checked 2 Dec 2026
+URL:http://team-mk.net/mkdc/
+CATEGORIES:Track\, XC & Time Trials,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-954b8b858980@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:TRACK · 第15回かごしま長距離オープン記録会in鹿児
+ 島市 · Kagoshima
+LOCATION:鹿児島県立鴨池補助競技場
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 24 Jan 2027 · Kagoshima · 鹿児島県鹿児島市\n\nEvents: 
+ 親子ラン２名（親１子１） · 親子ラン３名（親１子２
+ ） · 小学生 · 中・高校生 · 【アーリー】大人 · 【ノ
+ ーマル】大人 · 【レイト】大人\nStart: check-in from 09:30\nV
+ enue: 鹿児島県立鴨池補助競技場\nEntry: 13 May 2026 – 17 Jan 
+ 2027 · open\nFee: ¥1\,000–¥3\,000\nOrganiser: フィジカルファ
+ クトリー\nAbout: 鹿児島県の方はもちろん、他府県の方
+ もどなたでも参加できるトラックでのオープン記録会
+ です。 中学生以上の方は、料金変わらず複数種目エン
+ トリーできますので、マラソンや大会の練習試合の場
+ として、ぜひチャレンジしてみてください。 ■大会概
+ 要 開催…\n\nEntry (e-moshicom): https://moshicom.com/146736\n\nSource
+ s: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/146736
+CATEGORIES:Track\, XC & Time Trials,Kyushu & Okinawa,Kagoshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-44564d3b3e91@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:XC · 第54回 畝傍山一円クロスカントリー · Nara
+LOCATION:橿原運動公園 管理事務所付近\, 奈良県橿原市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 24 Jan 2027 · Nara · 奈良県橿原市\n\nDistances: 11.4 km 
+ · 2.5 km\nEvents: 11.4km · 2.5km · のんびりの部（2.5km）\nStart
+ : 10:30 11.4km · 10:10 2.5km · 10:00 のんびりの部（2.5km\nVenue: 
+ 橿原運動公園 管理事務所付近\nEntry: 31 Oct – 11 Dec 2026 ·
+  open\nFee: 一般3\,000円 高校生・市外在住小・中学生1\,000
+ 円 市内在住小・中学生・のんびりの部無料\nCapacity: 1500
+ 人程度\nOrganiser: （公社）橿原市スポーツ協会\nLast editio
+ n: 647人\nAbout: 橿原運動公園を大会会場として、大和三
+ 山の一つである、畝傍山をバックに、一円を走破でき
+ る大会です。2.5kmは「誰でも気軽に参加できる」コース
+ で、家族や友達と楽しみならがら走っていただけます
+ 。 11.4kmは、畝傍山、橿原神宮を舞台にした…\n\nEntry (RU
+ NNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?r
+ aceId=398335&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398335&div=1
+CATEGORIES:Track\, XC & Time Trials,Kansai,Nara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-00a1d52ecbc4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:XC · BIWAKOクロカン2027(第38回全日本びわ湖クロスカ
+ ントリー大会/第12回全国U17/U16/U15クロスカントリー大会
+ ) · Shiga
+LOCATION:滋賀県希望が丘文化公園・クロスカントリーコー
+ ス
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 31 Jan 2027 · Shiga · 滋賀県野洲市\n\nDistances: 8 km · 
+ 6 km · 5 km · 4 km · 3 km · 2 km\nEvents: ミックスリレー8km · 
+ 陸連登録者男子8km · 一般男子A8km/B4km · 陸連登録者女子
+ 6km · 陸連登録者U-20男子5km · 陸連登録者U-20女子4km · 一
+ 般女子4km · 中学生2km · 小学生1km · 全国U17/U16/U15クロカ
+ ン3km・2km・1.5km\nStart: 12:00 ミックスリレー8km · 12:55 陸
+ 連登録者男子8km · 13:30 一般男子A8km/B4km · 12:57 陸連登録
+ 者女子6km · 12:30 陸連登録者U-20男子5km …\nVenue: 滋賀県
+ 希望が丘文化公園・クロスカントリーコース\nEntry: 1 Nov
+  2026 – 4 Jan 2027 · open\nFee: 18歳以上4\,500円 高校生4\,000円
+  中学生3\,000円 小学生2\,500円 ミックスリレー1チーム6\,5
+ 00円 全国U17/U16/U15クロカン4\,000円\nTime limits: ミックスリ
+ レー8km なし · 陸連登録者男子8km なし · 一般男子A8km/B4
+ km なし · 陸連登録者女子6km なし · 陸連登録者U-20男子5
+ km なし\nOrganiser: 【全日本びわ湖クロカン】＝近畿陸上
+ 競技協会、滋賀県、滋賀県教育委員会、（公財）滋賀
+ 県希望が丘文化公園、京都新聞／【全国U17/U16/U1…\nLast 
+ edition: 1\,209人\nNotes: JAAF calendar\nAbout: BIWAKOクロカン2027は
+ 「第38回全日本びわ湖クロスカントリー大会」と「第12
+ 回全国U17/U16/U15クロスカントリー大会」を総称した大会
+ です。全面天然芝である全国有数のクロスカントリー
+ コースを駆け抜けてください！\n\nOfficial: https://kyoto-np.j
+ p/_KWKVdyA\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competi
+ tionDetailAction.do?raceId=399854&div=1\nJAAF · 第38回全日本びわ
+ 湖クロスカントリ…: https://www.jaaf.or.jp/competition/detail/209
+ 9/\nJAAF · 第12回全国U17/U16/U15…: https://www.jaaf.or.jp/competiti
+ on/detail/2098/\n\nSources: RUNNET · JAAF · checked 2 Dec 2026
+URL:https://kyoto-np.jp/_KWKVdyA
+CATEGORIES:Track\, XC & Time Trials,Kansai,Shiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cfa222ed7f0b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TRACK · 第2回チャレンジレーザーラン大会 · Saitama
+LOCATION:埼玉県朝霞市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 31 Jan 2027 · Saitama · 埼玉県朝霞市\n\nEvents: 小学３
+ ・４年男子 · 小学３・４年女子 · 小学５・６年男子 ·
+  小学５・６年女子 · 中学生男子 · 中学生女子 · 高校
+ 生男子 · 高校生女子 · 一般男子 · 一般女子\nStart: check
+ -in from 09:00\nEntry: 15 Oct – 20 Dec 2026 · open\nFee: ¥1\,000–¥3
+ \,000\nOrganiser: sai10164\nAbout: レーザーピストルによる射撃
+ （5発命中）と400m～600ｍのランニングを交互に行って順
+ 位を競う競技です。（略語：レーザーピストルによる
+ 射撃→射撃 ランニング→ラン） 【カテゴリー】 ◉エ
+ リート男女：（射撃＋ラン６００ｍ）×５回 ◉一般男
+ 女…\n\nEntry (e-moshicom): https://moshicom.com/153802\n\nSources: e-mo
+ shicom · checked 2 Dec 2026
+URL:https://moshicom.com/153802
+CATEGORIES:Track\, XC & Time Trials,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-62433b703014@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TRACK · サンスポ30&10K淀川記録会 · Osaka
+LOCATION:淀川河川公園 西中島地区（大阪・大阪市）\, 大
+ 阪府大阪市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 7 Feb 2027 · Osaka · 大阪府大阪市\n\nDistances: 30 km · 
+ 10 km\nEvents: 30km · 10km\nStart: 10:00 30km · 10:10 10km\nVenue: 淀
+ 川河川公園 西中島地区（大阪・大阪市）\nEntry: 20 Nov 202
+ 6 – 25 Jan 2027 · open\nFee: 30km5000円 10km3000円\nCapacity: 全種
+ 目合計500人\nTime limits: 30km 3時間30分 ※関門あり · 10km 1
+ 時間30分\nOrganiser: サンケイスポーツ\nAbout: フルマラソ
+ ンに挑戦するアナタへ！目標タイムに応じたペースラ
+ ンナー（3、3.5、4、4.5、5時間以内を想定）が理想の走
+ りをサポート。また5km毎の通過タイムを計測（記録証
+ も当日発行）し、次のステップへ導きます。\n\nEntry (RUN
+ NET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?ra
+ ceId=403974&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=403974&div=1
+CATEGORIES:Track\, XC & Time Trials,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-87fd8ac5fe99@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TRACK · 森永inゼリー エネルギーチャージゲームズ
+ 〜第9回トラック記録挑戦会 · Tokyo
+LOCATION:駒沢オリンピック公園総合運動場陸上競技場\, 東
+ 京都世田谷区
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 7 Feb 2027 · Tokyo · 東京都世田谷区\n\nEvents: 非公認
+ ・男子5000m · 非公認・女子5000m · 非公認・男子1500m · 
+ 非公認・女子1500m · 非公認・男子100m · 非公認・女子100
+ m · 非公認・キッズ男子800m(小学生) · 非公認・キッズ
+ 女子800m(小学生) · 非公認・キッズ男子300m(小学生) · 非
+ 公認・キッズ女子300m(小学生)\nStart: check-in from 09:00\nVenue
+ : 駒沢オリンピック公園総合運動場陸上競技場\nEntry: 12 
+ Nov 2026 – 18 Jan 2027 · open\nFee: ¥1\,000–¥2\,500\nOrganiser: 森
+ 永inゼリーECG実行委員会\nAbout: 駒沢オリンピック公園総
+ 合運動場陸上競技場にて、市民ランナーのための競技
+ 会を開催します！目標タイム別にペースメーカーを用
+ 意して、皆様の自己ベスト更新をサポートします！な
+ お、第9回大会では陸連公認&非公認大会として開催し、
+ 写真判定装置による計…\n\nOfficial: http://in-jelly-games.jp/\n
+ Entry (e-moshicom · 非公認の部): https://moshicom.com/158135\nEntry 
+ (e-moshicom · 陸連公認の部): https://moshicom.com/158136\n\nSources
+ : e-moshicom · checked 2 Dec 2026
+URL:http://in-jelly-games.jp/
+CATEGORIES:Track\, XC & Time Trials,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-64287f657764@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:XC · 第54回田尻クロスカントリー大会 · Miyagi
+LOCATION:大崎市田尻総合体育館\, 宮城県大崎市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 7 Feb 2027 · Miyagi · 宮城県大崎市\n\nDistances: 10 km ·
+  5 km · 3 km · 2.5 km\nEvents: ②10ｋｍ 一般 · ①10ｋｍ 高校
+ 生 · ③5ｋｍ 高校生 · ④5ｋｍ 一般 · ⑤3ｋｍ 壮年男
+ 子 · ⑥3ｋｍ 中学男子 · ⑦2.5ｋｍ 小学男子 · ⑧3ｋｍ 
+ 一般女子 · ⑨3ｋｍ 高校女子 · ⑩3ｋｍ 中学女子\nStart:
+  check-in from 08:30\nVenue: 大崎市田尻総合体育館\nEntry: 20 Nov
+  2026 – 6 Jan 2027 · open\nFee: ¥700–¥3\,500\nOrganiser: 田尻ク
+ ロスカントリー大会実行委員会\nAbout: 宮城県大崎市か
+ ら飛び交うマガンたちを眺めながら冬のレースを楽し
+ みましょう！ 東北では数少ない冬季開催のランニング
+ 大会「田尻クロスカントリー大会」。 練習の成果を試
+ したい方から、冬のレースに挑戦したい方まで皆さん
+ の参加をお待ちしています。…\n\nEntry (e-moshicom): https://
+ moshicom.com/155579\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/155579
+CATEGORIES:Track\, XC & Time Trials,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f33e643c1ba2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:XC · 千葉クロカンGP(クロカン+さとやまマラソン) 
+ · Chiba
+LOCATION:千葉市緑区土気町昭和の森公園内\, 千葉県千葉市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 14 Feb 2027 · Chiba · 千葉県千葉市\n\nDistances: 42.195 k
+ m · 30 km · 21.0975 km · 20 km · 10 km · 5 km\nEvents: フル · 30km
+  · ハーフ · フル・30km・ハーフ駅伝 · 10km・10km駅伝 · 5
+ km · 3km · 1.5km個人・ペア · 1.5kmファミリー · 1.5kmドッ
+ グRUNRUN\nStart: 09:00 フル · 09:03 30km · 09:00 ハーフ · 09:00 
+ フル・30km・ハーフ駅伝 · 13:30 10km・10km駅伝 …\nVenue: 千
+ 葉市緑区土気町昭和の森公園内\nEntry: 13 Oct 2026 – 27 Jan 
+ 2027 · open\nFee: 駅伝1人3000円（チーム登録料2000円）フル7
+ 000円 30km 6500円 ハーフ6000円 10km4500円(ペア5500円・駅伝1
+ チーム12000円) 5km3500円(ペア4500円) 3km3500円(ペア4500円) 1.5
+ km個人2500円(ペア3500円)1.5kmファミリー…\nCapacity: フル・
+ ハーフ駅伝20組 30km駅伝10組 フル150人 30km50人 ハーフ100
+ 人 10km200人(ペア20組) 10km駅伝10組 5km100人(ペア10組) 3km100
+ 人(ペア10組) 1.5km個人8…\nTime limits: フル 6時間 · 30km 4時
+ 間30分 · ハーフ 3時間 · フル・30km・ハーフ駅伝 フル5
+ 時間、30km4時間、ハーフ2時間30分 · 10km・10km駅伝 1時間3
+ 0分\nOrganiser: NPO法人日本アウトフィットネス協会\nLast ed
+ ition: 750人\nAbout: 観光庁によるマラソンコース100選に選
+ 定された昭和の森。国内最高の舞台のクロカンにはや
+ みつきランナーが集合。全国の中高生アスリートも集
+ まってきます。同時開催のさとやまマラソンは起伏の
+ あるサイクリングロードがコースです。記録狙いから
+ ゆったり…\n\nOfficial: https://earthrunclub.net/competition/20270214
+ _chibacrocan_09/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/c
+ ompetitionDetailAction.do?raceId=402173&div=1\nEntry (Sports Entry): https
+ ://www.sportsentry.ne.jp/event/t/107458\n\nSources: RUNNET · Sports Entry
+  · checked 2 Dec 2026
+URL:https://earthrunclub.net/competition/20270214_chibacrocan_09/
+CATEGORIES:Track\, XC & Time Trials,Kanto,Chiba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ff166bd4cf5b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:XC · 第54回鳴門クロスカントリー大会 · Tokushima
+LOCATION:鳴門ウチノ海総合公園\, 徳島県鳴門市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nTue 23 Feb 2027 · Tokushima · 徳島県鳴門市\n\nDistances: 10 k
+ m · 6 km · 4 km · 3 km · 2 km · 1.5 km\nEvents: 10km · 6km · 4km ·
+  3km · 2km · 1.5km\nStart: 13:00 10km · 12:20 6km · 11:50 4km · 10:00
+  3km · 10:50 2km …\nVenue: 鳴門ウチノ海総合公園\nEntry: 15 No
+ v 2026 – 25 Jan 2027 · open\nFee: 小・中学生1\,500円、高校生2
+ \,500円、一般3\,000円、親子ペア3\,000円 ※親子ペア部門
+ は3人以上で出場する場合、1名追加につき＋1\,000円\nCapa
+ city: 各部門50名程度\nTime limits: 10km 70分 · 6km なし · 4km 
+ なし · 3km なし · 2km なし\nOrganiser: 鳴門市・鳴門市教育
+ 委員会・鳴門市陸上競技協会\nLast edition: 298名\nAbout: 海
+ に面した公園で、のどかな景色を楽しみながら走れる
+ クロスカントリー大会。特に小学生は、学年別・男女
+ 別の部門設定で表彰も8位までと、入賞をめざして参加
+ する楽しみもあります。過去には、アトランタ五輪か
+ ら3大会連続出場した弘山晴美さんをはじめ有…\n\nOffici
+ al: https://www.city.naruto.lg.jp/docs/2025120400040/\nEntry (RUNNET): htt
+ ps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=4018
+ 38&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.naruto.lg.jp/docs/2025120400040/
+CATEGORIES:Track\, XC & Time Trials,Chugoku & Shikoku,Tokushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b7dc000fa5f9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:XC · 第28回高槻クロスカントリー · Osaka
+LOCATION:萩谷総合公園サッカー場周辺（3kmは多目的広場前
+ ）\, 大阪府高槻市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 14 Mar 2027 · Osaka · 大阪府高槻市\n\nDistances: 8 km · 
+ 3 km · 1.6 km · 1 km\nEvents: 8km · 3km · 1マイル（1.6km） · 1km
+  · ファミリー1km\nStart: 10:50 8km · 10:42 3km · 09:50 1マイル
+ （1.6km · 09:20 1km · 12:10 ファミリー1km\nVenue: 萩谷総合公
+ 園サッカー場周辺（3kmは多目的広場前）\nEntry: 3 Dec 2026 
+ – 22 Jan 2027 · opens 3 Dec 2026\nFee: 8km3500円（高校2700円） 3k
+ m2500円（高校1700円、中学1200円） 1km・1マイル1200円 ファ
+ ミリー1人1200円（5歳～高校1人700円）\nCapacity: 2000人（内
+ 、1マイル400人、1km400人、ファミリー650人）\nTime limits: 8
+ km 1時間30分、関門5.5km地点1時間 · 3km 30分\nOrganiser: 高槻
+ クロスカントリー大会実行委員会 共催／高槻市・高槻
+ 市教育委員会\nLast edition: 1\,485人\nAbout: 高低差60mの本格
+ ランナーコースや小学生限定コース、仲間やファミリ
+ ーで走るコースなど子供から大人まで対応した5つの豊
+ 富な種目を用意しています！ また、当日は様々な模擬
+ 店が出店します。大自然の中にある巨大な公園で走っ
+ て、食べて、遊んで、充実…\n\nOfficial: https://takatsukispk.
+ grupo.jp/crosscountry\nEntry (RUNNET): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=402153&div=1\n\nSources: RUNNET · c
+ hecked 2 Dec 2026
+URL:https://takatsukispk.grupo.jp/crosscountry
+CATEGORIES:Track\, XC & Time Trials,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c3f397507f85@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:XC · 平尾台クロスカントリー2027 · Fukuoka
+LOCATION:ソラランド平尾台（平尾台自然の郷）\, 福岡県北
+ 九州市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 21 Mar 2027 · Fukuoka · 福岡県北九州市\n\nDistances: 10 
+ km · 3 km · 1.6 km\nEvents: 1.6km（小学4～6年生） · 1.6km（小
+ 学1～3年生） · 10km（一般） · 3km（中学生） · 3km（一
+ 般）\nStart: 09:50 1.6km（小学4～6年生 · 09:52 1.6km（小学1～
+ 3年生 · 11:00 10km（一般 · 11:15 3km（中学生 · 11:20 3km（一
+ 般\nVenue: ソラランド平尾台（平尾台自然の郷）\nEntry: 4 
+ Dec 2026 – 24 Jan 2027 · opens 4 Dec 2026\nFee: 一般10km5000円（高
+ 校生2500円） 一般3km4000円（中高校生2000円）小学生1500円
+ \nCapacity: 10km一般男女合計800人（先着順） 3km・1.6km定員
+ なし\nTime limits: 10km（一般） 2時間 関門：中間地点（茶
+ ケ床）1時間 · 3km（中学生） 30分 · 3km（一般） 30分\nOrg
+ aniser: 平尾台クロスカントリー実行委員会\nLast edition: 84
+ 4人（2026大会）\nAbout: 日本三大カルストに数えられる平
+ 尾台（北九州国定公園）を、春の息吹を感じながら駆
+ け抜けよう！\n\nOfficial: https://www.city.kitakyushu.lg.jp/kokurami
+ nami/w3200189.html\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc
+ /competitionDetailAction.do?raceId=402234&div=1\n\nSources: RUNNET · chec
+ ked 2 Dec 2026
+URL:https://www.city.kitakyushu.lg.jp/kokuraminami/w3200189.html
+CATEGORIES:Track\, XC & Time Trials,Kyushu & Okinawa,Fukuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-960d27605d41@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:XC · 第41回日本大正村クロスカントリー · Gifu
+LOCATION:旧明智中学校南側 県道33号線上\, 岐阜県恵那市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 21 Mar 2027 · Gifu · 岐阜県恵那市\n\nDistances: 16.1 km 
+ · 9.7 km · 3.2 km\nEvents: 10マイル(約16km) · 6マイル(約9.6km) 
+ · 2マイル(約3.2km) · ジョギング・ウォーキング2マイル(
+ 約3.2km)\nStart: 10:15 10マイル(約16km · 10:30 6マイル(約9.6km 
+ · 10:45 2マイル(約3.2km · 10:48 ジョギング・ウォーキング
+ 2マイル(約3.2…\nVenue: 旧明智中学校南側 県道33号線上\nE
+ ntry: 1 Oct 2026 – 11 Jan 2027 · open\nFee: 4500円 高校以下1500円
+  ジョギング・ウォーキング1組3000円\nCapacity: 1800人\nTime 
+ limits: 10マイル(約16km) 2時間 · 6マイル(約9.6km) 1時間45分 
+ · 2マイル(約3.2km) 1時間30分 · ジョギング・ウォーキン
+ グ2マイル(約3.2km) 1時間30分\nOrganiser: 日本大正村クロス
+ カントリー実行委員会\nLast edition: 1612人\nAbout: 当大会の
+ 魅力は、なんといっても大正ロマン街を抜けると待ち
+ 受ける、 全コース舗装路ながらもクロスカントリーと
+ いう名に恥じない 最大標高差約190mのアップダウンしか
+ ない里山林間コースです。スリップ注意！すり減った
+ シューズはご遠慮ください。そ…\n\nEntry (RUNNET): https://r
+ unnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397773&div
+ =1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397773&div=1
+CATEGORIES:Track\, XC & Time Trials,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6cf502eff8f3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:XC · 茶の都いるま~ 第40回 彩の森クロスカントリ
+ ー · Saitama
+LOCATION:エミパーク彩の森入間\, 埼玉県入間市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 21 Mar 2027 · Saitama · 埼玉県入間市\n\nDistances: 8.2 km
+  · 6.2 km · 4.2 km · 2.2 km\nEvents: 第1レース（6.2km） · 第2
+ レース（4.2km） · 第3レース（4.2km） · 第4レース（2.2km
+ ） · 第5レース（2.2km） · 第6レース（6.2km） · 第7レー
+ ス（2.2km） · 第8レース（2.2km） · 第9レース（8.2km）\nSt
+ art: 09:30 第1レース（6.2km · 10:15 第2レース（4.2km · 10:30 
+ 第3レース（4.2km · 10:45 第4レース（2.2km · 10:50 第5レー
+ ス（2.2km …\nVenue: エミパーク彩の森入間\nEntry: 4 Dec 2026 
+ – 11 Jan 2027 · opens 4 Dec 2026\nFee: 一般・シニア3\,000円 高
+ 校生2\,000円 小中学生1\,500円\nOrganiser: 入間市、入間市ス
+ ポーツ協会\nLast edition: 641人（申込727人）\nAbout: 自然豊
+ かなエミパーク彩の森入間と、普段は立ち入ることの
+ できない入間基地内を繋ぐ、高低差の少ない緩やかな
+ コースです。ぜひ、ご家族、お仲間を誘ってご参加く
+ ださい。\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/com
+ petitionDetailAction.do?raceId=402418&div=1\n\nSources: RUNNET · checked 
+ 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=402418&div=1
+CATEGORIES:Track\, XC & Time Trials,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,439 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Elite & Championships
+NAME:JR27 · Elite & Championships
+X-WR-CALDESC:Hakone · national ekiden · MGC and JAAF road. Running events
+  in Japan during 2027 compiled from RUNNET · Sports Entry · e-moshicom 
+ · LAWSON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026
+ .
+DESCRIPTION:Hakone · national ekiden · MGC and JAAF road. Running events 
+ in Japan during 2027 compiled from RUNNET · Sports Entry · e-moshicom ·
+  LAWSON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#B8456F
+X-APPLE-CALENDAR-COLOR:#B8456F
+BEGIN:VEVENT
+UID:jr27-2a345ea8613b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:EKIDEN · 第71回全日本実業団対抗駅伝競走大会(ニュ
+ ーイヤー駅伝) · Gunma
+LOCATION:群馬県庁前（スタート・フィニッシュ）
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nFri 1 Jan 20
+ 27 · Gunma · 群馬県\n\nVenue: 群馬県庁前（スタート・フィ
+ ニッシュ）\nNotes: JAAF calendar\n\nOfficial: http://www.jita-trackfi
+ eld.jp/schedule/\nJAAF: https://www.jaaf.or.jp/competition/detail/2082/\n\
+ nSources: JAAF · checked 2 Dec 2026
+URL:http://www.jita-trackfield.jp/schedule/
+CATEGORIES:Elite & Championships,Kanto,Gunma
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fbac28f9fec6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY:EKIDEN · 第103回東京箱根間往復大学駅伝競走（箱根
+ 駅伝） · Tokyo
+LOCATION:読売新聞東京本社前（大手町）⇄ 箱根・芦ノ湖\,
+  東京都千代田区
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 2 – Su
+ n 3 Jan 2027 · Tokyo · 東京都・神奈川県\n\nDistances: 217.1 km 
+ · 109.6 km · 107.5 km\nEvents: 往路 1/2 107.5km（5区間） · 復路
+  1/3 109.6km（5区間）\nStart: 08:00\nVenue: 読売新聞東京本社
+ 前（大手町）⇄ 箱根・芦ノ湖\nOrganiser: 関東学生陸上競
+ 技連盟\nEnglish name: Hakone Ekiden\nNotes: University ekiden · specta
+ tor event\nAbout: 関東の大学20校と関東学生連合チームが東
+ 京・大手町〜箱根・芦ノ湖を2日間・10区間でつなぐ大
+ 学駅伝。\n\nOfficial: https://www.hakone-ekiden.jp/\n\nSources: Organi
+ ser · checked 2 Dec 2026
+URL:https://www.hakone-ekiden.jp/
+CATEGORIES:Elite & Championships,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ed3254a459c0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 皇后盃 第45回全国都道府県対抗女子駅伝競
+ 走大会 · Kyoto
+LOCATION:たけびしスタジアム京都（西京極陸上競技場）ス
+ タート・フィニッシュ\, 京都府京都市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 17 Jan 2
+ 027 · Kyoto · 京都府京都市\n\nVenue: たけびしスタジアム
+ 京都（西京極陸上競技場）スタート・フィニッシュ\nNot
+ es: JAAF calendar\n\nOfficial: https://www.womens-ekiden.jp/\nJAAF: https:
+ //www.jaaf.or.jp/competition/detail/2083/\n\nSources: JAAF · checked 2 De
+ c 2026
+URL:https://www.womens-ekiden.jp/
+CATEGORIES:Elite & Championships,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-51de8ce5e246@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:EKIDEN · 天皇盃 第32回全国都道府県対抗男子駅伝競
+ 走大会 · Hiroshima
+LOCATION:平和記念公園前（スタート・フィニッシュ）\, 広
+ 島県広島市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 24 Jan 2
+ 027 · Hiroshima · 広島県広島市\n\nVenue: 平和記念公園前（
+ スタート・フィニッシュ）\nNotes: JAAF calendar\n\nOfficial: ht
+ tps://www.hiroshima-ekiden.com/index.html\nJAAF: https://www.jaaf.or.jp/co
+ mpetition/detail/2084/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.hiroshima-ekiden.com/index.html
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-18b6297b49e2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FULL · 第46回大阪国際女子マラソン大会 · Osaka
+LOCATION:ヤンマースタジアム長居（スタート・フィニッシ
+ ュ）\, 大阪府大阪市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 31 Jan 2
+ 027 · Osaka · 大阪府大阪市\n\nDistances: 42.195 km\nVenue: ヤン
+ マースタジアム長居（スタート・フィニッシュ）\nSeries
+ : MGCシリーズ2026-27（女子G1）\nEnglish name: Osaka Women’s Mara
+ thon\nNotes: JAAF calendar · MGC Series 2026-27 · AIMS member race\n\nOf
+ ficial: https://www.osaka-marathon.jp/\nJAAF: https://www.jaaf.or.jp/compe
+ tition/detail/2085/\nAIMS: https://aims-worldrunning.org/races/643.html\n\
+ nSources: JAAF · AIMS · checked 2 Dec 2026
+URL:https://www.osaka-marathon.jp/
+CATEGORIES:Elite & Championships,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-acd2d61f28bb@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:HALF · 第30回日本学生ハーフマラソン選手権大会 ·
+  Kagawa
+LOCATION:四国化成MEGLIOスタジアム（香川県立丸亀競技場）
+ スタート・フィニッシュ
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 7 Feb 20
+ 27 · Kagawa · 香川県\n\nDistances: 21.0975 km\nVenue: 四国化成MEG
+ LIOスタジアム（香川県立丸亀競技場）スタート・フィ
+ ニッシュ\nNotes: JAAF calendar · Date listed as 予定 (provisional) 
+ by JAAF\n\nOfficial: https://iuau.jp/index.html\nJAAF: https://www.jaaf.or
+ .jp/competition/detail/2089/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://iuau.jp/index.html
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Kagawa
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-08787c4a7aa5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:HALF · 第55回全日本実業団ハーフマラソン大会 · Ya
+ maguchi
+LOCATION:維新みらいふスタジアム（維新百年記念公園陸上
+ 競技場）スタート・フィニッシュ\, 山口県山口市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 14 Feb 2
+ 027 · Yamaguchi · 山口県山口市\n\nDistances: 21.0975 km\nVenue: 
+ 維新みらいふスタジアム（維新百年記念公園陸上競技
+ 場）スタート・フィニッシュ\nNotes: JAAF calendar\n\nOfficial:
+  http://www.jita-trackfield.jp/schedule/\nJAAF: https://www.jaaf.or.jp/com
+ petition/detail/2090/\n\nSources: JAAF · checked 2 Dec 2026
+URL:http://www.jita-trackfield.jp/schedule/
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Yamaguchi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-610228375657@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:XC · 第110回日本陸上競技選手権大会・クロスカン
+ トリー競走 · Fukuoka
+LOCATION:海の中道海浜公園\, 福岡県福岡市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 20 Feb 2
+ 027 · Fukuoka · 福岡県福岡市\n\nVenue: 海の中道海浜公園\nS
+ eries: 第42回U20日本陸上競技選手権大会・クロスカント
+ リー競走\nNotes: JAAF calendar\n\nOfficial: https://www.fukuoka-xc.jp/
+ \nJAAF: https://www.jaaf.or.jp/competition/detail/2096/\n\nSources: JAAF 
+ · checked 2 Dec 2026
+URL:https://www.fukuoka-xc.jp/
+CATEGORIES:Elite & Championships,Kyushu & Okinawa,Fukuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-32bc420500dc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HALF · 第30回日本学生女子ハーフマラソン選手権大
+ 会 · Shimane
+LOCATION:島根県民会館（スタート）
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 21 Mar 2
+ 027 · Shimane · 島根県\n\nDistances: 21.0975 km\nVenue: 島根県民
+ 会館（スタート）\nNotes: JAAF calendar · Date listed as 予定 (p
+ rovisional) by JAAF\n\nOfficial: https://iuau.jp/index.html\nJAAF: https:/
+ /www.jaaf.or.jp/competition/detail/2103/\n\nSources: JAAF · checked 2 Dec
+  2026
+URL:https://iuau.jp/index.html
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Shimane
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fbfd2e4fcb1b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TRACK · 第35回金栗記念選抜陸上中長距離大会2027 · 
+ Kumamoto
+LOCATION:えがお健康スタジアム（熊本県民総合運動公園陸
+ 上競技場）
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 10 Apr 2
+ 027 · Kumamoto · 熊本県\n\nVenue: えがお健康スタジアム（
+ 熊本県民総合運動公園陸上競技場）\nNotes: JAAF calendar · 
+ Date listed as 予定 (provisional) by JAAF\n\nOfficial: http://kumariku.c
+ om/\nJAAF: https://www.jaaf.or.jp/competition/detail/2129/\n\nSources: JAA
+ F · checked 2 Dec 2026
+URL:http://kumariku.com/
+CATEGORIES:Elite & Championships,Kyushu & Okinawa,Kumamoto
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c4cdf8ca6e03@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:TRACK · 第38回ゴールデンゲームズinのべおか · Miyaz
+ aki
+LOCATION:延岡市西階陸上競技場\, 宮崎県延岡市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 24 Apr 2
+ 027 · Miyazaki · 宮崎県延岡市\n\nVenue: 延岡市西階陸上競
+ 技場\nNotes: JAAF calendar\n\nOfficial: https://goldengames.jp/\nJAAF: h
+ ttps://www.jaaf.or.jp/competition/detail/2132/\n\nSources: JAAF · checked
+  2 Dec 2026
+URL:https://goldengames.jp/
+CATEGORIES:Elite & Championships,Kyushu & Okinawa,Miyazaki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a4e7f9872166@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:HALF · 岐阜2027東アジアハーフマラソン選手権大会(
+ 第3回東アジアハーフマラソン選手権大会) · Gifu
+LOCATION:岐阜・岐阜\, 岐阜県
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 25 Apr 2
+ 027 · Gifu · 岐阜県\n\nDistances: 21.0975 km\nVenue: 岐阜・岐阜\
+ nNotes: JAAF calendar\n\nJAAF: https://www.jaaf.or.jp/competition/detail/2
+ 135/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/competition/detail/2135/
+CATEGORIES:Elite & Championships,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f7bb916daeb8@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:TRACK · ディスタンスチャレンジ2027 · Hokkaido
+LOCATION:北海道・士別市陸上競技場／深川市陸上競技場／
+ 北見市東陵公園陸上競技場／網走市営陸上競技場／千
+ 歳市青葉陸上競技場
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 26 Jun 2
+ 027 · Hokkaido · 北海道\n\nVenue: 北海道・士別市陸上競技
+ 場／深川市陸上競技場／北見市東陵公園陸上競技場／
+ 網走市営陸上競技場／千歳市青葉陸上競技場\nNotes: JAAF 
+ calendar\n\nOfficial: https://www.jaaf.or.jp/distance/\nJAAF: https://www.
+ jaaf.or.jp/competition/detail/2144/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/distance/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-70c711d9db86@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:XC · 第50回蔵王坊平クロスカントリー大会 · Yamagat
+ a
+LOCATION:蔵王坊平アスリートヴィレッジ\, 山形県上山市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 1 Aug 20
+ 27 · Yamagata · 山形県上山市\n\nVenue: 蔵王坊平アスリート
+ ヴィレッジ\nNotes: JAAF calendar\n\nJAAF: https://www.jaaf.or.jp/comp
+ etition/detail/2152/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/competition/detail/2152/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-13dbab07fff4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:FULL · MGC マラソングランドチャンピオンシップ · 
+ Aichi
+LOCATION:愛知県・名古屋市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 3 Oct 20
+ 27 · Aichi · 愛知県\n\nDistances: 42.195 km\nVenue: 愛知県・名
+ 古屋市\nDoubles as: ロサンゼルス2028オリンピック競技大
+ 会 日本代表選手選考競技会\nNotes: JAAF calendar\n\nOfficial: h
+ ttps://www.mgc42195.jp/mgc/\nJAAF: https://www.jaaf.or.jp/competition/deta
+ il/2117/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.mgc42195.jp/mgc/
+CATEGORIES:Elite & Championships,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a2225ef869ff@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:EKIDEN · 第39回出雲全日本大学選抜駅伝競走 · Shiman
+ e
+LOCATION:出雲大社（スタート）\, 島根県出雲市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nMon 11 Oct 2
+ 027 · Shimane · 島根県出雲市\n\nVenue: 出雲大社（スタート
+ ）\nNotes: JAAF calendar · Date listed as 予定 (provisional) by JAAF\n
+ \nOfficial: https://www.izumo-ekiden.jp/\nJAAF: https://www.jaaf.or.jp/com
+ petition/detail/2168/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.izumo-ekiden.jp/
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Shimane
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ad26eeb43fa7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:EKIDEN · 第47回全日本実業団対抗女子駅伝競走大会(
+ クイーンズ駅伝) · Miyagi
+LOCATION:松島町文化観光交流館 アトレ・るHall（スタート
+ ）\, 宮城県宮城郡松島町
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 28 Nov 2
+ 027 · Miyagi · 宮城県宮城郡松島町\n\nVenue: 松島町文化観
+ 光交流館 アトレ・るHall（スタート）\nNotes: JAAF calendar\n
+ \nOfficial: http://www.jita-trackfield.jp/schedule/\nJAAF: https://www.jaa
+ f.or.jp/competition/detail/2177/\n\nSources: JAAF · checked 2 Dec 2026
+URL:http://www.jita-trackfield.jp/schedule/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e71cb14da0ae@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:HALF · 第46回山陽女子ロードレース大会 · Okayama
+LOCATION:JFE晴れの国スタジアム（岡山県総合グラウンド陸
+ 上競技場）スタート・フィニッシュ
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 19 Dec 2
+ 027 · Okayama · 岡山県\n\nDistances: 21.0975 km · 10 km\nVenue: JFE
+ 晴れの国スタジアム（岡山県総合グラウンド陸上競技
+ 場）スタート・フィニッシュ\nNotes: JAAF calendar\n\nJAAF: htt
+ ps://www.jaaf.or.jp/competition/detail/2181/\n\nSources: JAAF · checked 2
+  Dec 2026
+URL:https://www.jaaf.or.jp/competition/detail/2181/
+CATEGORIES:Elite & Championships,Chugoku & Shikoku,Okayama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

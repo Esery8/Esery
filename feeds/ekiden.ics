@@ -1,0 +1,3272 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Ekiden & Relay
+NAME:JR27 · Ekiden & Relay
+X-WR-CALDESC:Open ekiden and relay marathons. Running events in Japan durin
+ g 2027 compiled from RUNNET · Sports Entry · e-moshicom · LAWSON DO! SP
+ ORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+DESCRIPTION:Open ekiden and relay marathons. Running events in Japan during
+  2027 compiled from RUNNET · Sports Entry · e-moshicom · LAWSON DO! SPO
+ RTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#2F8FB3
+X-APPLE-CALENDAR-COLOR:#2F8FB3
+BEGIN:VEVENT
+UID:jr27-e93d552276de@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EKIDEN · 2027年東ひろしま新春駅伝(チームBBRで参加)
+  · Hiroshima
+LOCATION:東広島運動公園陸上競技場正面玄関前\, 広島県東
+ 広島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 9 Jan 202
+ 7 · Hiroshima · 広島県東広島市\n\nEvents: 新春駅伝 出走（L
+ INE申込者のみ） · 走路員（LINE申込者のみ） · 【手渡
+ し】Tシャツのみ · 【郵送】Tシャツのみ · 走路員でも
+ 走者でもOK\nStart: check-in from 07:30\nVenue: 東広島運動公園
+ 陸上競技場正面玄関前\nEntry: 30 Oct – 6 Dec 2026 · open\nFee:
+  無料–¥2\,900\nOrganiser: ＢＢＲ（ボディバランス★ラン
+ ナーズ）\nAbout: 2027年1月9日(土)東広島運動公園で開催す
+ る東広島新春駅伝にBBRボディバランス★ランナーズで
+ 参加したい方向けの募集です(大会事務局ではありませ
+ ん)毎年恒例！【東広島新春駅伝】 2027年は1月9日(土)開
+ 催！ BBR発足当時から出走…\n\nEntry (e-moshicom): https://moshi
+ com.com/156974\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/156974
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bce83e12c271@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EKIDEN · 2027鏡石NY駅伝・ロードレース大会 · Fukushim
+ a
+LOCATION:福島県岩瀬郡鏡石町緑町199
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 9 Jan 202
+ 7 · Fukushima · 福島県岩瀬郡鏡石町\n\nDistances: 5 km · 3.5 km
+  · 3 km · 1.7 km\nEvents: [ロードレース]①未就学児・親子 8
+ 00m(トラック種目) · [ロードレース]②小学生1.2.3年生男
+ 子1\,5km · [ロードレース]③小学生1.2.3年生女子 1.5km · [
+ ロードレース]④小学生4.5.6年生男子 1.5km · [ロードレー
+ ス]⑤小学生4.5.6年生女子 1.5km · [ロードレース]⑥中学
+ 生男子 3.0…\nStart: check-in from 07:45\nEntry: 2 Dec 2026 – 2 Jan 
+ 2027 · open\nFee: ¥2\,000–¥11\,000\nOrganiser: III F（スリーエ
+ フ）\nAbout: 毎年恒例！今年で7回目の開催となるNY駅伝
+ ・ロードレース大会 今年はゲストランナーとして、積
+ 水化学女子陸上部所属/現800m日本記録保持者、久保凛選
+ 手! 福島へ来てくれます！！ 年明けの走り始めにぜひ
+ ご参加ください！！主催 合同会社III…\n\nEntry (e-moshicom)
+ : https://moshicom.com/159061\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/159061
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-aa30a10f26ef@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:EKIDEN · 昭和記念公園チームケンズカップ フルマ
+ ラソン駅伝 · Tokyo
+LOCATION:昭和記念公園うんどう広場\, 東京都立川市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 10 Jan 20
+ 27 · Tokyo · 東京都立川市\n\nDistances: 42.195 km · 21.0975 km ·
+  0.4 km\nEvents: フルマラソン（ソロの部） · フルマラソ
+ ン駅伝（チームの部） · ハーフマラソン（ソロの部） 
+ · ハーフマラソン駅伝（チームの部） · キッズラン（0
+ .4km）\nStart: 10:25 フルマラソン（ソロの部 · 10:25 フルマ
+ ラソン駅伝（チームの部 · 10:25 ハーフマラソン（ソロ
+ の部 · 10:25 ハーフマラソン駅伝（チームの部 · 11:30 キ
+ ッズラン（0.4km\nVenue: 昭和記念公園うんどう広場\nEntry: 
+ 23 Aug – 13 Dec 2026 · open\nFee: 駅伝フル・ハーフ：高校生
+ 以上5500円（4000円）、小中学生4000円（2500円）、フルマ
+ ラソン（ソロの部）：7500円（6000円）、ハーフマラソン
+ （ソロの部）：6500円（5000円）、キッズラン：参加費の
+ み1000円 ※（）内は参加費のみ（大会Tシャツ無し）の
+ 料金\nCapacity: 駅伝100チーム、キッズラン20人\nTime limits: 
+ フルマラソン（ソロの部） 4時間15分 · フルマラソン駅
+ 伝（チームの部） 4時間15分 · ハーフマラソン（ソロの
+ 部） 4時間15分 · ハーフマラソン駅伝（チームの部） 4
+ 時間15分 · キッズラン（0.4km） 制限なし\nOrganiser: チー
+ ムケンズ\nLast edition: 508名\nAbout: “ガチ派”も“のんび
+ り派”も集合！昭和記念公園で走り初め！1～10名まで
+ のチームでフルマラソン。小学生から大人まで自由に
+ 組み合わせてチーム可！未就学児向けのキッズ部門も
+ あります！たくさんのご参加お待ちしております。\n\nO
+ fficial: https://teamkens.co.jp/race/kens_cup/\nEntry (RUNNET): https://ru
+ nnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397228&div=
+ 1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://teamkens.co.jp/race/kens_cup/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-be0971641b1a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RELAY · 第2回 嵐山耐寒開運リレーマラソン2027~ミリ
+ オネア目指して運試し! · Kyoto
+LOCATION:嵐山東公園内\, 京都府京都市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 10 Jan 20
+ 27 · Kyoto · 京都府京都市\n\nDistances: 42.195 km\nEvents: 42.195k
+ mリレー\nStart: 10:30\nVenue: 嵐山東公園内\nEntry: 28 Aug – 7 D
+ ec 2026 · open\nFee: 1人4800円\nCapacity: 200チーム（1500名）\nTi
+ me limits: 42.195kmリレー 4時間10分\nOrganiser: 京都嵐山耐熱
+ リレーマラソン実行委員会\nLast edition: 52チーム431人\nAbo
+ ut: 下手したら氷点下！？極寒の寒空の中、仲間と一緒
+ にゴールを目指して今年もみんなで開運だ！\n\nOfficial: 
+ https://taikan.kyoto-ekiden.net/\nEntry (RUNNET): https://runnet.jp/entry/
+ runtes/user/pc/competitionDetailAction.do?raceId=397230&div=1\n\nSources: 
+ RUNNET · checked 2 Dec 2026
+URL:https://taikan.kyoto-ekiden.net/
+CATEGORIES:Ekiden & Relay,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-08ebb3a5aa72@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:EKIDEN · 第72回昭島市新春駅伝競走大会 · Tokyo
+LOCATION:残堀川 調節池内\, 東京都昭島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 10 Jan 20
+ 27 · Tokyo · 東京都昭島市\n\nDistances: 11 km · 2.2 km\nEvents: 
+ 地域の部 駅伝11km（2.2km×5区間） · 地域女子の部 駅伝11
+ km（2.2km×5区間） · 壮年の部 駅伝11km（2.2km×5区間） · 
+ 一般の部 駅伝11km（2.2km×5区間）\nStart: 08:30 地域の部 駅
+ 伝11km（2.2km×5区間 · 09:40 地域女子の部 駅伝11km（2.2km×5
+ … · 09:50 壮年の部 駅伝11km（2.2km×5区間 · 09:50 一般の
+ 部 駅伝11km（2.2km×5区間\nVenue: 残堀川 調節池内\nEntry: 1 N
+ ov – 13 Nov 2026 · closed\nFee: 地域の部、地域女子の部、壮
+ 年の部：5\,000円 /1チーム 一般の部：6\,000円/1チーム\nCap
+ acity: 地域の部、地域女子の部、壮年の部：定員なし 一
+ 般の部：先着40チーム\nTime limits: 地域の部 駅伝11km（2.2k
+ m×5区間） 1時間40分 · 地域女子の部 駅伝11km（2.2km×5区
+ 間） 1時間40分 · 壮年の部 駅伝11km（2.2km×5区間） 1時間
+ 40分 · 一般の部 駅伝11km（2.2km×5区間） 1時間40分\nOrganis
+ er: 昭島市、昭島市教育委員会\nAbout: 本年度で72回を迎
+ える、新春を飾るスポーツとして、誰もが年齢に応じ
+ たチームをつくり気軽に参加でき、スポーツの振興と
+ 走ることによる健康づくり・市民の交流を図ることを
+ 目的とした駅伝競走大会です。\n\nOfficial: https://www.city.a
+ kishima.lg.jp/s125/010/020/060/270/20191011134739.html\nEntry (RUNNET): ht
+ tps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401
+ 133&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.akishima.lg.jp/s125/010/020/060/270/20191011134739.htm
+ l
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-673d19747778@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:EKIDEN · 第3回ふくやま新春マラソン2027(駅伝大会あ
+ り) · Hiroshima
+LOCATION:芦田川かわまち広場（親水広場）(受付・スター
+ ト・ゴール)\, 広島県福山市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nMon 11 Jan 20
+ 27 · Hiroshima · 広島県福山市\n\nDistances: 20 km · 10 km · 5 km
+  · 3 km · 2 km · 1 km\nEvents: 1kmファミリー [未就学児＋保
+ 護者] · 2km [小学1～2年生] · 3km [小学3年生～高校生] · 3
+ km [一般] · 5km [高校生] · 5km [一般] · 10km [高校生] · 10km
+  [一般] · 20km [一般] · 20km [4区間駅伝]\nStart: check-in from 0
+ 8:30\nVenue: 芦田川かわまち広場（親水広場）(受付・スタ
+ ート・ゴール)\nEntry: 5 Sep – 20 Dec 2026 · open\nFee: ¥1\,500
+ –¥12\,000\nOrganiser: ランたなCH / （株）オン・ユア・マ
+ ーク\nAbout: 2027年1月11日(月祝)、福山市にて【第3回 ふく
+ やま新春マラソン】を開催いたします！ 新年最初の腕
+ 試しならぬ脚試し！ 健康増進の一年を願って、みんな
+ で走ってみませんか？ 距離は短めですが、自分の体と
+ 心に活をいれる一日にしましょう！…\n\nOfficial: https://f
+ -one-project.com/shinsyun_fukuyama_marathon\nEntry (e-moshicom): https://m
+ oshicom.com/150113\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://f-one-project.com/shinsyun_fukuyama_marathon
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0cbaca822e04@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:RELAY · 第6回チャリティー・リレーマラソン at MUFG
+ スタジアム(国立競技場) · Tokyo
+LOCATION:MUFGスタジアム（新国立競技場）\, 東京都新宿区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 16 Jan 20
+ 27 · Tokyo · 東京都新宿区\n\nDistances: 5 km · 1.4 km\nEvents: 3
+ 時間リレーマラソン · 1.4km小学生ファンラン · 1.4km親
+ 子ペアラン · キッズランニングクリニック\nStart: 12:30 3
+ 時間リレーマラソン · 11:30 1.4km小学生ファンラン · 11:3
+ 2 1.4km親子ペアラン · 10:30 キッズランニングクリニック
+ \nVenue: MUFGスタジアム（新国立競技場）\nEntry: 1 Sep – 30 
+ Nov 2026 · closed\nFee: 3時間リレーマラソン1人4500円、小学
+ 生ファンラン（高学年）1人2000円、親子ペアラン 1組3000
+ 円、キッズランニングクリニック無料\nCapacity: 3時間リ
+ レーマラソン400チーム、小学生ファンラン200人、親子
+ ペアラン200組（400人）\nTime limits: 3時間リレーマラソン 
+ 3時間\nOrganiser: 一般社団法人MDRT日本会\nAbout: 走って社
+ 会貢献！走行距離に応じてチャリティー金額が決まり
+ ます！寄付先団体：公益財団法人北海道盲導犬協会 、
+ 特定非営利活動法人ピースウィンズ・ジャパン、公益
+ 財団法人そらぷちキッズキャンプ／レース以外にも充
+ 実したお楽しみプログラム。大会アンバ…\n\nOfficial: htt
+ ps://mdrt-charity-relay.jp/\nEntry (RUNNET): https://runnet.jp/entry/runte
+ s/user/pc/competitionDetailAction.do?raceId=396457&div=1\nEntry (Sports En
+ try): https://www.sportsentry.ne.jp/event/t/106822\n\nSources: RUNNET · S
+ ports Entry · checked 2 Dec 2026
+URL:https://mdrt-charity-relay.jp/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-36f2e61f37d7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:RELAY · KOSAIリレーマラソン2027 · Shizuoka
+LOCATION:湖西運動公園陸上競技場\, 静岡県湖西市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県湖西市\n\nEvents: 一般の部【市内】 
+ · 一般の部【市外】 · 男女混合の部【市内】 · 男女混
+ 合の部【市外】 · 中学生の部 · 小学生の部\nStart: 09:00\
+ nVenue: 湖西運動公園陸上競技場\nEntry: 1 Sep 2026 – 3 Jan 202
+ 7 · open\nFee: 一般の部・男女混合の部 (市内) 1人2\,500円 (
+ 市外)1人3\,000円、中学生の部・小学生の部1人1\,000円\nCap
+ acity: ①一般の部(市内)35チーム ②一般の部(市外)30チー
+ ム ③男女混合の部(市内)30チーム ④男女混合の部(市外)
+ 20チーム ⑤中学生の部10チーム ⑥小学生の部10チーム\nT
+ ime limits: 一般の部【市内】 12時競技終了 · 一般の部【
+ 市外】 12時競技終了 · 男女混合の部【市内】 12時競技
+ 終了 · 男女混合の部【市外】 12時競技終了 · 中学生の
+ 部 12時競技終了\nOrganiser: KOSAIリレーマラソン実行委員
+ 会\nLast edition: 66チーム548人\nAbout: 湖西運動公園内の１
+ 周約1.5kmのコースを、友人・職場の仲間・家族などと一
+ 緒にチームを組んで、3時間以内に何周走れるかを競う
+ 、アットホームな大会です。\n\nEntry (RUNNET): https://runnet.
+ jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396181&div=1\nEn
+ try (RUNNET · レイトエントリー): https://runnet.jp/entry/runtes/u
+ ser/pc/competitionDetailAction.do?raceId=405116&div=1\n\nSources: RUNNET 
+ · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396181&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6a235f73a828@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · しぶやニュー駅伝2027 · Tokyo
+LOCATION:代々木公園\, 東京都渋谷区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Tokyo · 東京都渋谷区\n\nEvents: 一般の部（2011 年4 月1
+  日以前生まれ・男女混合可） · 一般女子の部（2011 年4
+  月1 日以前生まれ） · ４0 歳以上の部（男女混合可、
+ 年齢は大会当日の満年齢） · ５0 歳以上の部（男女混
+ 合可、年齢は大会当日の満年齢） · ６0 歳以上の部（
+ 男女混合可、年齢は大会当日の満年齢） · 中学男子の
+ 部（2011 年4 月2 日…\nStart: check-in from 07:00\nVenue: 代々木
+ 公園\nEntry: 4 Nov – 11 Dec 2026 · open\nFee: ¥1\,000–¥8\,000\nCa
+ pacity: 250人\nOrganiser: 一般財団法人渋谷区スポーツ協会\n
+ About: しぶやニュー駅伝は自然の魅力あふれる絶好のロ
+ ケーションである代々木公園内のサイクリングコース
+ と隣接したオリンピックセンターの一部を結んだ約2\,9k
+ mの周回コースを4人でつなぐ伝統の駅伝レース。多くの
+ 渋谷民が集い、支え、交流する渋谷区の代表…\n\nOfficia
+ l: https://shibuyasports.com/shibuya-new-ekiden/\nEntry (e-moshicom): http
+ s://moshicom.com/150175\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://shibuyasports.com/shibuya-new-ekiden/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-59602c9d62c5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · しぶやニュー駅伝2027小学生ロードレース 
+ · Tokyo
+LOCATION:代々木公園\, 東京都渋谷区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Tokyo · 東京都渋谷区\n\nEvents: 小学生ロードレース
+ 男子（2014 年4 月2 日～2017 年4 月1 日生まれ） · 小学生
+ ロードレース女子（2014 年4 月2 日～2017 年4 月1 日生ま
+ れ）\nStart: check-in from 07:00\nVenue: 代々木公園\nEntry: 4 Nov 
+ – 11 Dec 2026 · open\nFee: ¥1\,000\nCapacity: 60人\nOrganiser: 一般
+ 財団法人渋谷区スポーツ協会\nAbout: しぶやニュー駅伝20
+ 27の開催とあわせて、今回から小学生ロードレースを新
+ たに実施します。会場は自然豊かな代々木公園。1周約1
+ .35kmの周回コースを舞台に、小学生ランナーたちが元気
+ いっぱい駆け抜けます。男女各１位にトロフィー、完
+ 走者全員に…\n\nOfficial: https://shibuyasports.com/shibuya-new-ekid
+ en/\nEntry (e-moshicom): https://moshicom.com/156252\n\nSources: e-moshico
+ m · checked 2 Dec 2026
+URL:https://shibuyasports.com/shibuya-new-ekiden/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-200a785c81de@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 交通安全 第78回岡崎市民駅伝競走大会 · Ai
+ chi
+LOCATION:岡崎中央総合公園モニュメント前（中学校男女・
+ 高校男子・一般男子）、矢作川左岸大聖寺上堤防道路
+ （高校女子・一般女子・一般…\, 愛知県岡崎市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Aichi · 愛知県岡崎市\n\nDistances: 25.5 km · 14.1 km · 12.1
+  km\nEvents: 駅伝12.1km/5区間 · 駅伝25.5km/6区間 · 駅伝14.1km/
+ 5区間\nStart: 09:28 駅伝12.1km/5区間 · 09:29 駅伝12.1km/5区間 
+ · 09:30 駅伝25.5km/6区間 · 10:00 駅伝14.1km/5区間 · 10:01 駅
+ 伝14.1km/5区間 …\nVenue: 岡崎中央総合公園モニュメント
+ 前（中学校男女・高校男子・一般男子）、矢作川左岸
+ 大聖寺上堤防道路（高校女子・一般女子・一般Ⅱ部）\n
+ Entry: 1 Dec – 17 Dec 2026 · open\nFee: 中学校男女7\,000円、高
+ 校男女10\,000円、一般女子・一般Ⅱ12\,000円、一般男子15\
+ ,000円\nTime limits: 駅伝25.5km/6区間 各選手5kmを22分以内で
+ 走ることができる者\nOrganiser: 岡崎市民駅伝競走大会実
+ 行委員会 岡崎市、岡崎市教育委員会、公益財団法人岡
+ 崎市スポーツ協会、中日新聞社\nLast edition: 1\,191人\nAbout
+ : 岡崎市内一円をコースとした市民駅伝競走大会です。
+ \n\nOfficial: https://www.city.okazaki.lg.jp/kanko/event/1009572/1014705.h
+ tml\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDet
+ ailAction.do?raceId=403297&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.okazaki.lg.jp/kanko/event/1009572/1014705.html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cf89f72896ca@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第20回 藤枝リバティ駅伝 · Shizuoka
+LOCATION:大井川河川敷陸上競技場付近\, 静岡県藤枝市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県藤枝市\n\nDistances: 3 km · 1.5 km\nEvents:
+  小学生クラス駅伝〈1.5km✕全5区〉 · 中学生ショートク
+ ラス駅伝〈1.5km✕全5区〉 · 一般ショートクラス駅伝〈1
+ .5km✕全5区〉 · 中学生ロングクラス駅伝〈3km✕全5区〉 
+ · 一般・高校生クラス駅伝〈3km✕全5区〉 · 一般男女混
+ 合クラス駅伝〈3km✕全5区〉 · 1.5km\nStart: 09:00 小学生ク
+ ラス駅伝〈1.5km✕全5区〉 · 09:00 中学生ショートクラス
+ 駅伝〈1.5km✕全5… · 09:00 一般ショートクラス駅伝〈1.5k
+ m✕全5区〉 · 09:55 中学生ロングクラス駅伝〈3km✕全5区
+ 〉 · 09:55 一般・高校生クラス駅伝〈3km✕全5区〉 …\nVen
+ ue: 大井川河川敷陸上競技場付近\nEntry: 1 Oct – 24 Nov 2026 
+ · closed\nFee: 一般・高校生クラス1チーム7500円 小学生・
+ 中学生クラス1チーム5000円 ファミリーペアマラソン1組1
+ 000円\nCapacity: 【駅伝】小学30チーム、中学ショート10チ
+ ーム、中学ロング男女各5チーム、一般・高校生50チー
+ ム、一般男女混合80チーム、一般ショート20チーム【フ
+ ァンラン】ファミリーペア30組\nOrganiser: 藤枝リバティ
+ 駅伝大会実行委員会\nLast edition: 931人（173チーム、33ペ
+ ア）\nAbout: 藤枝リバティ駅伝大会特徴①オリジナルタ
+ オルと地元協賛社の商品を参加者全員にプレゼント！
+ （ファミリーペアマラソンは1組に1つ） ②特定の参加
+ チームには飛び賞が当たります！ ③地元の食材を使っ
+ た美味しい豚汁サービスあり！（1人1杯） ④足に優…\n
+ \nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=397517&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397517&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-130addb06971@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:RELAY · 第3回東松山3時間耐久リレーマラソン&ソロ
+ マラソン大会 · Saitama
+LOCATION:東松山陸上競技場\, 埼玉県東松山市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Saitama · 埼玉県東松山市\n\nFormat: 3 h\nEvents: 小学生
+ の部(リレー)※参加人数分のチケット枚数を入力 · 中
+ 学生の部(リレー)※参加人数分のチケット枚数を入力 ·
+  高校生(リレー)※参加人数分のチケット枚数を入力 · 
+ 大学生以上60歳未満(リレー)※参加人数分のチケット枚
+ 数を入力 · 60歳以上の部(リレー)※参加人数分のチケッ
+ ト枚数を入力 · 異世代交流の部(リレー)※小中高生は
+ 「…\nStart: check-in from 07:30\nVenue: 東松山陸上競技場\nEntry
+ : 4 Nov 2026 – 3 Jan 2027 · open\nFee: ¥1\,500–¥4\,000\nOrganiser: 
+ 東松山市陸上競技協会\nAbout: 東松山陸上競技場トラッ
+ クと 適度なアップダウンがある外縁の 約1キロのコー
+ スで3時間の周回数を競います。 2名から10名の仲間や家
+ 族で楽しんで走るリレーマラソン。 フルマラソンの練
+ 習になるアスリート向けのソロマラソン。 初心者から
+ 上級者ま…\n\nOfficial: https://ameblo.jp/higashimatsuyamarikukyo/\nE
+ ntry (e-moshicom): https://moshicom.com/151201\n\nSources: e-moshicom · c
+ hecked 2 Dec 2026
+URL:https://ameblo.jp/higashimatsuyamarikukyo/
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fb0075ff383f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第51回瑞穂町駅伝競走大会 · Tokyo
+LOCATION:瑞穂町役場前\, 東京都瑞穂町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Tokyo · 東京都瑞穂町\n\nDistances: 15.1 km\nEvents: 15.1km(6
+ 区間) 町内一般の部 · 15.1km(6区間) 町外・広域の部\nStart
+ : 10:00\nVenue: 瑞穂町役場前\nEntry: 1 Nov – 10 Dec 2026 · open\n
+ Fee: 1チーム町内一般の部6\,000円／町外・広域の部8\,000
+ 円\nCapacity: 150チーム、1000名\nOrganiser: 瑞穂町・瑞穂町教
+ 育委員会\nLast edition: 74チーム\nAbout: 瑞穂町駅伝競走大
+ 会は全6区間15.1km、起伏のあるコースで行われます。町
+ 内会の部、町内一般の部、町外・広域の部ごとに表彰
+ しますので、ぜひご参加ください\n\nOfficial: https://rootssp
+ orts.jp/mizuhomachi\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/p
+ c/competitionDetailAction.do?raceId=402674&div=1\n\nSources: RUNNET · che
+ cked 2 Dec 2026
+URL:https://rootssports.jp/mizuhomachi
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f0ec96f9e9b1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第67回 貝塚市民駅伝競走大会 · Osaka
+LOCATION:大阪府貝塚市澤859-1
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Osaka · 大阪府貝塚市\n\nEvents: 駅伝・リレー\nStart: ch
+ eck-in from 07:30\nEntry: 24 Apr 2026 – 17 Jan 2027 · open\nFee: 無料
+ \nOrganiser: （主催）貝塚市教育委員会・貝塚市スポーツ
+ 協会\nAbout: 貝塚市にある「二色の浜公園周回コース」
+ のビーチサイドを、1チーム6名でタスキをつなげて走り
+ ます。マラソン大会・ランニングのイベントに参加す
+ るなら「スポーツエントリー」\n\nOfficial: https://kaidukarik
+ ujou.jimdofree.com/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/e
+ vent/t/105473\nEntry (e-moshicom): https://moshicom.com/145825\n\nSources:
+  Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://kaidukarikujou.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3bf4ab93e9bc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第75回島田・中日駅伝競走大会 · Shizuoka
+LOCATION:静岡県島田市横井地先
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県島田市\n\nDistances: 3 km · 2 km · 1.5 km\
+ nEvents: 小学生の部（1.5キロ×４区間）※男女混合も可 ·
+  女子の部（1.5キロ×４区間） · 中学生の部（３キロ×
+ ４区間）※男女混合も可 · 高校生の部（３キロ×４区
+ 間）※男女混合も可 · 一般の部（３キロ×４区間）※
+ 男女混合も可 · フリーの部（２キロ×４区間）※小学
+ 生以上、男女不問\nStart: check-in from 08:00\nEntry: 26 Sep – 7 
+ Dec 2026 · open\nFee: ¥3\,000–¥4\,000\nOrganiser: 特定非営利活
+ 動法人 島田市スポーツ協会\nAbout: 静岡県島田市のある
+ マラソンコース「リバティ」で小学生から大人を対象
+ とした駅伝競走大会を開催します。 参加者全員に参加
+ 賞、成績上位のチーム及び部門トップ走者には賞状や
+ 賞品を授与します。 個人及び団体の記録測定（プリン
+ ター一体型ストップウォッ…\n\nOfficial: https://www.shimadasp
+ okyo.jp/\nEntry (e-moshicom): https://moshicom.com/149077\n\nSources: e-mo
+ shicom · checked 2 Dec 2026
+URL:https://www.shimadaspokyo.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6adf88c0ad9f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第79回 町田武相駅伝競走大会 · Tokyo
+LOCATION:町田GIONスタジアム（町田市立陸上競技場）\, 東
+ 京都町田市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Tokyo · 東京都町田市\n\nEvents: 一般の部（４名）※
+ 男女混合可 · 一般女子の部（４名） · シニア50歳以上
+ の部（４名）※男女混合可 · シニア女子40歳以上の部
+ （４名） · 高校男子の部（４名） · 高校女子の部（４
+ 名） · 中学男子の部（４名） · 中学女子の部（４名）
+ \nStart: check-in from 09:00\nVenue: 町田GIONスタジアム（町田市
+ 立陸上競技場）\nEntry: 16 Nov – 18 Dec 2026 · open\nFee: ¥5\,00
+ 0–¥12\,000\nOrganiser: 町田市陸上競技協会\nAbout: 町田GION
+ スタジアムを含む野津田公園と一般道を走る、歴史の
+ ある駅伝。中学、高校、一般、シニアの部があり、１
+ チーム４名（補欠最大２名）。全４区間で１区間「中
+ 学：3.4km」、「一般、シニア、高校：4.6km」です。 ※今
+ 回から野津田公園の…\n\nOfficial: http://www.machida-rkk.org/\nE
+ ntry (e-moshicom): https://moshicom.com/155113\n\nSources: e-moshicom · c
+ hecked 2 Dec 2026
+URL:http://www.machida-rkk.org/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e6e219bb100d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:EKIDEN · 第40回熊谷めぬま駅伝大会 · Saitama
+LOCATION:妻沼中央公民館\, 埼玉県熊谷市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 23 Jan 20
+ 27 · Saitama · 埼玉県熊谷市\n\nDistances: 13.8 km\nEvents: 中学
+ 男子の部（5区 13.8km） · 中学女子の部（5区 13.8km） · 
+ 中学混成の部（新設）（5区 13.8km） · 一般混成の部（5
+ 区 13.8km） · 一般女子の部（5区 13.8km） · 一般男子の部
+ （5区 13.8km）\nStart: 09:00 中学男子の部（5区 13.8km · 09:00 
+ 中学女子の部（5区 13.8km · 09:00 中学混成の部（新設 · 0
+ 9:30 一般混成の部（5区 13.8km · 09:30 一般女子の部（5区 1
+ 3.8km …\nVenue: 妻沼中央公民館\nEntry: 5 Oct – 7 Dec 2026 · op
+ en\nFee: 中学の部 1チーム4\,000円 一般の部 1チーム10\,000
+ 円\nCapacity: 中学男子の部50組 中学女子の部50組 中学混
+ 成の部50組 一般混成の部100組 一般女子の部50組 一般男
+ 子の部100組\nOrganiser: 熊谷市／熊谷市教育委員会／公益
+ 財団法人熊谷市スポーツ協会\nLast edition: 総計210組\nAbout
+ : 熊谷めぬま駅伝大会は、妻沼中央公民館をスタート・
+ フィニッシュ地点とし、5人で妻沼地区を駆け抜ける駅
+ 伝大会です。一区間の距離が比較的短く参加しやすい
+ 駅伝大会として、年々大会にチャレンジするチームが
+ 増加しています。市街地、田園地帯、利根川周辺…\n\nO
+ fficial: https://kumagaya-menuma-ekiden.com\nEntry (RUNNET): https://runne
+ t.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398360&div=1\n
+ \nSources: RUNNET · checked 2 Dec 2026
+URL:https://kumagaya-menuma-ekiden.com
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8c952694066d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:RELAY · 第7回 2時間耐久リレーマラソン モンキーパ
+ ーク · Aichi
+LOCATION:日本モンキーパーク内 催事館前\, 愛知県犬山市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 23 Jan 20
+ 27 · Aichi · 愛知県犬山市\n\nFormat: 2 h\nEvents: 2時間耐久リ
+ レーマラソン\nStart: 09:00\nVenue: 日本モンキーパーク内 
+ 催事館前\nEntry: 8 Sep – 13 Dec 2026 · open\nFee: 2～5人チーム
+ 1人3600円（2歳～小学生1人3100円） 6～10人チーム1人3200円
+ （2歳～小学生1人2600円）※参加料にモンキーパークの
+ 入園料含む。※応援・同行者は600円（2歳以上）当日購
+ 入の場合：700円（2歳以上）\nCapacity: 2時間耐久リレーマ
+ ラソン 250チーム\nTime limits: 2時間耐久リレーマラソン 1
+ 時間59分30秒\nOrganiser: 株式会社名鉄インプレス\nLast editi
+ on: 155チーム、901人\nAbout: 愛知県犬山市にある遊園地「
+ 日本モンキーパーク」でリレーマラソンが今年も開催
+ ！！フルマラソン世界記録（1時間59分30秒）の制限時間
+ 内で何周できるか、チーム一丸となって遊園地内を駆
+ けまわろう♪２時間耐久リレーマラソン後は幼児（２
+ 才～6才）限…\n\nOfficial: https://monkey-marathon.jp/\nEntry (RUNNE
+ T): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?race
+ Id=397574&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://monkey-marathon.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2ea773bbe4d9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:EKIDEN · 令和9(2027)年新春みよし市マラソン駅伝大
+ 会 · Aichi
+LOCATION:三好公園陸上競技場(ジョギング/マラソン)三好池
+ カヌーセンター(駅伝)\, 愛知県みよし市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 24 Jan 20
+ 27 · Aichi · 愛知県みよし市\n\nDistances: 15.6 km · 10 km · 5 k
+ m · 2.6 km · 1.6 km\nEvents: 地区対抗中学生駅伝（15.6km） · 
+ 地区対抗一般駅伝（15.6km） · 中学生駅伝（15.6km） · 一
+ 般駅伝（15.6km） · 10km · 5.0km · 2.6km · 1.6km · ふれあい
+ ジョギング(1.6km)\nStart: 10:25 地区対抗中学生駅伝（15.6km 
+ · 10:25 地区対抗一般駅伝（15.6km · 10:25 中学生駅伝（15.6
+ km · 10:25 一般駅伝（15.6km · 09:35 10km …\nVenue: 三好公園
+ 陸上競技場(ジョギング/マラソン)三好池カヌーセンタ
+ ー(駅伝)\nEntry: 1 Sep – 10 Nov 2026 · closed\nFee: 【ジョギン
+ グの部】中学生以下500円 一般1\,000円 【マラソンの部】
+ 中学生以下500円 一般2\,000円 【駅伝の部】地区対抗一般
+ 及び一般／1チーム12\,000円 地区対抗中学生及び中学生
+ の部／1チーム3\,000円\nCapacity: なし\nTime limits: 地区対抗
+ 中学生駅伝（15.6km） 区間制限あり · 地区対抗一般駅伝
+ （15.6km） 区間制限あり · 中学生駅伝（15.6km） 区間制
+ 限あり · 一般駅伝（15.6km） 区間制限あり · 10km 1時間10
+ 分\nOrganiser: みよし市、みよし市教育委員会\nLast edition: 
+ 約2\,300人\nAbout: 「新春のみよしを駆け抜けろ」をキャ
+ ッチフレーズにマラソン駅伝大会を開催！今年もグラ
+ ンパス公式マスコットの「グララ」が大会オリジナル
+ 法被を着て登場！キッチンカーも出店するほか、参加
+ 者限定の抽選会ではApple Watchなど豪華景品をご用意…\n\
+ nOfficial: https://www.city.aichi-miyoshi.lg.jp/soshiki/kyoiku/sports/even
+ ts/11517.html\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/comp
+ etitionDetailAction.do?raceId=397240&div=1\nEntry (Sports Entry): https://
+ www.sportsentry.ne.jp/event/t/106859\n\nSources: RUNNET · Sports Entry ·
+  checked 2 Dec 2026
+URL:https://www.city.aichi-miyoshi.lg.jp/soshiki/kyoiku/sports/events/11517
+ .html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-693b17edd616@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:EKIDEN · 第15回 早稲田駅伝 in お台場 · Tokyo
+LOCATION:お台場 シンボルプロムナード公園内（セントラ
+ ル広場）\, 東京都江東区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 24 Jan 20
+ 27 · Tokyo · 東京都江東区\n\nDistances: 22 km · 11 km · 2.2 km 
+ · 1.1 km\nEvents: 【駅伝】約22km（2.2km×10周回） · 【個人
+ ランA】約2.2km · 【個人ランB】約11km · 【大隈ラン-キッ
+ ズラン】約1.1km · 【大隈ラン-親子ラン】約400m※計測/
+ 表彰なし\nStart: 13:00 【駅伝】約22km（2.2km×10周回 · 11:10 
+ 【個人ランA】約2.2km · 13:00 【個人ランB】約11km · 10:20 
+ 【大隈ラン-キッズラン】約1.1km · 10:00 【大隈ラン-親子
+ ラン】約400m※計測/表…\nVenue: お台場 シンボルプロム
+ ナード公園内（セントラル広場）\nEntry: 25 Sep – 24 Dec 20
+ 26 · open\nFee: 【駅伝】3～5人チーム：5\,500円/1人・6～10
+ 人チーム：5\,000円/1人 【駅伝/学生の部】3～5人チーム
+ ：3\,500円/1人・6～10チーム：3\,000円/1人 【個人ランA】4\
+ ,000円 【個人ランB】5\,500円 【大隈ラン-キッズラン】1\,
+ 500円 【大隈ラン-親子ラン】1組3\,0…\nCapacity: 【駅伝】3
+ 50組【個人ランA】100人【個人ランB】50人【大隈ラン-キ
+ ッズラン】480人【大隈ラン-親子ラン】100組\nTime limits: 
+ 【駅伝】約22km（2.2km×10周回） 2時間30分 · 【個人ランA
+ 】約2.2km 20分 · 【個人ランB】約11km 2時間30分 · 【大隈
+ ラン-キッズラン】約1.1km 10分 · 【大隈ラン-親子ラン】
+ 約400m※計測/表彰なし 10分\nOrganiser: 早稲田大学校友会
+ 、早稲田大学平山郁夫記念ボランティアセンター（WAVOC
+ ）、一般社団法人ルーツ・スポーツ・ジャパン\nAbout: 
+ 熱く盛り上がるファンランイベント！お子さまからご
+ 年配の方までどなたでも参加できます！今回の会場は
+ 「お台場・シンボルプロムナード公園（東京都）」で
+ す！参加費の一部はチャリティに！\n\nOfficial: https://www.
+ wiz-spo.jp/waseda-ekiden/\nEntry (RUNNET): https://runnet.jp/entry/runtes/
+ user/pc/competitionDetailAction.do?raceId=397094&div=1\nEntry (Sports Entr
+ y): https://www.sportsentry.ne.jp/event/t/107330\n\nSources: RUNNET · Spo
+ rts Entry · checked 2 Dec 2026
+URL:https://www.wiz-spo.jp/waseda-ekiden/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e1d267d43948@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:RELAY · 第20回 横浜あおぞらリレーマラソン in 赤レ
+ ンガ · Kanagawa
+LOCATION:横浜市中区新港1丁目 赤レンガパーク特設会場\, 
+ 神奈川県横浜市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 24 Jan 20
+ 27 · Kanagawa · 神奈川県横浜市\n\nDistances: 42.195 km · 21.0975
+  km · 20 km · 10 km · 5 km · 1.2 km\nEvents: 親子（ファミリー
+ ） · 5Km · 10Km · ハーフマラソン・20km · 駅伝・リレー
+ マラソン\nStart: check-in from 08:45\nVenue: 横浜市中区新港1丁
+ 目 赤レンガパーク特設会場\nEntry: 22 Sep 2026 – 6 Jan 2027 
+ · open\nFee: 無料–¥54\,450\nCapacity: ［親子マラソン］合計
+ 150組 ［5km・10km］合計200名 ［20km］100名 ［リレーマラソ
+ ン（フル＆ハーフ） ］合計150組 ※定員になり次第、締
+ め切り\nOrganiser: あおぞらマラソン事務局\nAbout: 新年！
+ ！リレーマラソンで盛り上がろう！！横浜の美しい赤
+ レンガ広場と横浜の海に抱かれたベストコース！一周 1
+ .25km。ハーフリレーマラソンとフルリレーマラソンソロ
+ は 5km・10ｋｍ・20km 人気の親子マラソンもあります！※
+ 今回も、大人…\n\nOfficial: https://aozorarun.com/lp/20270124ya/\nE
+ ntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107314\nEntry (
+ e-moshicom): https://moshicom.com/154754\nEntry (LAWSON DO! SPORTS): https
+ ://do.l-tike.com/app/dss/race/detail?acd=nvDATP-Ny-W\n\nSources: Sports En
+ try · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://aozorarun.com/lp/20270124ya/
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6288f7ad6c4f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:RELAY · 第26回国営讃岐まんのう公園リレーマラソ
+ ン · Kagawa
+LOCATION:芝生広場\, 香川県まんのう町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 24 Jan 20
+ 27 · Kagawa · 香川県まんのう町\n\nDistances: 42.195 km · 20 km\
+ nEvents: 42.195kmリレー · 20kmリレー\nStart: 11:00 42.195kmリレ
+ ー · 11:03 20kmリレー\nVenue: 芝生広場\nEntry: 15 Sep – 23 Dec 
+ 2026 · open\nFee: リレー1人3300円 中学生以下1700円\nCapacity: 
+ 200チーム\nTime limits: 42.195kmリレー 4時間 · 20kmリレー 4時
+ 間\nOrganiser: 国営讃岐まんのう公園\nLast edition: 108チーム
+  1020人\nAbout: 20km部門新設！2027年の思い出を当大会で作
+ りましょう！ご家族、職場仲間、ご友人、皆さんそれ
+ ぞれのベストチームで是非ご参加ください！ますます
+ 絆が深まりますよ～！素敵な仮装でのご参加もお待ち
+ しております！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/us
+ er/pc/competitionDetailAction.do?raceId=398273&div=1\n\nSources: RUNNET ·
+  checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398273&div=1
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Kagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-29ac67282d14@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:EKIDEN · 2027船橋駅伝フェスティバル · Chiba
+LOCATION:船橋市運動公園陸上競技場\, 千葉県船橋市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 30 Jan 20
+ 27 · Chiba · 千葉県船橋市\n\nEvents: 駅伝・リレーマラソ
+ ン\nVenue: 船橋市運動公園陸上競技場\nEntry: 1 Nov – 2 Dec 2
+ 026 · closed\nFee: ¥2\,000–¥3\,500\nOrganiser: 船橋市マラソン
+ ・駅伝実行委員会事務局（船橋市教育委員会 生涯スポ
+ ーツ課内）\nAbout: 2027船橋駅伝フェスティバル(千葉県 
+ 船橋市運動公園陸上競技場、2027年1月30日(土)開催)の開
+ 催情報とエントリー方法。\n\nEntry (Sports Entry): https://www.
+ sportsentry.ne.jp/event/t/107555\n\nSources: Sports Entry · checked 2 Dec
+  2026
+URL:https://www.sportsentry.ne.jp/event/t/107555
+CATEGORIES:Ekiden & Relay,Kanto,Chiba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d2105d8a6dc3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:EKIDEN · 第55回 旭区駅伝競走大会(旭ズーラシア駅
+ 伝2027) · Kanagawa
+LOCATION:横浜市旭区 よこはま動物園ズーラシア\, 神奈川
+ 県横浜市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 30 Jan 20
+ 27 · Kanagawa · 神奈川県横浜市\n\nVenue: 横浜市旭区 よこ
+ はま動物園ズーラシア\nEntry: 11 Sep – 12 Oct 2026 · closed\nO
+ rganiser: 旭区駅伝競走大会実行委員会\nAbout: 旭区駅伝競
+ 走大会（通称：旭ズーラシア駅伝）は、50年以上続く旭
+ 区の新春恒例行事です。ズーラシア園内のアップダウ
+ ンのあるコースを5人でタスキを繋ぎます。初心者から
+ 経験者まで大歓迎！家族や友人、職場の仲間と一緒に
+ 冬のズーラシアを駆け抜けてみま…\n\nOfficial: https://www.
+ city.yokohama.lg.jp/asahi/kurashi/kyodo_manabi/manabi/sports/ekiden/sports
+ 03.html\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/10671
+ 3\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.city.yokohama.lg.jp/asahi/kurashi/kyodo_manabi/manabi/sport
+ s/ekiden/sports03.html
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-95facff307c9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RELAY · エンジョイリレーマラソン@多摩川 · Kanagawa
+LOCATION:川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集
+ 合場所）\, 神奈川県川崎市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Kanagawa · 神奈川県川崎市\n\nDistances: 30 km · 21.0975 km 
+ · 20 km\nEvents: 駅伝・リレーマラソン · ハーフマラソン
+ ・20km · 親子（ファミリー）\nStart: check-in from 12:00\nVenue:
+  川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集合場
+ 所）\nEntry: 29 Jun 2026 – 17 Jan 2027 · open\nFee: ¥7\,000–¥73\,
+ 500\nCapacity: 80チーム ※変更になる場合がございますの
+ で予めご了承ください。 ※最低遂行チーム数（5チーム
+ ）に満たない場合中止とさせて頂きます。\nOrganiser: 株
+ 式会社ブースト\nAbout: 1人で走るのも飽きてきた・・・
+ 実力差があって仲間と一緒に走れない・・・そんな方
+ はこの「エンジョイリレーマラソン」にご参加くださ
+ い！リレーマラソンは走る距離、回数、順番も自由な
+ ので上級者も未経験者も一緒に走ることができます！
+ ランニングイベン…\n\nOfficial: https://boost-inc.jp/enjoy_relay/
+ event/ev_20270131.html\nEntry (Sports Entry): https://www.sportsentry.ne.j
+ p/event/t/106396\nEntry (e-moshicom): https://moshicom.com/149428\n\nSourc
+ es: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://boost-inc.jp/enjoy_relay/event/ev_20270131.html
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0664be16cf1d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RELAY · クルマ、買います KOYAMA presents 第14回 K-MIX 42
+ .195kmリレーマラソン in エコパスタジアム · Shizuoka
+LOCATION:エコパスタジアム\, 静岡県袋井市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Shizuoka · 静岡県袋井市\n\nDistances: 42.195 km\nEvents: 42.1
+ 95kmリレー\nStart: 10:30\nVenue: エコパスタジアム\nEntry: 1 Sep
+  2026 – 7 Jan 2027 · open\nFee: 高校以上3600円 中学以下2100円
+ \nCapacity: 350チーム\nTime limits: 42.195kmリレー 4時間\nOrganise
+ r: 合同会社PRIME RISE\nLast edition: 173チーム1\,422人\nAbout: 2
+ 年ぶりに開催が決定いたしました！！多くの参加者で
+ 盛り上がった大会！仲間と一緒に思い出をつくりまし
+ ょう！！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/com
+ petitionDetailAction.do?raceId=381336&div=1\n\nSources: RUNNET · checked 
+ 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=381336&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8d801c6dc635@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EKIDEN · 第14回 掛川市城下町駅伝競走大会 · Shizuoka
+LOCATION:掛川城三の丸広場周辺の緑橋\, 静岡県掛川市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Shizuoka · 静岡県掛川市\n\nDistances: 8.3 km · 6.7 km\nEvent
+ s: 8.31kｍ駅伝（全4区） · 8.31km駅伝（全4区） · 6.71km駅
+ 伝（全4区）\nStart: 09:30 8.31kｍ駅伝（全4区 · 10:30 8.31km駅
+ 伝（全4区 · 08:40 6.71km駅伝（全4区\nVenue: 掛川城三の丸
+ 広場周辺の緑橋\nEntry: 4 Nov – 20 Dec 2026 · open\nFee: 一般
+ の部1チーム6000円 高校の部1チーム4000円 小・中学の部1
+ チーム3000円\nCapacity: 8.31km一般男子の部130チーム・一般
+ 女子の部20チーム・一般男女混合の部50チーム・高校生
+ の部30チーム 6.71km小・中学生の部100チーム\nOrganiser: 掛
+ 川市城下町駅伝競走大会実行委員会\nLast edition: エント
+ リー 326チーム\nAbout: 掛川市のシンボルにもなっている
+ 『掛川城』の城下にある街中を周回コースで走る駅伝
+ 大会です。昨年からコースをリニューアルし、走りや
+ すいコースとなりました。また、昨年からレースを増
+ やし中継点の混雑を解消しています。\n\nOfficial: https://w
+ ww.city.kakegawa.shizuoka.jp/gyosei/docs/329792.html\nEntry (RUNNET): http
+ s://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=40083
+ 3&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.kakegawa.shizuoka.jp/gyosei/docs/329792.html
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-042f94aafa60@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EKIDEN · 第42回 港北駅伝大会 · Kanagawa
+LOCATION:横浜市港北区 日産フィールド小机（新横浜公園
+ 周回コース）\, 神奈川県横浜市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Kanagawa · 神奈川県横浜市\n\nDistances: 20 km · 19 km\nEven
+ ts: 駅伝・リレーマラソン\nVenue: 横浜市港北区 日産フィ
+ ールド小机（新横浜公園周回コース）\nEntry: 1 Oct – 31 O
+ ct 2026 · closed\nFee: 無料\nCapacity: 【第1レース】 ［一般］
+ 40チーム ［中学］40チーム ［高校］20チーム 【第2レー
+ ス】［連合町内会］上限なし ※各レース上限100チーム
+ を超えない範囲で部門の定員を調整する場合がござい
+ ます。 （例：応募締切時点での…\nOrganiser: 港北駅伝大
+ 会実行委員会事務局\nAbout: 第42回 港北駅伝大会(神奈川
+ 県 横浜市港北区 日産フィールド小机（新横浜公園周回
+ コース）、2027年1月31日(日)開催)の開催情報とエントリ
+ ー方法。\n\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/
+ t/106957\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/106957
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e324455260b4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RELAY · 第4回 大阪淀川リレーマラソン · Osaka
+LOCATION:淀川河川公園西中島地区BBQ場\, 大阪府淀川河川公
+ 園西中島地区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Osaka · 大阪府淀川河川公園西中島地区\n\nDistances: 21
+ .0975 km · 20 km · 10 km\nEvents: 10Km · 駅伝・リレーマラソン
+  · ハーフマラソン・20km\nStart: check-in from 12:00\nVenue: 淀
+ 川河川公園西中島地区BBQ場\nEntry: 2 Oct 2026 – 24 Jan 2027 ·
+  open\nFee: ¥7\,200–¥40\,200\nCapacity: ［10kmリレーマラソン
+ ］先着50組（全部門共通） ［20kmリレーマラソン］先着5
+ 0組（全部門共通） ※定員になり次第、締め切り\nOrganis
+ er: 一般財団法人スポーツ＆ライフ振興財団\nAbout: 家族
+ や仲間、同僚とたすきを繋ごう！仲間や家族、同僚と
+ たすきをつなぐ楽しさを味わえます！みんなで力を合
+ わせた証を共有できます！各部門1位には賞品として「
+ 銀座千疋屋 フルーツゼリー」を贈呈\n\nOfficial: https://spo
+ rtsone.jp/running/relay-marathon/\nEntry (Sports Entry): https://www.sport
+ sentry.ne.jp/event/t/107742\nEntry (e-moshicom): https://moshicom.com/1554
+ 48\n\nSources: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://sportsone.jp/running/relay-marathon/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-29c7dc014d6a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RELAY · 第5回 東京豊洲リレーマラソン · Tokyo
+LOCATION:江東区豊洲6-5 豊洲ぐるり公園 特設会場\, 東京都
+ 江東区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Tokyo · 東京都江東区\n\nDistances: 21.0975 km · 20 km · 10 
+ km\nEvents: 10Km · 駅伝・リレーマラソン · ハーフマラソ
+ ン・20km\nStart: check-in from 12:00\nVenue: 江東区豊洲6-5 豊洲
+ ぐるり公園 特設会場\nEntry: 25 Oct 2026 – 24 Jan 2027 · open\n
+ Fee: ¥7\,200–¥40\,200\nCapacity: ［10kmリレーマラソン］先着
+ 50組（全部門共通） ［20kmリレーマラソン］先着50組（
+ 全部門共通） ※定員になり次第、締め切り\nOrganiser: 一
+ 般財団法人スポーツ＆ライフ振興財団\nAbout: 家族や仲
+ 間、同僚とたすきを繋ごう！仲間や家族、同僚とたす
+ きをつなぐ楽しさを味わえます！みんなで力を合わせ
+ た証を共有できます！各部門1位には賞品として「銀座
+ 千疋屋 フルーツゼリー」を贈呈\n\nOfficial: https://sportsone
+ .jp/running/relay-marathon/\nEntry (Sports Entry): https://www.sportsentry
+ .ne.jp/event/t/107741\nEntry (e-moshicom): https://moshicom.com/156947\n\n
+ Sources: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://sportsone.jp/running/relay-marathon/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-31b222cdbbbf@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EKIDEN · 第73回あつぎ駅伝競走大会 · Kanagawa
+LOCATION:厚木市荻野運動公園競技場\, 神奈川県厚木市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Kanagawa · 神奈川県厚木市\n\nDistances: 21.6 km · 21.0975 k
+ m\nEvents: 駅伝21.1km（6区間） · 駅伝21.6km（4区間）\nStart: 
+ 09:30\nVenue: 厚木市荻野運動公園競技場\nEntry: 14 Nov – 11 D
+ ec 2026 · open\nFee: 無料\nCapacity: 地区対抗30チーム、女子10
+ チーム、高等学校30チーム、一般20チーム\nOrganiser: 厚木
+ 市\nLast edition: 56チーム\nAbout: 新春の風物詩・あつぎ駅
+ 伝の出場チームを募集します。\n\nOfficial: https://www.city.a
+ tsugi.kanagawa.jp/soshiki/sportssuishinka/2/5164.html\nEntry (RUNNET): htt
+ ps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=4009
+ 35&div=1\nEntry (e-moshicom): https://moshicom.com/155339\n\nSources: RUNN
+ ET · e-moshicom · checked 2 Dec 2026
+URL:https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/2/5164.html
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9de356a5c897@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EKIDEN · 調布市スポーツ協会創立70周年 第71回調布
+ 市民駅伝競走大会 · Tokyo
+LOCATION:アミノバイタルフィールド\, 東京都調布市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Tokyo · 東京都調布市\n\nDistances: 24 km · 20 km · 15 km\nE
+ vents: 24km（5区間） · 20km（5区間） · 15km（5区間）\nStart:
+  10:45 24km（5区間 · 10:45 20km（5区間 · 09:15 15km（5区間\nVen
+ ue: アミノバイタルフィールド\nEntry: 5 Oct – 19 Nov 2026 · 
+ closed\nFee: 一般男女・40歳以上・ミックス／1チーム7500円
+  中学男女／無料 一般オープン／1チーム1万5000円\nCapacit
+ y: 500チーム（一般オープン・近隣中学生の部は合計100
+ チームを上限とする）\nOrganiser: 調布市、調布市教育委
+ 員会、公益社団法人調布市スポーツ協会、調布市商工
+ 会\nLast edition: 305チーム（1\,504人）\nAbout: 調布市スポー
+ ツ協会創立70周年を記念する第71回調布市民駅伝。これ
+ までの伝統を受け継ぎつつ、さらなる進化を遂げて大
+ 会を盛り上げます。世代や地域を超えた交流を広げ、
+ 未来へ新たな歴史を刻みます！\n\nOfficial: https://www.chofuc
+ ity-sports.or.jp/tabid/71/Default.aspx\nEntry (RUNNET): https://runnet.jp/
+ entry/runtes/user/pc/competitionDetailAction.do?raceId=397521&div=1\nEntry
+  (RUNNET · 一般オープンの部): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=400433&div=1\nEntry (RUNNET · 中
+ 学生／近隣中学生の部): https://runnet.jp/entry/runtes/user/pc/co
+ mpetitionDetailAction.do?raceId=400493&div=1\n\nSources: RUNNET · checked
+  2 Dec 2026
+URL:https://www.chofucity-sports.or.jp/tabid/71/Default.aspx
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c406a1305dbf@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:EKIDEN · 神奈川県立こども医療センター・パーク駅
+ 伝2027 · Kanagawa
+LOCATION:保土ケ谷公園内 サーティーフォー保土ケ谷球場\,
+  神奈川県横浜市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 6 Feb 202
+ 7 · Kanagawa · 神奈川県横浜市\n\nEvents: パーク駅伝チーム
+ 代表者チケット · キッズラン代表者チケット · ボラン
+ ティアスタッフ（大会運営お手伝い)\nStart: check-in from 09
+ :15\nVenue: 保土ケ谷公園内 サーティーフォー保土ケ谷球
+ 場\nEntry: 4 Nov 2026 – 30 Jan 2027 · open\nFee: 無料\nCapacity: 67
+ 人\nOrganiser: Run for Kids\nAbout: 神奈川県立こども医療セン
+ ター RUN for KIDS主催の無料ランイベント！「KCMCキッズラ
+ ン」は親子で1.2km、「KCMCパーク駅伝100」はチームで繋
+ ぐ100分耐久リレー（1人最低1周1.2km）です。早春の保土
+ ケ谷球場を楽しく…\n\nEntry (e-moshicom): https://moshicom.com/15
+ 6258\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/156258
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d08498e9f3c0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:RELAY · “安心エントリー for ランナー” PRESENTS 国
+ 立競技場リレーマラソン(フル第2部 ) · Tokyo
+LOCATION:MUFGスタジアム（国立競技場）\, 東京都新宿区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Tokyo · 東京都新宿区\n\nDistances: 42.195 km · 21.0975 km\nEv
+ ents: 1チーム2名で参加 · 1チーム3名で参加 · 1チーム4名
+ で参加 · 1チーム5名で参加 · 1チーム6名で参加 · 1チー
+ ム7名で参加 · 1チーム8名で参加 · 1チーム9名で参加 · 
+ 1チーム10名で参加 · 1チーム11名で参加\nStart: check-in from
+  14:15\nVenue: MUFGスタジアム（国立競技場）\nEntry: 26 Sep 202
+ 6 – 17 Jan 2027 · open\nFee: ¥18\,700–¥68\,750\nOrganiser: 株式
+ 会社ブースト\nAbout: 【フルリレー】 国立競技場でチー
+ ムで楽しめる「リレーマラソン」を開催！ リレーマラ
+ ソンは走る距離、回数、順番も自由なので上級者も未
+ 経験者も一緒に走ることができます！タスキを繋いで
+ ランニングを楽しみましょう！ 大会名にもある「安心
+ エントリー…\n\nOfficial: https://boost-inc.jp/anshin_kokuritsu/\nEn
+ try (e-moshicom · “安心エントリー for ランナー…): https://
+ moshicom.com/154935\nEntry (e-moshicom · “安心エントリー for ラ
+ ンナー…): https://moshicom.com/154558\nEntry (e-moshicom · “安心
+ エントリー for ランナー…): https://moshicom.com/154934\n\nSourc
+ es: e-moshicom · checked 2 Dec 2026
+URL:https://boost-inc.jp/anshin_kokuritsu/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9d0fe55e0e9a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · エイメイ学院 明成個別 presents 第58回 入間
+ 東部地区駅伝競走大会 · Saitama
+LOCATION:富士見市立南畑小学校体育館（受付）\, 埼玉県富
+ 士見市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Saitama · 埼玉県富士見市\n\nDistances: 21.0975 km · 20 km\nE
+ vents: 駅伝・リレーマラソン · ハーフマラソン・20km\nVen
+ ue: 富士見市立南畑小学校体育館（受付）\nEntry: 1 Nov – 
+ 19 Dec 2026 · open\nFee: ¥3\,000–¥11\,000\nCapacity: 100チーム（
+ 部門ごとの制限は設けない） ※定員になり次第、締め
+ 切り\nOrganiser: 三芳町文化・スポーツ推進課\nAbout: エイ
+ メイ学院 明成個別 presents 第58回 入間東部地区駅伝競走
+ 大会(埼玉県 富士見市立南畑小学校体育館（受付）、202
+ 7年2月7日(日)開催)の開催情報とエントリー方法。\n\nOffi
+ cial: https://www.town.saitama-miyoshi.lg.jp/study/sports/58th-irumatoubut
+ iku-ekidenkyousoutaikai.html\nEntry (Sports Entry): https://www.sportsentr
+ y.ne.jp/event/t/106343\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.town.saitama-miyoshi.lg.jp/study/sports/58th-irumatoubutiku
+ -ekidenkyousoutaikai.html
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-981d6a1ebab8@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · エナジック杯第5回 那覇国際通り駅伝大会 
+ · Okinawa
+LOCATION:那覇市国際通り(てんぶす前広場スタートゴール
+ ）\, 沖縄県那覇市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Okinawa · 沖縄県那覇市\n\nEvents: FUN RUNの部（年齢性別
+ 関係なく楽しく走る部門） · 小学生 低学年の部800m×6
+ 区間（1チーム6名）補欠2名 · 小学生 高学年の部800m×6
+ 区間（1チーム6名）補欠2名\nVenue: 那覇市国際通り(てん
+ ぶす前広場スタートゴール）\nEntry: 1 Dec 2026 – 22 Jan 2027
+  · open\nFee: ¥11\,000–¥12\,000\nOrganiser: 那覇国際通り駅伝
+ 大会実行委員会\nAbout: 沖縄一の繁華街である国際通り
+ を走る駅伝大会。それが、那覇国際通り駅伝大会です
+ 。毎週日曜日に開催されますトランジットマイル（歩
+ 行者天国）を利用した400mを往復する800m×6区間の駅伝大
+ 会。往復コースで、ランナーも応援する方も楽しめる
+ 大会…\n\nOfficial: https://kokusaidouri-junior-ekiden.jimdofree.com/\n
+ Entry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107814\n\nSour
+ ces: Sports Entry · checked 2 Dec 2026
+URL:https://kokusaidouri-junior-ekiden.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Okinawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-26469b04edea@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:RELAY · 大阪フル・リレーマラソンフェスティバル2
+ 027 · Osaka
+LOCATION:長居公園長距離走路上\, 大阪府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Osaka · 大阪府大阪市\n\nDistances: 42.195 km · 23.1 km · 21.
+ 0975 km · 20 km · 3.3 km\nEvents: フルリレーマラソン（42.195km
+ ） · ハーフリレーマラソン（23.1km） · 親子ファミリー
+ ラン（約3.3km）\nStart: 10:00 フルリレーマラソン（42.195km 
+ · 10:00 ハーフリレーマラソン（23.1km · 09:00 親子ファミ
+ リーラン（約3.3km\nVenue: 長居公園長距離走路上\nEntry: 7 O
+ ct 2026 – 20 Jan 2027 · open\nFee: フル・ハーフリレー1人3000
+ 円 親子ファミリー1組3500円\nCapacity: フル・リレー400チ
+ ーム、ハーフ・リレー300チーム、親子ファミリー100組\n
+ Time limits: フルリレーマラソン（42.195km） 5時間 · ハー
+ フリレーマラソン（23.1km） 3時間 · 親子ファミリーラ
+ ン（約3.3km） 40分\nOrganiser: （主催）新日本スポーツ連
+ 盟大阪府連盟 (後援) 株式会社エフエム大阪\nLast edition: 
+ フルリレー172チーム、ハーフリレー69チーム\nAbout: 気の
+ 合った仲間や会社の同僚などでチームを組み、1本のタ
+ スキをみんなで繋ぎます。親子ファミリーランもあり
+ ます。\n\nOfficial: https://njsf-osaka.com/race_fullrelay/\nEntry (RUNN
+ ET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?rac
+ eId=396937&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/even
+ t/t/107437\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://njsf-osaka.com/race_fullrelay/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-edb84d14af8f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 町制施行130周年記念 2027早島町マラソン・
+ 駅伝大会 · Okayama
+LOCATION:早島町役場周辺\, 岡山県都窪郡早島町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Okayama · 岡山県都窪郡早島町\n\nDistances: 10 km · 2.4 km 
+ · 1 km\nEvents: マラソン【一般の部（中学生以上）】（約
+ 10km） · 駅伝【一般の部（中学生以上）】(4名1組） · 
+ 駅伝【小学生の部】（4名1組） · ファンラン（約2.4km）
+  · ミニファンラン（約1km）\nStart: check-in from 07:30\nVenue: 
+ 早島町役場周辺\nEntry: 17 Nov 2026 – 24 Jan 2027 · open\nFee: ¥
+ 1\,500–¥10\,000\nOrganiser: 株式会社 天満屋 ランニング事
+ 業部\nAbout: 昨年人気の「ファンラン」に1㎞の部門も新
+ 設、より多くの方に気軽にご参加いただける大会とな
+ っています。 上位入賞者だけでなく、お楽しみ表彰も
+ いっぱいご用意しました。 マラソン＆駅伝のWエントリ
+ ーも歓迎です！2027早島町マラソン・駅伝大会開…\n\nEnt
+ ry (e-moshicom · 受付中): https://moshicom.com/158535\nEntry (e-moshic
+ om · 申込みサイト変更): https://moshicom.com/158505\n\nSources: e
+ -moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/158535
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Okayama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-693855ba1e22@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第11回おかざき小学生駅伝競走大会/おかざ
+ きハーフリレーマラソン · Aichi
+LOCATION:岡崎市龍北総合運動場 陸上競技場\, 愛知県岡崎
+ 市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Aichi · 愛知県岡崎市\n\nDistances: 21.0975 km · 7.7 km\nEvent
+ s: 小学生駅伝（7.7km） · ハーフリレーマラソン（21.0975k
+ m）\nStart: 10:00 小学生駅伝（7.7km · 13:00 ハーフリレーマ
+ ラソン（21.0975km\nVenue: 岡崎市龍北総合運動場 陸上競技
+ 場\nEntry: 7 Nov – 20 Dec 2026 · open\nFee: 小学生駅伝1チーム4
+ \,000円 ハーフリレーマラソン1人2\,000円\nCapacity: 小学生
+ 駅伝：各部門50チーム ハーフリレーマラソン：各部門70
+ チーム\nTime limits: 小学生駅伝（7.7km） 制限時間なし · 
+ ハーフリレーマラソン（21.0975km） 2時間\nOrganiser: （公
+ 財）岡崎市スポーツ協会\nLast edition: 1\,136人\nAbout: 午前
+ 中に小学生駅伝、午後から高校生以上の方を対象とし
+ たハーフリレーマラソンを開催します。陸上競技場及
+ びサッカー場内を走ることのできる大会です。参加賞
+ 、副賞、地元企業の協賛品のほか、ラッキー賞、トビ
+ 賞もご用意しています。多くの皆様のご参加を…\n\nOffi
+ cial: https://i-sam.co.jp/okazaki-r/\nEntry (RUNNET): https://runnet.jp/en
+ try/runtes/user/pc/competitionDetailAction.do?raceId=398371&div=1\n\nSourc
+ es: RUNNET · checked 2 Dec 2026
+URL:https://i-sam.co.jp/okazaki-r/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7fc74e2d1141@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第13回南山城村 高山ダム駅伝 · Kyoto
+LOCATION:高山ダム\, 京都府相楽郡南山城村
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Kyoto · 京都府相楽郡南山城村\n\nDistances: 10.4 km · 5.2 
+ km · 2.6 km\nEvents: 一般駅伝10.4km（2.6km×4区間） · 個人5.2k
+ m 男子16歳以上（高校可） · 個人5.2km 女子16歳以上（高
+ 校可） · 一般駅伝10.4km（2.6km×4区間）参加賞なし · 個
+ 人5.2km 男子16歳以上（高校可）参加賞なし · 個人5.2km 
+ 女子16歳以上（高校可）参加賞なし\nStart: check-in from 08:0
+ 0\nVenue: 高山ダム\nEntry: 1 Sep 2026 – 13 Jan 2027 · open\nFee: ¥
+ 2\,500–¥12\,000\nOrganiser: 南山城村お茶っぴクラブ\nAbout: 
+ 京都府唯一の村「南山城村」にある高山ダムで、ダム
+ 湖周辺の公道を走る駅伝大会！！\n\nOfficial: http://myvillag
+ e-sc.com/takayama/\nEntry (e-moshicom): https://moshicom.com/150239\n\nSou
+ rces: e-moshicom · checked 2 Dec 2026
+URL:http://myvillage-sc.com/takayama/
+CATEGORIES:Ekiden & Relay,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b10d85ee3911@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第47回 こだいら市民駅伝大会 · Tokyo
+LOCATION:小平市立中央公民館前（スタート、中継、ゴール
+ ）\, 東京都小平市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Tokyo · 東京都小平市\n\nEvents: 駅伝・リレーマラソン
+ \nVenue: 小平市立中央公民館前（スタート、中継、ゴー
+ ル）\nEntry: 20 Oct – 30 Nov 2026 · closed\nFee: ¥1\,500–¥4\,000\
+ nCapacity: 6種目合計：150チーム（先着順）\nOrganiser: 一般
+ 社団法人 小平市スポーツ協会\nAbout: 第47回 こだいら市
+ 民駅伝大会(東京都 小平市立中央公民館前（スタート、
+ 中継、ゴール）、2027年2月7日(日)開催)の開催情報とエ
+ ントリー方法。\n\nOfficial: https://kodaira-sa.org/\nEntry (Sports 
+ Entry): https://www.sportsentry.ne.jp/event/t/106910\n\nSources: Sports En
+ try · checked 2 Dec 2026
+URL:https://kodaira-sa.org/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0f011312c77c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第77回大澤駅伝競走大会 · Tochigi
+LOCATION:清酒開華スタジアム（佐野市運動公園陸上競技場
+ ）\, 栃木県佐野市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Tochigi · 栃木県佐野市\n\nDistances: 42.195 km · 21.0975 km 
+ · 18 km · 11 km\nEvents: 42.195km/7区間/一般男子、高校男子 ·
+  21.0975km/5区間/一般男子 · 21.0975km/5区間/一般・高校女子
+  · 18km/6区間/中学男子 · 11km/5区間/中学女子\nStart: 12:30 4
+ 2.195km/7区間/一般男子、高校男子 · 10:55 21.0975km/5区間/一
+ 般男子 · 10:55 21.0975km/5区間/一般・高校女子 · 09:50 18km/6
+ 区間/中学男子 · 09:00 11km/5区間/中学女子\nVenue: 清酒開
+ 華スタジアム（佐野市運動公園陸上競技場）\nEntry: 1 Dec
+  2026 – 5 Jan 2027 · open\nFee: 一般男子42.195km2万3000円 一般
+ 男子21.0975km1万8000円 一般女子21.0975km1万8000円 高校男子42
+ .195km1万8000円 高校女子21.0975km1万3000円 中学男子18km9000円
+  中学女子11km7000円\nTime limits: 42.195km/7区間/一般男子、高
+ 校男子 なし（繰上スタートあり） · 21.0975km/5区間/一般
+ 男子 なし（繰上スタートあり） · 21.0975km/5区間/一般・
+ 高校女子 なし（繰上スタートあり） · 18km/6区間/中学
+ 男子 なし（繰上スタートあり） · 11km/5区間/中学…\nOrg
+ aniser: 佐野スパルタ倶楽部、佐野市\nLast edition: 191チー
+ ム\nAbout: 本大会は、太平洋戦争で戦死された偉大な長
+ 距離ランナー・大澤龍雄氏の追悼行事として始まり、
+ 長い歴史の中で数多くのランナーを輩出してきました
+ 。陸上競技の普及と競技力の向上を図ると共に地域の
+ 連帯の絆を一層強め、世界の平和を祈念することを目
+ 的に開…\n\nOfficial: https://sano-osawaekiden.net/\nEntry (RUNNET): h
+ ttps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=40
+ 2573&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://sano-osawaekiden.net/
+CATEGORIES:Ekiden & Relay,Kanto,Tochigi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-15d761215c2f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第94回 埼玉県駅伝競走大会(一般等の部) · 
+ Saitama
+LOCATION:熊谷市上川上300 熊谷スポーツ文化公園陸上競技
+ 場\, 埼玉県熊谷市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Saitama · 埼玉県熊谷市\n\nEvents: 駅伝・リレーマラソ
+ ン\nVenue: 熊谷市上川上300 熊谷スポーツ文化公園陸上競
+ 技場\nEntry: 27 Oct – 30 Nov 2026 · closed\nFee: ¥12\,000–¥20\,00
+ 0\nCapacity: 合計100チーム程度（第1～3部：合計70チーム程
+ 度） ［第1部］一般男子の部20チーム ［第2部］市町村
+ 男子の部15チーム ［第3部］高校男子の部35チーム ［第4
+ 部］一般・高校女子の部30チーム ・第1部から第4部…\nO
+ rganiser: 埼玉県駅伝競走大会実行委員会事務局\nAbout: 第9
+ 4回 埼玉県駅伝競走大会（一般等の部）(埼玉県 熊谷市
+ 上川上300 熊谷スポーツ文化公園陸上競技場、2027年2月7
+ 日(日)開催)の開催情報とエントリー方法。\n\nEntry (Sports
+  Entry): https://www.sportsentry.ne.jp/event/t/106869\n\nSources: Sports E
+ ntry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/106869
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1c940e6a374c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:RELAY · 美里町 2時間 リレーマラソン · Saitama
+LOCATION:美里町遺跡の森総合公園\, 埼玉県児玉郡美里町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Saitama · 埼玉県児玉郡美里町\n\nFormat: 2 h\nEvents: ①RUN
+ :男女混合（一般） · ②RUN:男性（一般） · ③RUN:女性（
+ 一般） · ①RUN:男女混合（中学生以下のみ） · ②RUN:男
+ 性（中学生以下のみ） · ③RUN:女性（中学生以下のみ）
+ \nStart: check-in from 09:00\nVenue: 美里町遺跡の森総合公園\nEn
+ try: 5 Nov – 14 Dec 2026 · open\nFee: ¥4\,169–¥8\,443\nOrganiser: 
+ 埼玉県 美里町 教育委員会事務局\nAbout: 埼玉県美里町の
+ 遺跡の森総合公園内に設置されたコースを2時間でどれ
+ だけ周回（約900ｍ）を重ねられるかを競います。■当
+ 日スケジュール 9:00 開場・受付開始 9:45 開会式 10:15 競
+ 技開始 12:30 競技終了 13:00 閉会式…\n\nEntry (e-moshicom): htt
+ ps://moshicom.com/156283\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/156283
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-09599d73e1f8@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:EKIDEN · 【府中市平和都市宣言40周年】第80回府中
+ 駅伝競走大会 · Tokyo
+LOCATION:けやき並木通りフォーリス前\, 東京都府中市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nThu 11 Feb 20
+ 27 · Tokyo · 東京都府中市\n\nDistances: 4.3 km · 3.1 km · 2.3 km
+ \nEvents: 4.1km×5区（1区は4.3km） · 2.9km×5区（1区は3.1km） 
+ · 2.1km×5区（1区は2.3km）\nStart: 09:50 4.1km×5区（1区は4.3km 
+ · 10:00 2.9km×5区（1区は3.1km · 10:00 2.1km×5区（1区は2.3km\nV
+ enue: けやき並木通りフォーリス前\nEntry: 15 Nov – 31 Dec 20
+ 26 · open\nFee: 1チーム5\,000円（中学生の部は無料）\nTime l
+ imits: 4.1km×5区（1区は4.3km） 12時競技終了 · 2.9km×5区（1
+ 区は3.1km） 12時競技終了 · 2.1km×5区（1区は2.3km） 12時競
+ 技終了\nOrganiser: 府中市・府中市陸上競技協会\nLast editio
+ n: 約2\,085人\nAbout: 今回大会で第80回を迎える府中駅伝競
+ 走大会を開催いたします。市民陸上競技場を基点とし
+ た市街地コースで開催予定となっておりますので、過
+ 去に参加された方はもとより、初挑戦となるチームの
+ 参加もお持ちしております。1本の「タスキ」をチーム
+ 全員で繋…\n\nEntry (RUNNET · 府中市平和都市宣言40周年): 
+ https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3
+ 99434&div=1\nEntry (RUNNET · 府中市平和都市宣言40周年): https:
+ //runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404514&
+ div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=399434&div=1
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e68e684bab5f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:EKIDEN · 市長杯第79回大阪市民駅伝競走大会(一般の
+ 部、高校の部) · Osaka
+LOCATION:ヤンマーフィールド長居・公園周回コース\, 大阪
+ 府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nThu 11 Feb 20
+ 27 · Osaka · 大阪府大阪市\n\nEvents: 一般の部（早期割引
+ ）先着20チーム · 一般の部 · 高校の部（早期割引）先
+ 着20チーム · 高校の部 · 女子の部（早期割引）先着20
+ チーム · 女子の部 · 中学生の部（早期割引）先着20チ
+ ーム · 中学生の部 · 中学生女子の部（早期割引）先着
+ 20チーム · 中学生女子の部\nStart: check-in from 08:00\nVenue: 
+ ヤンマーフィールド長居・公園周回コース\nEntry: 16 Nov 2
+ 026 – 21 Jan 2027 · open\nFee: ¥3\,080–¥5\,500\nOrganiser: 公益
+ 財団法人 大阪陸上競技協会\nAbout: 関西マスターズゲー
+ ムズ 市長杯第７９回大阪市民駅伝競走大会要項 １ 主 
+ 催 大阪市・公益財団法人大阪陸上競技協会 ２ 共 催 関
+ 西マスターズゲームズ実行委員会 ３ 協 力 ...\n\nEntry (e-
+ moshicom · 市長杯第７９回大阪市民駅伝競走大会…): https
+ ://moshicom.com/152206\nEntry (e-moshicom · 市長杯第７９回大阪
+ 市民駅伝競走大会…): https://moshicom.com/158706\n\nSources: e-mo
+ shicom · checked 2 Dec 2026
+URL:https://moshicom.com/152206
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9bfd6c8e62c7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:EKIDEN · 第7回宝ヶ池小学生・1.5km個人競走大会 兼 
+ 小学生駅伝大会 · Kyoto
+LOCATION:くるっとパーク宝ヶ池公演狐坂駐車場すぐ横の公
+ 園内にて受付\, 京都府京都市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nThu 11 Feb 20
+ 27 · Kyoto · 京都府京都市\n\nDistances: 1.5 km\nEvents: 【6年・
+ 男子】1.5km個人種目 · 【6年・女子】1.5km個人種目 · 【5
+ 年・男子】1.5km個人種目 · 【5年・女子】1.5km個人種目 
+ · 【4年・女子】1.5km個人種目 · 【4年・男子】1.5km個人
+ 種目 · 【男女混合】3年生・2年生・1年生一斉スタート1
+ .5km · 駅伝(男子2名・女子2名)\nStart: check-in from 08:40\nVenue
+ : くるっとパーク宝ヶ池公演狐坂駐車場すぐ横の公園内
+ にて受付\nEntry: 30 Oct 2026 – 1 Feb 2027 · open\nFee: ¥2\,100–
+ ¥7\,200\nOrganiser: ORC(オキランニングクラブ/ プロランニ
+ ングコーチ沖 和彦)\nAbout: 小学生の駅伝大会&1.5km個人競
+ 走大会を行います。 駅伝は6年生の部(男子2名・女子2名
+ )・混合の部(5年生参加可能)を募集します。4人で繋ぐ駅
+ 伝です。 1.5km個人競走は1年生から6年生までの募集を行
+ います。寒い日ですが走りが好きな…\n\nOfficial: http://ok
+ i-kazuhiko.com/\nEntry (e-moshicom): https://moshicom.com/157328\n\nSource
+ s: e-moshicom · checked 2 Dec 2026
+URL:http://oki-kazuhiko.com/
+CATEGORIES:Ekiden & Relay,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-44f5950ab805@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RELAY · ネッツトヨタ徳島PRESENTS 第7回エフエム徳島
+ 42.195kmリレーマラソンin徳島中央公園 · Tokushima
+LOCATION:徳島中央公園\, 徳島県徳島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Tokushima · 徳島県徳島市\n\nDistances: 42.195 km\nEvents: 42.
+ 195kmリレー\nStart: 10:00\nVenue: 徳島中央公園\nEntry: 20 Nov 202
+ 6 – 20 Jan 2027 · open\nFee: 大人1人3600円 小人（中学生以下
+ ）1人1900円\nCapacity: 150チーム\nTime limits: 42.195kmリレー 4
+ 時間\nOrganiser: 株式会社エフエム徳島\nLast edition: 128チー
+ ム1222名\nAbout: 先着150チーム！大切な仲間・家族と襷を
+ 繋ぎ、景観美しい徳島中央公園を楽しんで走ってくだ
+ さい！ 皆様の御参加を心よりお待ちしております。\n\n
+ Entry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAc
+ tion.do?raceId=395858&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=395858&div=1
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Tokushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fa4ad0ccf1de@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RELAY · 九産大@2時間エンジョイ!リレーマラソン · 
+ Fukuoka
+LOCATION:九州産業大学キャンパス\, 福岡県福岡市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Fukuoka · 福岡県福岡市\n\nFormat: 2 h\nEvents: 1チーム成
+ 人4名で参加 · 1チーム 成人5名で参加 · 1チーム成人6名
+ で参加 · 1チーム成人7名で参加 · 1チーム成人8名で参
+ 加 · 1チーム成人9名で参加 · 1チーム成人10名で参加 · 
+ 1チーム成人11名で参加 · 1チーム成人12名で参加 · 1チ
+ ーム成人13名で参加\nStart: check-in from 08:30\nVenue: 九州産
+ 業大学キャンパス\nEntry: 30 Oct 2026 – 17 Jan 2027 · open\nFee:
+  ¥14\,000–¥70\,000\nCapacity: 170人\nOrganiser: クラスマッチ事
+ 務局\nAbout: 「産九スポーツ〜走ってつなごう！キャン
+ パスラン♪」は、九州産業大学の学生が企画・運営に
+ 参画する地域連携型ランイベントです。子どもから大
+ 人まで、記録への挑戦や仲間とのタスキリレーなど、
+ 誰もが主役になれる一日。抽選会（リレーマラソン限
+ 定）やフ…\n\nOfficial: https://class-match.net/kyusan_run/\nEntry (e
+ -moshicom): https://moshicom.com/157102\n\nSources: e-moshicom · checked 
+ 2 Dec 2026
+URL:https://class-match.net/kyusan_run/
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Fukuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c08e5221238b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:EKIDEN · 第13回姫路城駅伝大会 · Hyogo
+LOCATION:姫路城 東卸屋敷跡公園\, 兵庫県姫路市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Hyogo · 兵庫県姫路市\n\nEvents: １チーム５人でエン
+ トリー\nStart: check-in from 06:00\nVenue: 姫路城 東卸屋敷跡公
+ 園\nEntry: 1 Nov – 25 Dec 2026 · open\nFee: ¥15\,000\nOrganiser: 姫
+ 路城駅伝実行委員会\nAbout: 姫路城を見渡せるコースな
+ ので、景色も楽しみながら走れるのがこの駅伝の魅力
+ 。初参加の人も5年ぶりにリベンジしたい人も、この機
+ 会を逃さないで。【大会要項】 ●主催：姫路城駅伝実
+ 行委員会 ●開催日時：2027年2月14日（日） 朝７時５０
+ 分スタ…\n\nOfficial: http://www.himejijyo-ekiden.com/index.php?menuin
+ dex=1\nEntry (e-moshicom): https://moshicom.com/155893\n\nSources: e-moshi
+ com · checked 2 Dec 2026
+URL:http://www.himejijyo-ekiden.com/index.php?menuindex=1
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-95ce88749f56@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RELAY · 第20回大分うみたまごシーサイドたすきリ
+ レー · Oita
+LOCATION:大分マリーンパレス水族館「うみたまご」特設会
+ 場\, 大分県大分市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Oita · 大分県大分市\n\nDistances: 20 km · 10 km · 5 km · 3
+  km\nEvents: たすきリレー（20km） · たすきリレー（10km） 
+ · 仮装の部（5km） · ファミリーの部（3km）\nStart: 11:10 
+ たすきリレー（20km · 11:15 たすきリレー（10km · 10:00 仮
+ 装の部（5km · 10:40 ファミリーの部（3km\nVenue: 大分マリ
+ ーンパレス水族館「うみたまご」特設会場\nEntry: 1 Oct 20
+ 26 – 9 Jan 2027 · open\nFee: 1人3\,000円 ファミリー1チーム5\,
+ 000円\nCapacity: 4部門合わせて先着100チーム\nTime limits: た
+ すきリレー（20km） 2時間30分 · たすきリレー（10km） 1
+ 時間30分 · 仮装の部（5km） 30分 · ファミリーの部（3km
+ ） 30分\nOrganiser: 大分市陸上競技協会、大分合同新聞社\
+ nLast edition: 115チーム（652人）\nAbout: 高崎山と別府湾に
+ はさまれ、美しい自然に囲まれたうみたまご水族館特
+ 設会場がスタート、ゴール地点！コースは絶景の別府
+ 湾を眺めながらの最高のロケーションです。家族や仲
+ 間と楽しくたすきをつなぎいい汗を流しましょう！今
+ 回から仮装の部が新設されました！\n\nEntry (RUNNET): https:
+ //runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398033&
+ div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398033&div=1
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Oita
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a89d8e228615@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:EKIDEN · 第26回和歌山県市町村対抗ジュニア駅伝競
+ 走大会 · Wakayama
+LOCATION:紀三井寺公園陸上競技場～県庁前\, 和歌山県和歌
+ 山市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Wakayama · 和歌山県和歌山市\n\nEvents: スポーツボラ
+ ンティア\nStart: check-in from 08:30\nVenue: 紀三井寺公園陸上
+ 競技場～県庁前\nEntry: 1 Sep – 27 Nov 2026 · closed\nFee: 無料
+ \nCapacity: 300人\nOrganiser: 和歌山県スポーツ課\nAbout: 第26
+ 回和歌山県市町村対抗ジュニア駅伝競走大会でのボラ
+ ンティアスタッフを募集します。第26回和歌山県市町村
+ 対抗ジュニア駅伝競走大会でのボランティアスタッフ
+ を募集します。 ◆主な業務 ・選手の走路確保 ・車両
+ の交通整理 ・道路横断者の交通整…\n\nOfficial: https://www
+ .pref.wakayama.lg.jp/prefg/022600/jrekiden/d00216987.html\nEntry (e-moshic
+ om): https://moshicom.com/147846\n\nSources: e-moshicom · checked 2 Dec 2
+ 026
+URL:https://www.pref.wakayama.lg.jp/prefg/022600/jrekiden/d00216987.html
+CATEGORIES:Ekiden & Relay,Kansai,Wakayama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7fc483158c16@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RELAY · 第2回 TOGOリレーマラソン · Aichi
+LOCATION:新城総合公園空の広場\, 愛知県新城市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Aichi · 愛知県新城市\n\nDistances: 21.0975 km\nEvents: 21km
+ リレーマラソン\nStart: 10:00\nVenue: 新城総合公園空の広場
+ \nEntry: 1 Oct – 25 Dec 2026 · open\nFee: 中学生以上3\,000円、
+ 小学生1\,500円\nCapacity: 100チーム\nTime limits: 21kmリレーマ
+ ラソン 3時間\nOrganiser: 新城市東郷体育振興会\nLast edition
+ : 120名\nAbout: 舞台は「長篠・設楽原の戦い」が行われた
+ 愛知県新城総合公園！歴史ロマンあふれる東郷地域の
+ 豊かな自然の中、みんなで楽しくタスキをつなぐリレ
+ ーマラソンを開催します。ガチで走るもよし、和気あ
+ いあいと楽しむもよし。職場の仲間や家族、友人と一
+ 緒に、笑…\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/
+ competitionDetailAction.do?raceId=398377&div=1\n\nSources: RUNNET · check
+ ed 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398377&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2cfc6c210b16@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:EKIDEN · 青葉昌幸杯 第63回秩父駅伝競走大会 · Saita
+ ma
+LOCATION:秩父ミューズパーク センターハウス\, 埼玉県秩
+ 父市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Saitama · 埼玉県秩父市\n\nEvents: 第１部 一般男子の
+ 部 · 第１部 高校男子の部 · 第２部 一般女子の部 · 第
+ ２部 高校女子の部 · 第３部 一般男女混合の部 · 第４
+ 部 中学男子の部 · 第５部 中学女子の部\nStart: check-in fr
+ om 07:30\nVenue: 秩父ミューズパーク センターハウス\nEntry:
+  6 Nov – 25 Dec 2026 · open\nFee: ¥4\,000–¥10\,000\nOrganiser: 一
+ 般社団法人秩父市スポーツ協会\nAbout: 秩父ミューズパ
+ ーク内で行う駅伝競走大会。第50回大会より靑葉昌幸先
+ 生より冠をいただき、回を重ねています。 秩父ミュー
+ ズパーク内で周回する全５区間（中学生は６区間）の
+ たすきリレー。１周6.2kmを3周、計18.6kmを一般・高校生
+ は5人、中…\n\nOfficial: https://chichibu-sports.jp/\nEntry (e-moshic
+ om): https://moshicom.com/157485\n\nSources: e-moshicom · checked 2 Dec 2
+ 026
+URL:https://chichibu-sports.jp/
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-73cb52e40e66@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:EKIDEN · 金沢区第54回ロードレース大会・第33回小
+ 学生駅伝大会 · Kanagawa
+LOCATION:横浜市 海の公園及び八景島（5km・10kmのみ）\, 神
+ 奈川県横浜市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 20 Feb 20
+ 27 · Kanagawa · 神奈川県横浜市\n\nDistances: 10 km · 5 km · 3 k
+ m · 1.5 km · 1.2 km\nEvents: 5Km未満 · 駅伝・リレーマラソン
+  · 5Km · 10Km\nVenue: 横浜市 海の公園及び八景島（5km・10km
+ のみ）\nEntry: open\nFee: ¥1\,700–¥6\,400\nOrganiser: 金沢区役
+ 所地域振興課\nAbout: 横浜マラソン2027チャレンジ枠対象
+ イベント！！（予定）海風を感じながら走ってみませ
+ んか？\n\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/1
+ 07609\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107609
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e81b038cc6fd@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:RELAY · 42.195kmリレーマラソン 第36回国営昭和記念
+ 公園大会 · Tokyo
+LOCATION:国営昭和記念公園敷地内いちょう並木\, 東京都立
+ 川市・昭島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Tokyo · 東京都立川市・昭島市\n\nDistances: 42.195 km\nEve
+ nts: 42.195kmリレー\nStart: 10:30\nVenue: 国営昭和記念公園敷
+ 地内いちょう並木\nEntry: 12 Nov 2026 – 29 Jan 2027 · open\nFee:
+  1人3800円（一般） 1800円（中学以下） 3800円（ストロン
+ グ）\nCapacity: 200チーム\nTime limits: 42.195kmリレー 4時間\nOr
+ ganiser: 42.195kmリレーマラソン協会\nLast edition: 80チーム600
+ 人\nAbout: 仲間を集めてフルマラソン。ビギナーからエ
+ リートまで、平坦で美しい昭和記念公園内を走ります
+ 。ゴールは全員笑顔です。\n\nOfficial: http://www.42195.jp/\nEn
+ try (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailActi
+ on.do?raceId=398383&div=1\nEntry (Sports Entry): https://www.sportsentry.n
+ e.jp/event/t/107795\n\nSources: RUNNET · Sports Entry · checked 2 Dec 20
+ 26
+URL:http://www.42195.jp/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5a366003fa59@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:RELAY · エンジョイリレーマラソン@多摩川 · Kanagawa
+LOCATION:川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集
+ 合場所）\, 神奈川県川崎市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Kanagawa · 神奈川県川崎市\n\nDistances: 30 km · 21.0975 km 
+ · 20 km\nEvents: 駅伝・リレーマラソン · ハーフマラソン
+ ・20km · 親子（ファミリー）\nStart: check-in from 12:00\nVenue:
+  川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集合場
+ 所）\nEntry: 12 Sep 2026 – 7 Feb 2027 · open\nFee: ¥7\,000–¥73\,5
+ 00\nCapacity: 80チーム ※変更になる場合がございますので
+ 予めご了承ください。 ※最低遂行チーム数（5チーム）
+ に満たない場合中止とさせて頂きます。\nOrganiser: 株式
+ 会社ブースト\nAbout: 1人で走るのも飽きてきた・・・実
+ 力差があって仲間と一緒に走れない・・・そんな方は
+ この「エンジョイリレーマラソン」にご参加ください
+ ！リレーマラソンは走る距離、回数、順番も自由なの
+ で上級者も未経験者も一緒に走ることができます！ラ
+ ンニングイベン…\n\nOfficial: https://boost-inc.jp/enjoy_relay/eve
+ nt/ev_20270221.html\nEntry (Sports Entry): https://www.sportsentry.ne.jp/e
+ vent/t/107222\nEntry (e-moshicom): https://moshicom.com/152119\n\nSources:
+  Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://boost-inc.jp/enjoy_relay/event/ev_20270221.html
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b971795ff5d7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:EKIDEN · 京都マラソン2027 ペア駅伝 · Kyoto
+LOCATION:1区：たけびしスタジアム京都（西京極総合運動
+ 公園内）2区：京都府立植物園
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Kyoto · 京都府京都市\n\nDistances: 42.195 km\nEvents: 42.195k
+ mペア駅伝\nStart: 09:00\nVenue: 1区：たけびしスタジアム京
+ 都（西京極総合運動公園内）2区：京都府立植物園\nEntry
+ : 16 Jul – 31 Aug 2026 · closed\nFee: ペア駅伝34\,000円（1組2人
+ ）\nCapacity: ペア駅伝250組500人【抽選大会、締切日8/31】\
+ nTime limits: 42.195kmペア駅伝 6時間、関門8ヶ所（予定）\nOr
+ ganiser: 京都市、一般財団法人京都陸上競技協会\nLast edit
+ ion: 1万5991人（フルマラソン） 239組478人（ペア駅伝）\nN
+ otes: 全日本マラソンランキング対象 · RUNNET 大会100撰\nA
+ bout: 京都マラソン2027（フルマラソン）と同じコースを2
+ 人1組のペアで駅伝を行います。第1走者はたけびしスタ
+ ジアム京都（西京極総合運動公園内）をスタートし、
+ 京都府立植物園でタスキを受けた第2走者は平安神宮前
+ のフィニッシュを目指します。\n\nOfficial: https://www.kyoto-
+ marathon.com/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/comp
+ etitionDetailAction.do?raceId=395814&div=1\n\nSources: RUNNET · checked 2
+  Dec 2026
+URL:https://www.kyoto-marathon.com/
+CATEGORIES:Ekiden & Relay,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2e3b5847bc10@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:RELAY · 日刊スポーツ杯 第12回EXPOリレーマラソン日
+ 本選手権 IN 万博記念公園 · Osaka
+LOCATION:万博記念公園自然文化園内 東の広場\, 大阪府吹
+ 田市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Osaka · 大阪府吹田市\n\nDistances: 42.195 km · 10 km · 5 km
+  · 4 km · 2 km\nEvents: 42.195kmリレー · 10km · 4km · 2km\nStart: 
+ 11:30 42.195kmリレー · 11:30 10km · 10:30 4km · 10:30 2km\nVenue: 
+ 万博記念公園自然文化園内 東の広場\nEntry: 27 Aug 2026 – 
+ 29 Jan 2027 · open\nFee: ■42.195kmリレー1人4000円（小中学以
+ 下3000円）■10km4000円■4km2000円■2kmファミリーマラソン1
+ 組3500円\nCapacity: ■42.195kmリレー100組■10km/4km各70人■2km
+ ファミリーマラソン100組\nTime limits: 42.195kmリレー 5時間 
+ · 10km 2時間 · 4km 40分 · 2km 40分\nOrganiser: EXPOリレーマラ
+ ソン日本選手権実行委員会\nLast edition: 798人\nAbout: 新年
+ から熱く！ リレーマラソン日本一に挑戦！\n\nOfficial: ht
+ tps://www.actrep-sports.com/relaymarathon/expo-osaka/\nEntry (RUNNET): htt
+ ps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3981
+ 34&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/1069
+ 19\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.actrep-sports.com/relaymarathon/expo-osaka/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5c180f08345f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:EKIDEN · 第16回高砂浜風駅伝大会 · Hyogo
+LOCATION:新浜公園\, 兵庫県高砂市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Hyogo · 兵庫県高砂市\n\nEvents: 競技部門 · ファン駅
+ 伝部門\nStart: check-in from 08:00\nVenue: 新浜公園\nEntry: 1 Oct 
+ – 21 Dec 2026 · open\nFee: ¥12\,000\nOrganiser: 高砂浜風駅伝大
+ 会実行委員会 事務局\nAbout: 3.1km×5区間 （競技部門(50チ
+ ーム)、ファン駅伝部門(200チーム)\n\nEntry (e-moshicom): https
+ ://moshicom.com/154329\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/154329
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8cd39c8b7787@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:EKIDEN · 第3回 Ark館ヶ森ごっつお駅伝 · Iwate
+LOCATION:Ark館ヶ森\, 岩手県一関市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Iwate · 岩手県一関市\n\nEvents: 第3回Ark館ヶ森ごっつ
+ お駅伝（１チーム4名）\nStart: check-in from 07:00\nVenue: Ark館
+ ヶ森\nEntry: 1 Oct 2026 – 20 Jan 2027 · open\nFee: ¥24\,000\nOrganis
+ er: エコール館ヶ森\nAbout: 高低差200ｍの館ヶ森高原を駆
+ け抜けよう！ 第３回の開催となります「Ark館ヶ森ごっ
+ つお駅伝」は、美味しい食事と、お土産チケット、Ark
+ 館ヶ森生産品のお振舞いが付いた特典盛り沢山な駅伝
+ 大会です。さらに、今回の優勝チームには、館ヶ森高
+ 原豚…\n\nEntry (e-moshicom): https://moshicom.com/153703\n\nSources: e
+ -moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/153703
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6d93fc5de74f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:RELAY · ヤンマースタジアム長居ランフェス【リレ
+ ーマラソンの部】 · Osaka
+LOCATION:大阪市東住吉区 ヤンマースタジアム長居\, 大阪
+ 府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nTue 23 Feb 20
+ 27 · Osaka · 大阪府大阪市\n\nDistances: 42.195 km · 21.0975 km ·
+  20 km\nEvents: ハーフマラソン・20km · フルマラソン · 駅
+ 伝・リレーマラソン\nStart: check-in from 11:00\nVenue: 大阪市
+ 東住吉区 ヤンマースタジアム長居\nEntry: 18 Sep 2026 – 31 
+ Jan 2027 · open\nFee: ¥8\,400–¥47\,000\nCapacity: 200チーム\nOrgan
+ iser: スポーツワン ランニング事務局\nAbout: ▼大会のイ
+ チオシポイント！●世界陸上も行われた聖地・長居を
+ 走れる！●大会限定グッズの販売●10月・12月の長居通
+ 常大会で現地エントリー実施\n\nOfficial: https://sportsone.jp/
+ yanmar-stadium/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event
+ /t/107346\nEntry (e-moshicom · フルリレーマラソンの部): https:
+ //moshicom.com/154529\nEntry (e-moshicom · ハーフリレーマラソン
+ の部): https://moshicom.com/154474\n\nSources: Sports Entry · e-moshico
+ m · checked 2 Dec 2026
+URL:https://sportsone.jp/yanmar-stadium/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0d8865ebfb42@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:RELAY · 名城公園リレーマラソン · Aichi
+LOCATION:名城公園 北園広場\, 愛知県名古屋市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Feb 20
+ 27 · Aichi · 愛知県名古屋市\n\nDistances: 21.0975 km · 10.5 km\n
+ Events: ハーフリレー 約21km · クオーターリレー 約10.5km\n
+ Start: 11:00\nVenue: 名城公園 北園広場\nEntry: 3 Nov 2026 – 31 J
+ an 2027 · open\nFee: ＜リレーマラソン（ハーフ・クオータ
+ ー）＞高校生以上3\,500円/人 小学生・中学生2\,000円/人 
+ ※チーム登録料マラソン保険代を含む\nCapacity: リレー
+ マラソン（ハーフ/クオーター)合計120チーム\nTime limits: 
+ ハーフリレー 約21km 3時間 · クオーターリレー 約10.5km 2
+ 時間\nOrganiser: さわやか健康運営事務局\nAbout: 2027年2月28
+ 日（日）名古屋市の「名城公園」でリレーマラソンを
+ 開催！タスキを繋ぎ、仲間と力を合わせゴールを目指
+ す。家族や友達、会社の仲間、サークルのメンバーと
+ 一緒に走り、応援し、喜びを分かち合うことで絆が深
+ まる特別な一日に。走る楽しさ…\n\nOfficial: https://skr-mar
+ athon.jp/meijo/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/co
+ mpetitionDetailAction.do?raceId=402233&div=1\n\nSources: RUNNET · checked
+  2 Dec 2026
+URL:https://skr-marathon.jp/meijo/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3615a0d37cc9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:RELAY · 平和堂HATOスタジアム第4回e-radio42.195kmチャ
+ リティー・リレーマラソン · Shiga
+LOCATION:彦根総合スポーツ公園 平和堂HATOスタジアム\, 滋
+ 賀県彦根市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 6 Mar 202
+ 7 · Shiga · 滋賀県彦根市\n\nDistances: 42.195 km · 10 km\nEvents:
+  42.195kmリレーマラソン 一般部門 · 42.195kmリレーマラソ
+ ン 男女混合部門 · 42.195kmリレーマラソン 女子部門 · 42
+ .195kmリレーマラソン 職場仲間部門 · 42.195kmリレーマラ
+ ソン ファミリー部門 · 42.195kmリレーマラソン 中学生部
+ 門 · 42.195kmリレーマラソン マスターズ部門…\nStart: 11:3
+ 0 42.195kmリレーマラソン 一般部門 · 11:30 42.195kmリレーマ
+ ラソン 男女混合部門 · 11:30 42.195kmリレーマラソン 女子
+ 部門 · 11:30 42.195kmリレーマラソン 職場仲間部門 · 11:30 
+ 42.195kmリレーマラソン ファミリー… …\nVenue: 彦根総合
+ スポーツ公園 平和堂HATOスタジアム\nEntry: 22 Aug 2026 – 16
+  Feb 2027 · open\nFee: 1人3\,800円 中学以下2\,000円 ファミリ
+ ーラン（親子1組）3\,800円\nCapacity: 10kmラン：300名 ファ
+ ミリーラン：100組 42.195kmリレーマラソン：250チーム\nTim
+ e limits: 42.195kmリレーマラソン 一般部門 4時間 · 42.195km
+ リレーマラソン 男女混合部門 4時間 · 42.195kmリレーマ
+ ラソン 女子部門 4時間 · 42.195kmリレーマラソン 職場仲
+ 間部門 4時間 · 42.195kmリレーマラソン ファミリー部門 4
+ 時間\nOrganiser: e-radio リレーマラソン実行委員会\nLast edit
+ ion: 175チーム\nAbout: エフエム滋賀のパーソナリティが大
+ 会を盛り上げます！チームの仲間と襷をつなぎ、42.195km
+ を走りきろう！！今回は個人10kmランと親子で走るファ
+ ミリーランもあります。\n\nEntry (RUNNET): https://runnet.jp/ent
+ ry/runtes/user/pc/competitionDetailAction.do?raceId=397473&div=1\nEntry (S
+ ports Entry): https://www.sportsentry.ne.jp/event/t/106708\n\nSources: RUN
+ NET · Sports Entry · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397473&div=1
+CATEGORIES:Ekiden & Relay,Kansai,Shiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8595561d4738@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:RELAY · 第5回 大阪淀川リレーマラソン · Osaka
+LOCATION:大阪市淀川区西中島1丁目1－地先 淀川河川公園西
+ 中島地区野球場\, 大阪府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 6 Mar 202
+ 7 · Osaka · 大阪府大阪市\n\nDistances: 21.0975 km · 20 km · 10 k
+ m\nEvents: 10Km · 駅伝・リレーマラソン · ハーフマラソン
+ ・20km\nStart: check-in from 12:00\nVenue: 大阪市淀川区西中島1
+ 丁目1－地先 淀川河川公園西中島地区野球場\nEntry: 2 Oct 
+ 2026 – 28 Feb 2027 · open\nFee: ¥7\,200–¥40\,200\nCapacity: ［10km
+ リレーマラソン］先着50組（全部門共通） ［20kmリレー
+ マラソン］先着50組（全部門共通） ※定員になり次第
+ 、締め切り\nOrganiser: 一般財団法人スポーツ＆ライフ振
+ 興財団\nAbout: 家族や仲間、同僚とたすきを繋ごう！仲
+ 間や家族、同僚とたすきをつなぐ楽しさを味わえます
+ ！みんなで力を合わせた証を共有できます！各部門1位
+ には賞品として「銀座千疋屋 フルーツゼリー」を贈呈\
+ n\nOfficial: https://sportsone.jp/running/relay-marathon/\nEntry (Sports E
+ ntry): https://www.sportsentry.ne.jp/event/t/107949\nEntry (e-moshicom): h
+ ttps://moshicom.com/155451\n\nSources: Sports Entry · e-moshicom · check
+ ed 2 Dec 2026
+URL:https://sportsone.jp/running/relay-marathon/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d8ff7eee3993@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:RELAY · フラワーリレーマラソンin国営昭和記念公
+ 園2027 · Tokyo
+LOCATION:国営昭和記念公園「うんどう広場」\, 東京都
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Mar 202
+ 7 · Tokyo · 東京都\n\nFormat: 3 h · 2 h · 1 h\nEvents: 3時間リ
+ レーマラソン 一般の部 · 3時間リレーマラソン ファミ
+ リーの部 · 3時間リレーマラソン 会社の部 · 2時間リレ
+ ーマラソン 一般の部 · 2時間リレーマラソン ファミリ
+ ーの部 · 2時間リレーマラソン 会社の部 · 1時間リレー
+ マラソン 一般の部 · 1時間リレーマラソン ファミリー
+ の部 · 1時間リレーマラソン 会社の部…\nVenue: 国営昭
+ 和記念公園「うんどう広場」\nFee: ¥3\,600–¥49\,200\n\nOffi
+ cial: https://www.shining-foundation.org/flower-marathon\nEntry (LAWSON DO
+ ! SPORTS): https://do.l-tike.com/app/dss/race/detail?acd=3n1Hibtb6Co\n\nSo
+ urces: LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://www.shining-foundation.org/flower-marathon
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-dfb9d037ffeb@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:RELAY · 彩湖リレーマラソン2027 · Saitama
+LOCATION:彩湖・道満グリーンパーク内 陸上競技場\, 埼玉
+ 県戸田市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Mar 202
+ 7 · Saitama · 埼玉県戸田市\n\nDistances: 25 km · 2 km\nEvents: 
+ ペアラン2km · 親子ラン2km · 25kmリレーマラソン\nStart: 10
+ :30 ペアラン2km · 10:30 親子ラン2km · 11:00 25kmリレーマラ
+ ソン\nVenue: 彩湖・道満グリーンパーク内 陸上競技場\nEn
+ try: 1 Oct – 31 Dec 2026 · open\nFee: リレー1チーム22\,500円（
+ 中学生・高校生の部は1チーム7\,500円）、ペアラン1チー
+ ム4\,000円、親子ラン1チーム4\,000円 ※いずれも保険料含
+ ・税込み\nCapacity: リレー120チーム ペア・親子あわせて1
+ 00チーム\nOrganiser: 一般社団法人Running Silent Spirit\nAbout: 
+ 『TA•SU•KIの力を未来へと！』ランナー達に人気の彩
+ 湖は緑が多くきれいなロケーション。会社の仲間や友
+ 人・家族と心を繋ぐきずなを作りませんか？ランニン
+ グ初心者もアスリートも楽しめる大会です。元オリン
+ ピック選手を初め箱根・都大路で活躍した…\n\nOfficial: 
+ https://running-ss.sakura.ne.jp/saiko/\nEntry (RUNNET): https://runnet.jp/
+ entry/runtes/user/pc/competitionDetailAction.do?raceId=396574&div=1\nEntry
+  (Sports Entry): https://www.sportsentry.ne.jp/event/t/106409\n\nSources: 
+ RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://running-ss.sakura.ne.jp/saiko/
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b2c3ccbfe0a7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:RELAY · 瀬戸内市DAGASHIリレーマラソン2027 · Okayama
+LOCATION:瀬戸内市邑久スポーツ公園野球場\, 岡山県瀬戸内
+ 市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Mar 202
+ 7 · Okayama · 岡山県瀬戸内市\n\nDistances: 10 km\nEvents: 3時間
+ 耐久リレーマラソン · 10キロミニリレーマラソン · ち
+ びっこDAGASHIチャレンジ（150m）\nStart: 09:45 3時間耐久リ
+ レーマラソン · 09:45 10キロミニリレーマラソン · 11:00 
+ ちびっこDAGASHIチャレンジ（150m\nVenue: 瀬戸内市邑久スポ
+ ーツ公園野球場\nEntry: 1 Nov 2026 – 24 Jan 2027 · open\nFee: 【
+ 3時間耐久リレーマラソン】4人チーム14\,000円（1人3\,500
+ 円）、5人チーム16\,500円（1人3\,300円）、6人チーム18\,000
+ 円（1人3\,000円）、7人チーム19\,600円（1人2\,800円）、8人
+ チーム20\,000円（1人2\,500円）、9人チーム22\,500円（1人2\,
+ 500…\nCapacity: 各種目60チーム\nTime limits: 3時間耐久リレ
+ ーマラソン 3時間 · 10キロミニリレーマラソン 1時間30
+ 分\nOrganiser: 特定非営利活動法人瀬戸内市スポーツ協会\
+ nAbout: 昨年よりパワーアップ！岡山県瀬戸内市の特徴と
+ なる駄菓子を元に楽しめる新しいリレーマラソン大会
+ を開催します！\n\nOfficial: https://dagashi-relaymarathon.org/\nEnt
+ ry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailActio
+ n.do?raceId=400573&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://dagashi-relaymarathon.org/
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Okayama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e38bfe2266f4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:EKIDEN · 第42回安城市民デンパーク駅伝大会 · Aichi
+LOCATION:安城産業文化公園デンパーク\, 愛知県安城市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Mar 202
+ 7 · Aichi · 愛知県安城市\n\nDistances: 16.2 km · 10.9 km · 8.7 k
+ m\nEvents: 一般1部（16.2km） · 一般2部（16.2km） · 一般3部
+ （16.2km） · 一般4部（16.2km） · U15男子（16.2km） · 一般
+ 女子（10.9km） · U15女子（10.9km） · エンジョイ（8.7km）\
+ nStart: 09:30 一般1部（16.2km · 09:30 一般2部（16.2km · 09:32 
+ 一般3部（16.2km · 09:32 一般4部（16.2km · 09:32 U15男子（16.2
+ km …\nVenue: 安城産業文化公園デンパーク\nEntry: 5 Dec 2026 
+ – 31 Jan 2027 · opens 5 Dec 2026\nFee: 【一般1～4部】1チーム6\
+ ,000円 【一般女子】1チーム5\,000円 【エンジョイ】1チー
+ ム4\,000円 【U15男子/U15女子】1チーム1\,000円\nCapacity: 280
+ チーム\nOrganiser: 安城市、安城市教育委員会、公益財団
+ 法人安城市スポーツ協会、安城シティマラソ ン・安城
+ 市民デンパーク駅伝大会実行委員会\nAbout: デンパーク
+ とその周辺道路をコースとして開催します。ご家族や
+ ご友人、職場の皆様との思い出作りにぜひご参加くだ
+ さい。\n\nOfficial: https://www.city.anjo.aichi.jp/tanoshimu/sports/den
+ nparkekidenn/42thdenparkekiden.html\nEntry (RUNNET): https://runnet.jp/ent
+ ry/runtes/user/pc/competitionDetailAction.do?raceId=400593&div=1\n\nSource
+ s: RUNNET · checked 2 Dec 2026
+URL:https://www.city.anjo.aichi.jp/tanoshimu/sports/dennparkekidenn/42thden
+ parkekiden.html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-559a2c36db59@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RELAY · エンジョイリレーマラソン@多摩川 · Kanagawa
+LOCATION:川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集
+ 合場所）\, 神奈川県川崎市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 13 Mar 20
+ 27 · Kanagawa · 神奈川県川崎市\n\nDistances: 30 km · 21.0975 km 
+ · 20 km\nEvents: 駅伝・リレーマラソン · ハーフマラソン
+ ・20km · 親子（ファミリー）\nStart: check-in from 12:00\nVenue:
+  川崎市高津区諏訪2丁目7-23 諏訪いこいの広場（集合場
+ 所）\nEntry: 6 Oct 2026 – 28 Feb 2027 · open\nFee: ¥7\,000–¥73\,5
+ 00\nCapacity: 80チーム ※変更になる場合がございますので
+ 予めご了承ください。 ※最低遂行チーム数（5チーム）
+ に満たない場合中止とさせて頂きます。\nOrganiser: 株式
+ 会社ブースト\nAbout: 1人で走るのも飽きてきた・・・実
+ 力差があって仲間と一緒に走れない・・・そんな方は
+ この「エンジョイリレーマラソン」にご参加ください
+ ！リレーマラソンは走る距離、回数、順番も自由なの
+ で上級者も未経験者も一緒に走ることができます！ラ
+ ンニングイベン…\n\nOfficial: https://boost-inc.jp/enjoy_relay/eve
+ nt/ev_20270313.html\nEntry (Sports Entry): https://www.sportsentry.ne.jp/e
+ vent/t/107343\nEntry (e-moshicom): https://moshicom.com/154610\n\nSources:
+  Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://boost-inc.jp/enjoy_relay/event/ev_20270313.html
+CATEGORIES:Ekiden & Relay,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-75e931ae6f5e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RELAY · 第2回 ENJOY RELAYマラソン淀川 · Osaka
+LOCATION:淀川河川敷公園西中島地区野球場\, 大阪府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 13 Mar 20
+ 27 · Osaka · 大阪府大阪市\n\nDistances: 42.195 km · 21.0975 km ·
+  10 km\nEvents: 42kmの部 · 21kmの部 · ファミリー10kmの部\nSta
+ rt: 10:00\nVenue: 淀川河川敷公園西中島地区野球場\nEntry: 22
+  Apr 2026 – 21 Feb 2027 · open\nFee: 42km1人4000円 21km1人3500円 
+ ファミリー1人3000円 ※中学以下1人2000円\nCapacity: 42km（10
+ 0チーム）・21km（100チーム）・ファミリーの部（50チー
+ ム）\nTime limits: 42kmの部 5時間 · 21kmの部 3時間30分 · フ
+ ァミリー10kmの部 1時間40分\nOrganiser: 株式会社Free bird\nAbo
+ ut: 淀川河川公園のフラットで走りやすいコースを、仲
+ 間と共に完走を目指し、一本のタスキを繋いで完走の
+ 喜びをシェアし合いましょう。\n\nOfficial: https://running-fe
+ sta.jimdofree.com/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc
+ /competitionDetailAction.do?raceId=392053&div=1\nEntry (Sports Entry): htt
+ ps://www.sportsentry.ne.jp/event/t/105807\n\nSources: RUNNET · Sports Ent
+ ry · checked 2 Dec 2026
+URL:https://running-festa.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e6ea81be0fce@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:EKIDEN · いなみ野ため池駅伝・ロードレース · Hyogo
+LOCATION:加古大池管理棟前広場\, 兵庫県加古郡稲美町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Hyogo · 兵庫県加古郡稲美町\n\nDistances: 18 km · 13.5 km 
+ · 6.6 km · 4.5 km · 2.2 km\nEvents: 駅伝6.6km小学生男子 · 駅
+ 伝6.6km小学生女子 · 駅伝6.6km中学生男子 · 駅伝6.6km中学
+ 生女子 · 駅伝6.6km一般ファン · 駅伝13.5km一般男子 · 駅
+ 伝13.5km一般女子 · 駅伝13.5km一般混成 · 駅伝18km一般男
+ 子 · 駅伝18km一般女子\nStart: check-in from 07:30\nVenue: 加古
+ 大池管理棟前広場\nEntry: 22 Oct 2026 – 11 Feb 2027 · open\nFee:
+  ¥2\,000–¥16\,000\nOrganiser: NPO法人稲美町体育協会\nAbout: 
+ 兵庫県で最大のため池である加古大池で 楽しく走りま
+ せんか！ 詳細企画中。 決定次第、大会HPやモシコム内
+ で情報更新していきます。 ※大会HP↓ https://kakoooike.jimd
+ ofree.com/ 主催：NPO法人稲美町体育協…\n\nOfficial: https://ka
+ koooike.jimdofree.com/\nEntry (e-moshicom): https://moshicom.com/152553\n\
+ nSources: e-moshicom · checked 2 Dec 2026
+URL:https://kakoooike.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8ea272da2a9f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RELAY · 神戸新聞・サンテレビ共催 神戸ユニバーリ
+ レーマラソン2027 · Hyogo
+LOCATION:ユニバー記念競技場\, 兵庫県神戸市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Hyogo · 兵庫県神戸市\n\nDistances: 42.195 km · 10 km\nEvents
+ : 42.195kmリレー · 42.195kmリレー（企業対抗） · 10kmリレ
+ ー · 小学生駅伝（10km）\nStart: 11:00 42.195kmリレー · 11:00 
+ 42.195kmリレー（企業対抗 · 09:30 10kmリレー · 09:30 小学生
+ 駅伝（10km\nVenue: ユニバー記念競技場\nEntry: 30 Oct 2026 – 
+ 26 Feb 2027 · open\nFee: 42.195kmリレー/企業対抗リレー 1人2500
+ 円 10kmリレー1人2000円(小学生1500円) 小学生駅伝1チーム75
+ 00円\nTime limits: 42.195kmリレー 4時間30分 · 42.195kmリレー（
+ 企業対抗） 4時間30分\nOrganiser: 特定非営利活動法人神戸
+ アスリートタウンクラブ\nLast edition: 約1300人\nAbout: 神戸
+ 総合運動公園の早春を満喫しながら身近な仲間でタス
+ キをつなげて、マラソンしましょう！\n\nOfficial: http://ko
+ berelay.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=398367&div=1\nEntry (Sports Entry): https://ww
+ w.sportsentry.ne.jp/event/t/107460\n\nSources: RUNNET · Sports Entry · c
+ hecked 2 Dec 2026
+URL:http://koberelay.jp/
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1c71a7b030dc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:EKIDEN · 第14回 加須ふじの里駅伝大会 · Saitama
+LOCATION:加須市外川355 騎西総合体育館「ふじアリーナ」\,
+  埼玉県加須市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Saitama · 埼玉県加須市\n\nDistances: 3 km · 1.5 km\nEvents: 
+ 駅伝・リレーマラソン\nVenue: 加須市外川355 騎西総合体
+ 育館「ふじアリーナ」\nEntry: 4 Jan – 29 Jan 2027 · opens 4 Ja
+ n 2027\nFee: ¥6\,000\nCapacity: ［1.5km×5人］80チーム ［3.0km×5
+ 人］100チーム ※定員になり次第、締切り\nOrganiser: 加須
+ ふじの里駅伝大会実行委員会事務局\nAbout: 第14回 加須
+ ふじの里駅伝大会(埼玉県 加須市外川355 騎西総合体育
+ 館「ふじアリーナ」、2027年3月14日(日)開催)の開催情報
+ とエントリー方法。\n\nEntry (Sports Entry): https://www.sportsent
+ ry.ne.jp/event/t/107826\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107826
+CATEGORIES:Ekiden & Relay,Kanto,Saitama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-db6ae1b966ee@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RELAY · 第5回記念大会 LOVE浜名湖RUN!やらまいか~!た
+ まねぎリレーマラソン2027in浜名湖ガーデンパーク · Shiz
+ uoka
+LOCATION:浜名湖ガーデンパーク特設コース\, 静岡県浜松市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Shizuoka · 静岡県浜松市\n\nDistances: 42.195 km · 21.0975 km
+  · 10 km\nEvents: 42.195kmリレー · ハーフリレー · 10kmリレ
+ ー\nStart: 10:30\nVenue: 浜名湖ガーデンパーク特設コース\nE
+ ntry: 28 Oct 2026 – 1 Mar 2027 · open\nFee: 1人4000円\nCapacity: 約2
+ 00チーム\nTime limits: 42.195kmリレー 4時間30分 · ハーフリ
+ レー 4時間30分 · 10kmリレー 4時間30分\nOrganiser: TEAM・ゼ
+ ロ事務局\nLast edition: 560名\nAbout: ついに第5回を迎えまし
+ た！いつもご参加ありがとうございます！ガーデンパ
+ ークはとても綺麗でお花や草木の中を楽しく走りませ
+ んか～？名物たまねぎ持ってけエイドもご用意します
+ ♪また、きちんと記録計測をして順位、ラップタイム
+ も出しますよ！毎年、大盛…\n\nOfficial: https://team0.jp/\nEn
+ try (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailActi
+ on.do?raceId=402513&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://team0.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9f6a39094c5f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RELAY · 赤穂かきリレーマラソン2027 · Hyogo
+LOCATION:赤穂海浜公園 太陽の丘ステージ前\, 兵庫県赤穂
+ 市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Hyogo · 兵庫県赤穂市\n\nDistances: 42.195 km · 1 km\nEvents:
+  42.195kmリレーマラソン · ファミリーラン 約1km\nStart: 11:
+ 00 42.195kmリレーマラソン · 10:30 ファミリーラン 約1km\nVe
+ nue: 赤穂海浜公園 太陽の丘ステージ前\nEntry: 14 Nov 2026 
+ – 14 Feb 2027 · open\nFee: 42.195kmリレーマラソン1人4300円 フ
+ ァミリーラン1人2000円\nCapacity: リレーマラソン：600名 
+ ファミリーラン：200名\nTime limits: 42.195kmリレーマラソン
+  4時間 · ファミリーラン 約1km 30分\nOrganiser: 赤穂かきリ
+ レーマラソン実行委員会\nLast edition: 530名\nAbout: 緑あふ
+ れる赤穂海浜公園内のコース（1周1.055kmを40周）42.195km
+ をチームリレー（3～15名）で完走を目指そう！ ファミ
+ リーで1周1.055kmを走るファミリーランもあります！ 参
+ 加者全員に新鮮な赤穂坂越産牡蠣の焼ガキ（3個）…\n\n
+ Official: https://ako-oysterrelaymarathon.jimdosite.com/\nEntry (RUNNET): 
+ https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3
+ 98363&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://ako-oysterrelaymarathon.jimdosite.com/
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6be706ed25bf@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:RELAY · 第2回 八尾シティリレーマラソン · Osaka
+LOCATION:八尾市西久宝323 久宝寺緑地内陸上競技場\, 大阪
+ 府八尾市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 20 Mar 20
+ 27 · Osaka · 大阪府八尾市\n\nDistances: 42.195 km · 21.0975 km ·
+  20 km · 10 km\nEvents: 駅伝・リレーマラソン · フルマラソ
+ ン · ハーフマラソン・20km · 10Km · 親子（ファミリー）
+ \nStart: check-in from 09:00\nVenue: 八尾市西久宝323 久宝寺緑地
+ 内陸上競技場\nEntry: 28 May 2026 – 6 Mar 2027 · open\nFee: 無料
+ \nCapacity: ［フルリレー］100チーム ［ハーフリレー］50
+ チーム ［ファミリーの部］50チーム ※定員になり次第
+ 、締め切り\nOrganiser: NPO法人日本ライフロングスポーツ
+ 協会\nAbout: 久宝寺緑地は3つのエリアから構成されてお
+ り各エリアには季節ごとの花々が咲き非常に美しい公
+ 園です。陸上競技場内でリレーマラソンを開催するの
+ でスタンドからチームメンバーが走る姿を眺める事が
+ できます。職場の仲間や友達共に完走する喜び、感動
+ を分か…\n\nOfficial: https://relaymarathon-jlsa.jimdofree.com/\nEntry
+  (Sports Entry): https://www.sportsentry.ne.jp/event/t/105151\nEntry (e-mo
+ shicom · みんなのリレマラ第2回八尾シティリ…): https://m
+ oshicom.com/147544\nEntry (e-moshicom · みんなのリレマラ第2回
+ 八尾シティリ…): https://moshicom.com/147543\nEntry (e-moshicom · 
+ みんなのリレマラ第2回八尾シティリ…): https://moshicom.co
+ m/147545\n\nSources: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://relaymarathon-jlsa.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-469674c49613@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:RELAY · 馬場グループpresents Spinning! 第10回5時間リレ
+ ーマラソン · Nagasaki
+LOCATION:トランスコスモススタジアム長崎内（長崎県立総
+ 合運動公園陸上競技場内）
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 20 Mar 20
+ 27 · Nagasaki · 長崎県諌早市\n\nDistances: 1.4 km\nEvents: 5時間
+ リレーマラソン · ファミリーラン（約1.4km）\nStart: 10:00
+  5時間リレーマラソン · 09:15 ファミリーラン（約1.4km\nV
+ enue: トランスコスモススタジアム長崎内（長崎県立総
+ 合運動公園陸上競技場内）\nEntry: 1 Nov 2026 – 15 Feb 2027 ·
+  open\nFee: 5時間リレーマラソン1人3500円 ファミリーラン1
+ 人2000円\nCapacity: 5時間リレー500チーム(予定） 、ファミ
+ リーラン200名(予定）\nTime limits: 5時間リレーマラソン 5
+ 時間 · ファミリーラン（約1.4km） 20分\nOrganiser: NBC長崎
+ 放送\nLast edition: 1836人\nAbout: Spinning！1本のたすきをつな
+ ぎ、職場の仲間や友達、家族との絆を深めながら楽し
+ く走りましょう。多くの笑顔があふれる大会です。\n\nO
+ fficial: https://www.nbc-nagasaki.co.jp/run/\nEntry (RUNNET): https://runn
+ et.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401574&div=1\
+ n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.nbc-nagasaki.co.jp/run/
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Nagasaki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1dea6ab3019e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RELAY · ぴあ presents 第2回 札幌リレーマラソン in プ
+ レミストドーム · Hokkaido
+LOCATION:屋内アリーナのコース上に設定\, 北海道札幌市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Hokkaido · 北海道札幌市\n\nDistances: 42.195 km · 21.0975 km
+ \nEvents: ハーフリレー（21km） · フルリレー（42km）\nStart
+ : 10:40 ハーフリレー（21km · 13:30 フルリレー（42km\nVenue: 
+ 屋内アリーナのコース上に設定\nEntry: 5 Nov 2026 – 7 Mar 20
+ 27 · open\nFee: 1名4\,500円\nCapacity: ハーフリレー 350チーム
+ 、フルリレー 350チーム\nTime limits: ハーフリレー（21km）
+  2時間30分 · フルリレー（42km） 4時間30分\nOrganiser: ぴあ
+ ライブクリエイティブ株式会社\nLast edition: ハーフリレ
+ ー 65チーム、フルリレー 75チーム\nAbout: 積雪のないラ
+ ンコース！家族と仲間とたすきをつないで、プレミス
+ トドームを満喫しよう！\n\nEntry (RUNNET): https://runnet.jp/ent
+ ry/runtes/user/pc/competitionDetailAction.do?raceId=401613&div=1\n\nSource
+ s: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401613&div=1
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f621464857ae@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:EKIDEN · 第2回 HAT 神戸パークあおぞら駅伝大会 · Hy
+ ogo
+LOCATION:神戸市中央区脇浜海岸通1-4-1 HAT神戸なぎさ公園\, 
+ 兵庫県神戸市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Hyogo · 兵庫県神戸市\n\nDistances: 5 km · 1.2 km\nEvents: 
+ 親子（ファミリー） · 5Km未満 · 駅伝・リレーマラソン
+ \nStart: check-in from 09:00\nVenue: 神戸市中央区脇浜海岸通1-4-
+ 1 HAT神戸なぎさ公園\nEntry: 18 Oct 2026 – 28 Feb 2027 · open\nFe
+ e: ¥3\,960–¥19\,250\nCapacity: ［親子ランの部］合計150組 
+ ［駅伝の部］合計80組 ※定員になり次第、締切り\nOrgani
+ ser: あおぞらマラソン事務局\nAbout: 親子で・仲間で！神
+ 戸の海風を感じて走る、笑顔広がる第2回大会！小学生
+ 駅伝・一般駅伝。大人気の親子ランもあります。神戸
+ の海、ベイサイド最高のロケーション！年度末仲間で
+ 絆と思い出\n\nOfficial: https://aozorarun.com/lp/270321knp/\nEntry (S
+ ports Entry): https://www.sportsentry.ne.jp/event/t/107621\nEntry (e-moshi
+ com): https://moshicom.com/156570\nEntry (LAWSON DO! SPORTS): https://do.l
+ -tike.com/app/dss/race/detail?acd=g4M4nRK_BlV\n\nSources: Sports Entry · 
+ e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://aozorarun.com/lp/270321knp/
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-231c02a9bfc7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RELAY · 第2回みちのく春風リレーマラソン · Miyagi
+LOCATION:湖畔のひろば\, 宮城県川崎町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Miyagi · 宮城県川崎町\n\nDistances: 42.195 km · 21.0975 km 
+ · 2 km · 1.4 km · 1 km\nEvents: リレーマラソン 42.195kmの部 (1
+ 周約1.4km×30周) · リレーマラソン 21.0975kmの部 (1周約1.4km
+ ×15周) · キッズラン(2km) コース約2周 · 親子ラン(1km) コ
+ ース約1周\nStart: 10:30 リレーマラソン 42.195kmの部 (1… · 
+ 10:30 リレーマラソン 21.0975kmの部… · 10:10 キッズラン(2k
+ m · 10:00 親子ラン(1km\nVenue: 湖畔のひろば\nEntry: 20 Nov 2026
+  – 8 Feb 2027 · open\nFee: リレーマラソン：(4～10名)1人3\,50
+ 0円 (11～15名)1チーム38\,000円 / キッズラン：1人2\,500円 / 
+ 親子ラン：1組3\,500円 ※入園料･参加賞･保険料含む 
+ ※お申し込み後の減員による参加料の返金不可。予め
+ ご了承ください。\nCapacity: リレーマラソン：42.195knの部
+  150チーム・21.0975kmの部 100チーム / キッズラン(2km)：100
+ 名 / 親子ラン(1km)：100組\nTime limits: リレーマラソン 42.19
+ 5kmの部 (1周約1.4km×30周) 4時間 · リレーマラソン 21.0975km
+ の部 (1周約1.4km×15周) 2時間30分 · キッズラン(2km) コー
+ ス約2周 15分 · 親子ラン(1km) コース約1周 15分\nOrganiser: 
+ 仙台放送エンタープライズ・国営みちのく杜の湖畔公
+ 園\nLast edition: 842名\nAbout: 春の風が心地よい「みちのく
+ 杜の湖畔公園」で、笑顔があふれるランイベント開催
+ ！仲間とたすきをつなぐリレーマラソンは、42.195kmと21.
+ 0975kmの2つの距離から選べます。家族で楽しめる親子ラ
+ ンやキッズランも！自然あふれる湖畔公園で…\n\nOfficia
+ l: https://www.michinoku-harukazerun.com\nEntry (RUNNET): https://runnet.j
+ p/entry/runtes/user/pc/competitionDetailAction.do?raceId=399893&div=1\n\nS
+ ources: RUNNET · checked 2 Dec 2026
+URL:https://www.michinoku-harukazerun.com
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-367e5586d369@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:EKIDEN · 第37回多摩湖駅伝大会 supported by 株式会社
+ ロンド・スポーツ · Tokyo
+LOCATION:都立狭山公園\, 東京都東大和市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Tokyo · 東京都東大和市\n\nDistances: 32.9 km · 9.7 km · 8.
+ 2 km · 2.4 km\nEvents: 多摩湖周回コース 一般の部 駅伝32.88k
+ m（8.22km×4区間） · 公園周回コース 一般の部 駅伝9.68km
+ （2.42km×4区間） · 公園周回コース 一般女子の部 駅伝9.
+ 68km（2.42km×4区間） · 公園周回コース 壮年の部 駅伝9.68
+ km（2.42km×4区間） · 公園周回コース 中学男子の部 駅伝
+ 9.68…\nStart: 09:20 多摩湖周回コース 一般の部 駅伝32.88…
+  · 09:30 公園周回コース 一般の部 駅伝9.68km… · 09:30 公
+ 園周回コース 一般女子の部 駅伝9.68… · 09:30 公園周回
+ コース 壮年の部 駅伝9.68km… · 10:30 公園周回コース 中
+ 学男子の部 駅伝9.68… …\nVenue: 都立狭山公園\nEntry: 12 No
+ v 2026 – 15 Jan 2027 · open\nFee: 多摩湖周回コース一般の部1
+ チーム1万2000円、公園周回コース一般・一般女子・壮年
+ の部1チーム1万円、中学1チーム3000円、小学1チーム2000
+ 円\nCapacity: 多摩湖周回コース250チーム、公園周回コー
+ ス200チーム\nOrganiser: 東大和市、特定非営利活動法人東
+ 大和市スポーツ協会\nLast edition: 399チーム\nAbout: 爽やか
+ な風が吹き抜ける、春の多摩湖畔が舞台。4人1組の駅伝
+ 形式でタスキをつなぎます。日本女子フルマラソン発
+ 祥地の東大和市で仲間と一緒に走りませんか？\n\nOfficia
+ l: https://tamako-ekiden.com/\nEntry (RUNNET): https://runnet.jp/entry/run
+ tes/user/pc/competitionDetailAction.do?raceId=401033&div=1\n\nSources: RUN
+ NET · checked 2 Dec 2026
+URL:https://tamako-ekiden.com/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-533f24cc6018@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:RELAY · BOOSTランニングフェスタ in 味の素スタジア
+ ム リレーマラソン · Tokyo
+LOCATION:調布市西町376-3 味の素スタジアム\, 東京都調布市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nMon 22 Mar 20
+ 27 · Tokyo · 東京都調布市\n\nDistances: 42.195 km · 30 km · 21.0
+ 975 km · 20 km\nEvents: 駅伝・リレーマラソン · ハーフマラ
+ ソン・20km · フルマラソン\nStart: check-in from 11:15\nVenue: 
+ 調布市西町376-3 味の素スタジアム\nEntry: 1 Nov 2026 – 28 Fe
+ b 2027 · open\nFee: ¥17\,600–¥80\,300\nCapacity: 各150チーム ※
+ お申し込みは定員に達し次第終了となります。予めご
+ 了承ください。\nOrganiser: 株式会社ブースト\nAbout: BOOST
+ ランニングフェスタ in 味の素スタジアムとは味の素ス
+ タジアムで、チームで楽しめる「リレーマラソン」を
+ 開催！リレーマラソンは走る距離、回数、順番も自由
+ なので上級者も未経験者も一緒に走ることができます
+ ！マラソン大会オフシーズンはチ…\n\nOfficial: https://boos
+ t-inc.jp/ajista/event/ev_20270322.html\nEntry (Sports Entry): https://www.
+ sportsentry.ne.jp/event/t/107689\nEntry (e-moshicom): https://moshicom.com
+ /157093\n\nSources: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://boost-inc.jp/ajista/event/ev_20270322.html
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-55766f820a87@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:RELAY · 三菱UFJカードpresents 第5回MUFGスタジアム(国
+ 立競技場)リレーマラソン supported by ぴあ · Tokyo
+LOCATION:国立競技場内の特設コース上に設置\, 東京都新宿
+ 区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nMon 22 Mar 20
+ 27 · Tokyo · 東京都新宿区\n\nDistances: 42.195 km · 21.0975 km ·
+  1.3 km\nEvents: フルリレー（約42km） · ハーフリレー（約2
+ 1km） · 親子ペアラン（約1.3km） 小学生の部 · 親子ペア
+ ラン（約1.3km） 未就学児の部\nStart: 13:45 フルリレー（
+ 約42km · 11:20 ハーフリレー（約21km · 10:50 親子ペアラン
+ （約1.3km · 10:30 親子ペアラン（約1.3km\nVenue: 国立競技場
+ 内の特設コース上に設置\nEntry: 17 Sep 2026 – 7 Mar 2027 · op
+ en\nFee: 【リレー】1名5\,000円【親子ペアラン】1組5\,000円
+ \nCapacity: 【リレー】各500組【親子ペアラン】各部門300
+ 組\nTime limits: フルリレー（約42km） 4時間30分 · ハーフ
+ リレー（約21km） 2時間20分 · 親子ペアラン（約1.3km） 
+ 小学生の部 15分 · 親子ペアラン（約1.3km） 未就学児の
+ 部 20分\nOrganiser: 【主催】ぴあライブクリエイティブ株
+ 式会社 【共催】三菱UFJニコス株式会社\nLast edition: 2024
+ 年実績：1\,420組6\,500名\nAbout: アスリートと同じ景色を
+ 体感！春の国立競技場を、家族と仲間とたすきをつな
+ いで駆け抜けよう！\n\nOfficial: https://pia-running.jp/kokuritsu-
+ run/202703/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=398174&div=1\nEntry (Sports Entry): https://ww
+ w.sportsentry.ne.jp/event/t/106927\n\nSources: RUNNET · Sports Entry · c
+ hecked 2 Dec 2026
+URL:https://pia-running.jp/kokuritsu-run/202703/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b036a2394582@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:RELAY · みんなのリレマラ 第7回長居公園リレーマ
+ ラソン · Osaka
+LOCATION:ヤンマースタジアム長居南側広場\, 大阪府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 27 Mar 20
+ 27 · Osaka · 大阪府大阪市\n\nDistances: 42.195 km · 21.0975 km ·
+  10 km\nEvents: 42kmリレーマラソン · 21kmリレーマラソン · 
+ 10kmファミリーリレー\nStart: 10:00 42kmリレーマラソン · 10
+ :02 21kmリレーマラソン · 13:00 10kmファミリーリレー\nVenue
+ : ヤンマースタジアム長居南側広場\nEntry: 4 Apr 2026 – 7 M
+ ar 2027 · open\nFee: 42km 1人4000円、21km・10km 1人3500円、中学
+ 生以下2000円\nCapacity: 42km・21km 各100チーム ／ 10km 50チー
+ ム\nTime limits: 42kmリレーマラソン 5時間 · 21kmリレーマラ
+ ソン 3時間 · 10kmファミリーリレー 2時間\nOrganiser: NPO法
+ 人日本ライフロングスポーツ協会\nLast edition: 1100名\nAbou
+ t: 陸上競技を始め世界大会などを数多く開催している
+ 長居公園を職場の仲間とラン友などと一緒にフルマラ
+ ソン、ハーフマラソンを完走しよう！一つの目標に向
+ かって完走した時の達成感はリレーマラソンでしか味
+ わえません。みなさまのご参加を心よりお待ち申し上
+ …\n\nOfficial: https://relaymarathon-jlsa.jimdofree.com/\nEntry (RUNNET)
+ : https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId
+ =391133&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t
+ /105146\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://relaymarathon-jlsa.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e334c177416d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:RELAY · みんなのリレマラ第2回八尾シティリレーマ
+ ラソン(21Km) · Osaka
+LOCATION:陸上競技場\, 大阪府八尾市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 27 Mar 20
+ 27 · Osaka · 大阪府八尾市\n\nDistances: 42.195 km · 21.0975 km ·
+  10 km\nEvents: リレーマラソン21Km2名 · リレーマラソン21Km
+ 3名 · リレーマラソン21Km4名 · リレーマラソン21Km5名 · 
+ リレーマラソン21Km6名 · リレーマラソン21Km7名 · リレ
+ ーマラソン21Km8名 · リレーマラソン21Km9名 · リレーマ
+ ラソン21Km10名 · リレーマラソン21Km11名\nStart: check-in from
+  09:00\nVenue: 陸上競技場\nEntry: 15 Dec 2025 – 28 May 2026 · clos
+ ed\nFee: ¥2\,000–¥73\,500\nOrganiser: NPO法人日本ライフロン
+ グスポーツ協会\nAbout: 八尾市は久宝寺緑地陸上競技場
+ にて開催いたします。 第2回八尾シティリレーマラソン
+ は、陸上競技場内を周回コースとなります。 観覧席か
+ らは生駒山を綺麗に眺めることができてチームメイト
+ が走る姿も一望できますよ。 フラットなコースをチー
+ ムの仲間と…\n\nOfficial: https://relaymarathon-jlsa.jimdofree.com/\
+ nEntry (e-moshicom · みんなのリレマラ第2回八尾シティリ…
+ ): https://moshicom.com/143671\nEntry (e-moshicom · みんなのリレマ
+ ラ第2回八尾シティリ…): https://moshicom.com/143669\nEntry (e-mo
+ shicom · みんなのリレマラ第2回八尾シティリ…): https://m
+ oshicom.com/143676\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://relaymarathon-jlsa.jimdofree.com/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-21c9de2b7ce1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RELAY · 【第4回】よかまち糸島リレーマラソンフェ
+ スティバル · Fukuoka
+LOCATION:糸島市運動公園\, 福岡県糸島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Mar 20
+ 27 · Fukuoka · 福岡県糸島市\n\nFormat: 4 h\nEvents: キッズラ
+ ン 親子ラン · キッズラン 低学年の部 · キッズラン 高
+ 学年の部 · ４時間耐久 ソロの部 · ４時間耐久リレー 
+ ２名 · ４時間耐久リレー 3名 · ４時間耐久リレー 4名 
+ · ４時間耐久リレー 5名以上 · 追加Tシャツ（サイズ内
+ 訳はアンケートよりご指定ください）\nStart: check-in from 
+ 08:00\nVenue: 糸島市運動公園\nEntry: 1 Dec 2026 – 31 Jan 2027 · 
+ open\nFee: 無料–¥22\,000\nOrganiser: よかまちみらいプロジ
+ ェクト\nAbout: 仲間とタスキをつなぐリレーマラソンか
+ ら、親子で楽しめるラン、子どもたちが主役のキッズ
+ ランまで。糸島市運動公園で、春の一日を一緒に楽し
+ みましょう。仮装での参加も大歓迎です！\n\nEntry (e-mosh
+ icom): https://moshicom.com/156198\n\nSources: e-moshicom · checked 2 Dec
+  2026
+URL:https://moshicom.com/156198
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Fukuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b32f9fa04bf2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RELAY · にし阿波のリレーマラソン in ぶぶるパーク
+  The Third · Tokushima
+LOCATION:ぶぶるパークみかも（後日郵送する最終案内に詳
+ 細を記載）\, 徳島県三好郡
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Mar 20
+ 27 · Tokushima · 徳島県三好郡\n\nDistances: 42.195 km · 21.0975 k
+ m\nEvents: 42.195kmリレー · 21kmリレー\nStart: 11:00\nVenue: ぶぶ
+ るパークみかも（後日郵送する最終案内に詳細を記載
+ ）\nEntry: 1 Nov 2026 – 14 Mar 2027 · open\nFee: 1人2600円 高校生
+ 以下無料\nCapacity: フル・ハーフ合計150チーム（定員に
+ 達し次第、締切日前でも募集を停止します）\nTime limits:
+  42.195kmリレー 5時間 · 21kmリレー 5時間\nOrganiser: EAST MIYOS
+ HI\nAbout: 年々盛り上がりをみせる当大会。第三回大会が
+ 決定しました！自然豊かなぶぶるパークで春のそよ風
+ とともに駆け抜けてみませんか！？\n\nEntry (RUNNET): https:
+ //runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402493&
+ div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=402493&div=1
+CATEGORIES:Ekiden & Relay,Chugoku & Shikoku,Tokushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2685d3ed3c70@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RELAY · 淡路夢舞台リレーマラソン2027 · Hyogo
+LOCATION:淡路市 淡路夢舞台 園内 野外劇場南側芝生広場（
+ スタート・ゴール）\, 兵庫県淡路市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Mar 20
+ 27 · Hyogo · 兵庫県淡路市\n\nDistances: 42.195 km · 10 km · 2 km
+ \nEvents: 駅伝・リレーマラソン · 親子（ファミリー） ·
+  10Km\nStart: check-in from 08:45\nVenue: 淡路市 淡路夢舞台 園内
+  野外劇場南側芝生広場（スタート・ゴール）\nEntry: 26 O
+ ct 2026 – 12 Mar 2027 · open\nFee: 無料–¥4\,000\nCapacity: ［リ
+ レー］50組 ［ファミリー］50組 ［10km］50名 ※定員にな
+ り次第、締め切り\nOrganiser: 淡路夢舞台リレーマラソン
+ 実行員会事務局\nAbout: 近年のマラソンや駅伝人気の中
+ 、一般のジョギング愛好者にも競技を楽しんでいただ
+ けるという趣旨でリレーマラソン大会が各地で催され
+ ています。ランニング仲間の交流と市民の健康増進を
+ 目的のイベントですが、公園や広場などの振興という
+ 目的でもよく行われ…\n\nOfficial: https://www.ts-agency.net/awaj
+ iyumebutai-relay/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/eve
+ nt/t/107672\nEntry (e-moshicom): https://moshicom.com/157039\n\nSources: S
+ ports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://www.ts-agency.net/awajiyumebutai-relay/
+CATEGORIES:Ekiden & Relay,Kansai,Hyogo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-abb02870c4c2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RELAY · 第3回 那須ガーデンアウトレットリレーマ
+ ラソン · Tochigi
+LOCATION:那須ガーデンアウトレット\, 栃木県那須塩原市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Mar 20
+ 27 · Tochigi · 栃木県那須塩原市\n\nEvents: 小学生低学年（
+ 1・2・3年）の部 4名 · 小学生低学年（1・2・3年）の部 5
+ 名 · 小学生低学年（1・2・3年）の部 6名 · 小学生高学
+ 年（4・5・6年）の部 3名 · 小学生高学年（4・5・6年）
+ の部 4名 · 小学生高学年（4・5・6年）の部 5名 · 小学
+ 生高学年（4・5・6年）の部 6名 · 一般の部（中学生以
+ 上） 3名…\nStart: check-in from 06:30\nVenue: 那須ガーデンア
+ ウトレット\nEntry: 4 Nov 2026 – 10 Mar 2027 · open\nFee: ¥4\,000
+ –¥12\,000\nOrganiser: 株式会社アミューズメントファクト
+ リーGUYS\nAbout: 第3回 那須ガーデンアウトレットリレー
+ マラソン 通常では、走ることの出来ないアウトレット
+ の中をたすきをつないで駆け抜けるレースになります
+ 。（１周850m３名〜６名） 買い物でしか訪れたことのな
+ い場所を走るワクワク感をぜひ楽しんでください〜…\n
+ \nEntry (e-moshicom): https://moshicom.com/157530\n\nSources: e-moshicom 
+ · checked 2 Dec 2026
+URL:https://moshicom.com/157530
+CATEGORIES:Ekiden & Relay,Kanto,Tochigi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-aee3bdd23885@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:RELAY · 富士北麓リレーマラソン · Yamanashi
+LOCATION:富士北麓公園\, 山梨県富士吉田市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 17 Apr 20
+ 27 · Yamanashi · 山梨県富士吉田市\n\nDistances: 5 km · 3 km · 
+ 1.5 km\nEvents: ファンラン1.5km（キッズ） · ファンラン3km
+ （キッズ） · ファンラン1.5km（ファミリー） · 4時間チ
+ ーム · 4時間個人\nStart: 10:30 ファンラン1.5km（キッズ · 
+ 11:00 ファンラン3km（キッズ · 10:30 ファンラン1.5km（フ
+ ァミリー · 12:00 4時間チーム · 12:00 4時間個人\nVenue: 富
+ 士北麓公園\nEntry: 30 Oct 2026 – 31 Jan 2027 · open\nFee: ファ
+ ンラン（キッズ1.5km・3km）1\,000円 ファンラン（ファミ
+ リー）2\,000円 4時間チーム（2～8名）1名あたり 6\,500円 4
+ 時間個人 7\,000円\nCapacity: ファンラン（キッズ1.5km）50名
+  ファンラン（キッズ3km）50名 ファンラン（ファミリー
+ ）50組100名 4時間チーム 2～8名 200チーム 4時間個人 100名
+ \nTime limits: ファンラン1.5km（キッズ） 20分 · ファンラ
+ ン3km（キッズ） 50分 · ファンラン1.5km（ファミリー） 2
+ 0分 · 4時間チーム 4時間 · 4時間個人 4時間\nOrganiser: チ
+ ャレンジ富士五湖実行委員会\nAbout: 世界遺産・富士山
+ の雄大な麓で、大人も子どももみんなで楽しみません
+ か。低学年のファミリーは安心の1.5km、高学年のキッズ
+ は1.5kmと3kmから自分に合った距離を選べます。大人は仲
+ 間とタスキをつなぐリレーに加え、個人で挑む4時間走
+ も用意。\n\nOfficial: https://www.r-wellness.com/fuji5/hokuroku-relay/
+ \nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=402213&div=1\nEntry (Sports Entry): https://www.sportsent
+ ry.ne.jp/event/t/107485\nEntry (LAWSON DO! SPORTS): https://do.l-tike.com/
+ app/dss/race/detail?acd=-L7LoMMLb6H\n\nSources: RUNNET · Sports Entry · 
+ LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://www.r-wellness.com/fuji5/hokuroku-relay/
+CATEGORIES:Ekiden & Relay,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4bafbf9884a5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:RELAY · 第6回 東京豊洲リレーマラソン · Tokyo
+LOCATION:江東区豊洲6-5 豊洲ぐるり公園 特設会場\, 東京都
+ 江東区
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 18 Apr 20
+ 27 · Tokyo · 東京都江東区\n\nDistances: 21.0975 km · 20 km · 10 
+ km\nEvents: 10Km · 駅伝・リレーマラソン · ハーフマラソ
+ ン・20km\nStart: check-in from 12:00\nVenue: 江東区豊洲6-5 豊洲
+ ぐるり公園 特設会場\nEntry: 11 Nov 2026 – 11 Apr 2027 · open\n
+ Fee: ¥7\,200–¥40\,200\nCapacity: ［10kmリレーマラソン］先着
+ 50組（全部門共通） ［20kmリレーマラソン］先着50組（
+ 全部門共通） ※定員になり次第、締め切り\nOrganiser: 一
+ 般財団法人スポーツ＆ライフ振興財団\nAbout: 家族や仲
+ 間、同僚とたすきを繋ごう！仲間や家族、同僚とたす
+ きをつなぐ楽しさを味わえます！みんなで力を合わせ
+ た証を共有できます！各部門1位には賞品として「銀座
+ 千疋屋 フルーツゼリー」を贈呈\n\nOfficial: https://sportsone
+ .jp/running/relay-marathon/\nEntry (Sports Entry): https://www.sportsentry
+ .ne.jp/event/t/107923\nEntry (e-moshicom): https://moshicom.com/156953\n\n
+ Sources: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://sportsone.jp/running/relay-marathon/
+CATEGORIES:Ekiden & Relay,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-52a01d170836@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:RELAY · 第3回かごしま健康の森公園リレーマラソン
+  · Kagoshima
+LOCATION:10時00分（42kmリレー・21kmリレー）13時00分（ファ
+ ミリー10kmリレー）\, 鹿児島県鹿児島市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 25 Apr 20
+ 27 · Kagoshima · 鹿児島県鹿児島市\n\nDistances: 42.195 km · 21.
+ 0975 km · 20 km · 10 km\nEvents: 42kmリレー · 21kmリレー · フ
+ ァミリー10kmリレー\nStart: 10:00 42kmリレー · 10:00 21kmリレ
+ ー · 13:00 ファミリー10kmリレー\nVenue: 10時00分（42kmリレ
+ ー・21kmリレー）13時00分（ファミリー10kmリレー）\nEntry:
+  18 Nov 2026 – 4 Apr 2027 · open\nFee: 42kmリレー1人3500円 21kmリ
+ レー・ファミリー10kmリレー1人3000円 中学生以下1500円\nC
+ apacity: 42kmリレー・21kmリレー各100チーム ファミリー10km
+ リレー50チーム\nTime limits: 42kmリレー 4時間30分 · 21kmリ
+ レー 3時間 · ファミリー10kmリレー 1時間40分\nOrganiser: Sm
+ ile link\nLast edition: 421名\nAbout: かごしま健康の森公園は
+ 、平成元年の市政100周年記念事業として、｢緑豊かな
+ 自然の中に各種の運動施設を配置し、いつでも気軽に
+ 楽しみながら健康運動を行える公園」にてリレーマラ
+ ソン大会を開催いたします。仲間や職場の同僚と共に
+ 完走目指して達成感と…\n\nOfficial: https://www.smilelink-co.co
+ m/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDeta
+ ilAction.do?raceId=397234&div=1\nEntry (Sports Entry): https://www.sportse
+ ntry.ne.jp/event/t/107842\n\nSources: RUNNET · Sports Entry · checked 2 
+ Dec 2026
+URL:https://www.smilelink-co.com/
+CATEGORIES:Ekiden & Relay,Kyushu & Okinawa,Kagoshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1953e7b63a39@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:RELAY · 第6回 大阪淀川リレーマラソン · Osaka
+LOCATION:大阪市淀川区西中島1丁目1－地先 淀川河川公園西
+ 中島地区野球場\, 大阪府大阪市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nThu 29 Apr 20
+ 27 · Osaka · 大阪府大阪市\n\nDistances: 21.0975 km · 20 km · 10 
+ km\nEvents: 10Km · 駅伝・リレーマラソン · ハーフマラソ
+ ン・20km\nStart: check-in from 12:00\nVenue: 大阪市淀川区西中島
+ 1丁目1－地先 淀川河川公園西中島地区野球場\nEntry: 2 Oct
+  2026 – 18 Apr 2027 · open\nFee: ¥7\,200–¥40\,200\nCapacity: ［10k
+ mリレーマラソン］先着50組（全部門共通） ［20kmリレー
+ マラソン］先着50組（全部門共通） ※定員になり次第
+ 、締め切り\nOrganiser: 一般財団法人スポーツ＆ライフ振
+ 興財団\nAbout: 家族や仲間、同僚とたすきを繋ごう！仲
+ 間や家族、同僚とたすきをつなぐ楽しさを味わえます
+ ！みんなで力を合わせた証を共有できます！各部門1位
+ には賞品として「銀座千疋屋 フルーツゼリー」を贈呈\
+ n\nOfficial: https://sportsone.jp/running/relay-marathon/\nEntry (Sports E
+ ntry): https://www.sportsentry.ne.jp/event/t/107951\nEntry (e-moshicom): h
+ ttps://moshicom.com/155456\n\nSources: Sports Entry · e-moshicom · check
+ ed 2 Dec 2026
+URL:https://sportsone.jp/running/relay-marathon/
+CATEGORIES:Ekiden & Relay,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

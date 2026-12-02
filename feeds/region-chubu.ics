@@ -1,0 +1,4920 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Chubu
+NAME:JR27 · Chubu
+X-WR-CALDESC:All confirmed races in Chubu. Running events in Japan during 2
+ 027 compiled from RUNNET · Sports Entry · e-moshicom · LAWSON DO! SPORT
+ S · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+DESCRIPTION:All confirmed races in Chubu. Running events in Japan during 20
+ 27 compiled from RUNNET · Sports Entry · e-moshicom · LAWSON DO! SPORTS
+  · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#4A6FD0
+X-APPLE-CALENDAR-COLOR:#4A6FD0
+BEGIN:VEVENT
+UID:jr27-f15a6ef679cb@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:10K · 第37回 ’27ぎふ元旦マラソン~岐阜県交通遺児
+ 支援チャリティーラン · Gifu
+LOCATION:長良川公園\, 岐阜県岐阜市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nFri 1 Jan 
+ 2027 · Gifu · 岐阜県岐阜市\n\nDistances: 10 km · 5 km\nEvents: 10
+ km · 5km\nStart: 10:30 10km · 10:35 5km\nVenue: 長良川公園\nEntry: 
+ 10 Sep – 20 Nov 2026 · closed\nFee: 高校以上4000円 小中学2000
+ 円\nCapacity: 10km 500人、5km 500人\nTime limits: 10km 1時間30分 ·
+  5km 45分\nOrganiser: NPO法人ぎふ長良川走ろう会、（共催）
+ 岐阜新聞社・岐阜放送\nLast edition: 493人\nAbout: 新春の長
+ 良川、高橋尚子ロードで走り初めをしよう。今年も健
+ やかに、楽しく、自分のペースで完走しよう！ ～岐阜
+ 県交通遺児支援チャリティーラン～\n\nEntry (RUNNET): https:
+ //runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397235&
+ div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397235&div=1
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-48d1381e2272@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:RUN · 第46回富山市元旦マラソン大会 ~リボーン · T
+ oyama
+LOCATION:富山縣護國神社\, 富山県富山市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nFri 1 Jan 
+ 2027 · Toyama · 富山県富山市\n\nEvents: 参加チケット（1名
+ 分・年齢共通）\nStart: check-in from 08:00\nVenue: 富山縣護國
+ 神社\nEntry: 1 Nov – 21 Dec 2026 · open\nFee: ¥1\,000\nOrganiser: 
+ アスリッシュ陸上クラブ\nAbout: 2027年の良いスタートを
+ 切るために、走ろう！一年の健康と良い年を願う、縁
+ 起のよい走り初め。1月1日、富山縣護國神社発着・神通
+ 川沿い3.7km。アスリッシュが大会を継承します。事前1\,
+ 000円、e-moshicom・ランナー店頭で受付。ボ…\n\nOfficial: ht
+ tps://athriche.com/2026/10/31/gantan-marathon2027/\nEntry (e-moshicom): ht
+ tps://moshicom.com/155150\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://athriche.com/2026/10/31/gantan-marathon2027/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a46633b314ca@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:10K · 第72回村上市元旦マラソン · Niigata
+LOCATION:村上体育館付近\, 新潟県村上市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nFri 1 Jan 
+ 2027 · Niigata · 新潟県村上市\n\nDistances: 10 km · 5 km · 3 km 
+ · 2 km · 1 km\nEvents: 10km · 5km · 3km · 2km · 1km\nStart: 10:40 10
+ km · 10:50 5km · 10:25 3km · 09:55 2km · 09:50 1km\nVenue: 村上体
+ 育館付近\nEntry: 9 Oct – 25 Nov 2026 · closed\nFee: 一般4\,500円
+  高校生以下2\,000円 ペア1人3\,000円（高校生以下2\,000円
+ ）\nTime limits: 10km 1時間10分 · 5km なし · 3km なし · 2km な
+ し · 1km なし\nOrganiser: 村上市、村上市教育委員会、村
+ 上市スポーツ協会\nLast edition: 1\,133人\nAbout: 全国屈指の
+ 歴史を誇る「村上市元旦マラソン大会」。新年の幕開
+ けに城下町の風情が残る街「村上」をさわやかに走っ
+ てみませんか？\n\nOfficial: https://www.murakami-gantan.com\nEntry 
+ (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.d
+ o?raceId=397696&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.murakami-gantan.com
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ee691492436c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:HALF · 庄内緑地新春初マラソン2027 · Aichi
+LOCATION:庄内緑地公園内コース\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nMon 4 Jan 2027 · Aichi
+  · 愛知県名古屋市\n\nDistances: 21.0975 km · 10 km · 5 km\nEvent
+ s: ハーフマラソン · 10kmレース · 5kmレース\nStart: 10:00\nV
+ enue: 庄内緑地公園内コース\nEntry: 20 Oct – 15 Dec 2026 · ope
+ n\nFee: 全種目3\,000円\nCapacity: 500名\nTime limits: ハーフマラ
+ ソン 3時間 · 10kmレース 2時間 · 5kmレース 1時間\nOrganiser
+ : ナゴラン マラソントレーニング事務局\nLast edition: 380
+ 名\nAbout: 新年のはじめに…楽しく走ってみませんか！
+ ラン友や家族と一緒に楽しく… 初めてのマラソン大会
+ … トレーニングの一環として… どんな方も気軽に参加
+ できる大会です！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes
+ /user/pc/competitionDetailAction.do?raceId=398392&div=1\n\nSources: RUNNET
+  · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398392&div=1
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2f0ae5a5fcb2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:RUN · 【27年1月】ランフェスin豊橋 · Aichi
+LOCATION:豊橋市陸上競技場\, 愛知県豊橋市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nTue 5 Jan 
+ 2027 · Aichi · 愛知県豊橋市\n\nEvents: 駅伝付きランニング
+ クリニック（小学生） · トラックを体感！400mラン（初
+ めての方、初心者向け タイム年令問わず） · JOG！！（
+ ゆっくりジョギング20分） · 小学生1～3年生600m · 小学
+ 生4～6年生1000m · 中学生1500m · 中学生3000m · 高校・一般
+ 1500m · 高校・一般3000m · ボランティア\nStart: check-in from 
+ 10:00\nVenue: 豊橋市陸上競技場\nEntry: 30 Nov 2026 – 3 Jan 2027 
+ · open\nFee: 無料–¥1\,500\nOrganiser: ランフェス事務局\nAbou
+ t: 「ちびっ子から大人まで、みんなで楽しく走るんだ
+ 」 21年3月から元実業団ランナーが始めた走る楽しさを
+ 体感できるイベントです。 豊橋で行われる非公式の陸
+ 上競技会です。 初心者大歓迎！初めての陸上トラック
+ レースデビューや、運動不足解消の大人の…\n\nEntry (e-m
+ oshicom): https://moshicom.com/158337\n\nSources: e-moshicom · checked 2 
+ Dec 2026
+URL:https://moshicom.com/158337
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e738e803b128@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:RUN · YU-MACHO CUP · Aichi
+LOCATION:愛知県刈谷市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 9 Jan 
+ 2027 · Aichi · 愛知県刈谷市\n\nEvents: ２歳クラス · ３歳
+ クラス · ４歳クラス · ５歳クラス · ６歳クラス · ７
+ 歳クラス · オープンクラス\nStart: check-in from 08:30\nEntry: 
+ 23 Nov – 30 Nov 2026 · closed\nFee: ¥4\,500\nOrganiser: 一般社団
+ 法人WRF\nAbout: 【開催日時】 2027年1月9日（土） 8:30~16：00
+  荒天中止 【開催場所】 刈谷市総合運動公園 愛知県刈
+ 谷市築地町荒田1番地 カリフェス内 ランバイク特設会
+ 場YU-MACHO CUP 大会規程・大会概要・当日までのレースに
+ 関する…\n\nOfficial: https://ameblo.jp/wildrunner/\nEntry (e-moshicom
+ ): https://moshicom.com/158728\n\nSources: e-moshicom · checked 2 Dec 202
+ 6
+URL:https://ameblo.jp/wildrunner/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a0b24c28def2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:RUN · 【第9回ビアラン@小菅村】走ってクラフトビ
+ ールで乾杯!全国地ビールの頂点に輝いたビールを味わ
+ おう! · Yamanashi
+LOCATION:THE FAR YEAST Beer Adventure\, 山梨県北都留郡小菅村
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 9 Jan 
+ 2027 · Yamanashi · 山梨県北都留郡小菅村\n\nEvents: 参加チ
+ ケット\nStart: check-in from 10:00\nVenue: THE FAR YEAST Beer Adventure
+ \nEntry: 19 Nov 2026 – 6 Jan 2027 · open\nFee: 無料\nOrganiser: 1/1
+ 村民\nAbout: FarYeastBrewingが小菅村にオープンしたレスト
+ ラン「THE FAR YEAST Beer Adventure」を起点にしたビアランイ
+ ベントを開催します。レストランをスタート・ゴール
+ に、小菅村の見どころを巡りながら1時間ほど走り…\n\n
+ Official: https://faryeast.com/pages/the-far-yeast\nEntry (e-moshicom): ht
+ tps://moshicom.com/158603\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://faryeast.com/pages/the-far-yeast
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5b72ad530645@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:HALF · ナカジツpresents 第27回ランナーズカップin大
+ 高緑地 · Aichi
+LOCATION:大高緑地 若草山芝生広場付近\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 10 Jan 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 21.0975 km · 10 km · 3 km · 1.
+ 5 km\nEvents: ハーフマラソン · ハーフリレーマラソン · 1
+ 0kmラン · 3kmラン · 1.5kmキッズラン · 1.5kmファミリーラ
+ ン · サウルスレース（1.5km）\nStart: 09:30 ハーフマラソ
+ ン · 09:30 ハーフリレーマラソン · 09:35 10kmラン · 09:30 3
+ kmラン · 13:30 1.5kmキッズラン …\nVenue: 大高緑地 若草山
+ 芝生広場付近\nEntry: 6 Aug – 20 Dec 2026 · open\nFee: ハーフ
+ マラソン4\,800円 リレー1人3\,300円 10kmラン3\,800円 3km3\,300
+ 円 1.5kmキッズラン2\,200円 1.5kmファミリーラン2人3\,850円 
+ 3人4\,950円 サウルスレース1\,200円（指定着ぐるみ持込）
+ 、3\,500円（着ぐるみレンタル）\nCapacity: ハーフマラソ
+ ン：350人 リレー：50チーム 10kmラン：300人 3kmラン：50人
+  1.5kmキッズラン：100人 1.5kmファミリーラン：100組\nTime l
+ imits: ハーフマラソン 3時間 · ハーフリレーマラソン 3
+ 時間 · 10kmラン 2時間 · 3kmラン 1時間 · 1.5kmキッズラン 
+ 20分\nOrganiser: ランナーズカップ実行委員会\nAbout: 新年
+ の走り始めは「ナゴヤランナーズカップ」で決まり！
+ ハーフマラソンや10km、ハーフリレーマラソンをはじめ
+ 、親子で楽しめるファミリーランやキッズラン、大人
+ 気のサウルスランなど多彩な種目を開催。パン食い競
+ 走やキッチンカーも登場し、子どもから…\n\nOfficial: htt
+ ps://www.runcup.net/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/
+ pc/competitionDetailAction.do?raceId=396993&div=1\n\nSources: RUNNET · ch
+ ecked 2 Dec 2026
+URL:https://www.runcup.net/
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cd3a3806912d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:HALF · 新日本スポーツ連盟 第49回東海ブロック 走
+ ろう全国縦断 新春マラソン · Aichi
+LOCATION:庄内緑地公園陸上競技場前\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 10 Jan 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 21.0975 km · 20 km · 10 km · 5
+  km · 3 km\nEvents: ハーフ · 10km · 5km · 3km\nStart: 10:00 ハー
+ フ · 10:05 10km · 10:10 5km · 10:10 3km\nVenue: 庄内緑地公園陸
+ 上競技場前\nEntry: 1 Oct – 1 Dec 2026 · closed\nFee: 2600円（高
+ 校以下・連盟員は2100円）、ジョギング1600円（小学は110
+ 0円）※家族で参加の場合1家族5100円\nCapacity: 全体で450
+ 人\nTime limits: ハーフ スタート後2時間40分 · 10km スター
+ ト後2時間40分 · 5km スタート後2時間40分 · 3km スタート
+ 後2時間40分\nOrganiser: 新日本スポーツ連盟愛知県連盟\nLa
+ st edition: 148人\nAbout: 来年度の年間日程パンフレットと
+ 共に大会記録集を後日参加者に郵送します\n\nOfficial: htt
+ ps://aichi.njsf.net\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/p
+ c/competitionDetailAction.do?raceId=397353&div=1\nEntry (Sports Entry): ht
+ tps://www.sportsentry.ne.jp/event/t/106737\n\nSources: RUNNET · Sports En
+ try · checked 2 Dec 2026
+URL:https://aichi.njsf.net
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3983ee53fc1a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:HALF · 第21回みのかもハーフマラソン大会 · Gifu
+LOCATION:ぎふ清流里山公園内\, 岐阜県美濃加茂市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 10 Jan 2027 · Gifu
+  · 岐阜県美濃加茂市\n\nDistances: 21.0975 km · 10 km · 6.7 km 
+ · 3 km · 2 km\nEvents: ハーフ · 10km · 3km · 2km · フリージ
+ ョギング（2km） · 約6.7km（ウォーキング）\nStart: 09:10 
+ ハーフ · 10:00 10km · 09:25 3km · 09:37 2km · 09:45 フリージョ
+ ギング（2km …\nVenue: ぎふ清流里山公園内\nEntry: 1 Sep – 
+ 13 Nov 2026 · closed\nFee: ハーフ7500円（高校5800円）、10km6700
+ 円(高校5500円※仮装の部は6700円)、3km4500円、2km小学4000
+ 円、ファミリー・ペア6500円、フリージョギング3000円、
+ ウォーキング1500円、救護サポートランナー（ハーフ・1
+ 0km）0円\nCapacity: 3000人\nTime limits: ハーフ 2時間30分、関
+ 門13km地点1時間35分 · 10km 1時間40分 · 3km 20分 · 2km 20分 
+ · フリージョギング（2km） 30分\nOrganiser: みのかもハー
+ フマラソン大会実行委員会\nLast edition: 2\,153人\nAbout: 走
+ り初めは美濃加茂から！新年の最初は岐阜県美濃加茂
+ を走ろう！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/
+ competitionDetailAction.do?raceId=396193&div=1\n\nSources: RUNNET · check
+ ed 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396193&div=1
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-92170ee55c5d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:HALF · 静岡県 第8回 IDATENチャレンジ 浜名湖ガーデ
+ ンパーク 30キロ&ハーフマラソン · Shizuoka
+LOCATION:浜名湖ガーデンパーク1周3km特設マラソンコース
+ （サイクリングロード）\, 静岡県浜松市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 10 Jan 2027 · Shiz
+ uoka · 静岡県浜松市\n\nDistances: 30 km · 21.0975 km · 15 km · 9
+  km · 6 km · 3 km\nEvents: 30㎞ 男子高校生以上 · 30㎞ 女子
+ 高校生以上 · ハーフ 男子高校生以上 · ハーフ 女子高
+ 校生以上 · 15km男子高校生以上 · 15km女子高校生以上 · 
+ 9㎞ 男子高校生以上 · 9㎞ 女子高校生以上 · 6㎞ 男子高
+ 校生以上 · 6㎞ 女子高校生以上\nStart: check-in from 08:20\nVe
+ nue: 浜名湖ガーデンパーク1周3km特設マラソンコース（
+ サイクリングロード）\nEntry: 14 Oct – 25 Dec 2026 · open\nFee
+ : ¥2\,800–¥4\,800\nOrganiser: IDATENチャレンジ大会事務局（
+ 元ランインフォ）\nAbout: 昨年は諸事情で休止したため
+ 、2年ぶりの開催です。 参加費の削減を目的とし自動計
+ 測を行わず、周回と距離の管理はご自身で。（完走証
+ 、表彰、リザルト掲載なし、ペーサーあり） サイクリ
+ ングコースの平坦な3kmを周回。 参加賞は、メーカー全
+ 面協力に…\n\nOfficial: http://runinfo-idaten.com/\nEntry (e-moshicom
+ ): https://moshicom.com/154736\n\nSources: e-moshicom · checked 2 Dec 202
+ 6
+URL:http://runinfo-idaten.com/
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-08d52f15a011@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RUN · 〈恐竜ランナー大集合!〉サウルスレース in 
+ 大高緑地 · Aichi
+LOCATION:大高緑地 若草山芝生広場付近\, 愛知県名古屋市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 10 Jan
+  2027 · Aichi · 愛知県名古屋市\n\nEvents: サウルス持参出
+ 走 · サウルスレンタル出走 · サウルス付き出走 · ボ
+ ランティアさんとして参加\nStart: check-in from 11:00\nVenue: 
+ 大高緑地 若草山芝生広場付近\nEntry: 31 Jul – 20 Dec 2026 ·
+  open\nFee: 無料–¥7\,000\nOrganiser: ランコレクション\nAbout:
+  恐竜ランナー集まれ～(^^)/ 恐竜の着ぐるみを着て、1.5k
+ mを走るレースです。ぜひ一風変わったＲＵＮイベント
+ にご参加ください。ＳＮＳネタとしても最適☆恐竜ラ
+ ンナー集まれ～(^^)/ 恐竜の着ぐるみを着て、1500mを走る
+ レースです。ぜ…\n\nOfficial: https://run-colle.net\nEntry (e-mosh
+ icom): https://moshicom.com/150846\n\nSources: e-moshicom · checked 2 Dec
+  2026
+URL:https://run-colle.net
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4146b2303fb5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RUN · 第1回上市新春マラソン · Toyama
+LOCATION:富士化学スポーツパーク丸山 第2駐車場\, 富山県
+ 中新川郡上市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 10 Jan
+  2027 · Toyama · 富山県中新川郡上市\n\nEvents: 一般・中学
+ 生以上 · 小学生以下 · 親子ペア子ども1名 · 親子ペア
+ 子ども2名 · 親子ペア子ども3名\nStart: check-in from 11:00\nVe
+ nue: 富士化学スポーツパーク丸山 第2駐車場\nEntry: 1 Nov 2
+ 026 – 8 Jan 2027 · open\nFee: ¥500–¥2\,500\nOrganiser: RUNBOX24\nAb
+ out: 上市町で新しい年を皆さんで明るく元気に走りまし
+ ょう。子供からお年寄り、障碍者まで普段運動してな
+ い方でも可能。ご家族、ご友人、皆さんで楽しく新し
+ い年をお祝いしましょう。ウォークも可能。当日申込
+ は【＋500円】第1回 上市新春マラソン 新しい…\n\nOfficia
+ l: https://runbox24.jimdofree.com/\nEntry (e-moshicom): https://moshicom.c
+ om/156069\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://runbox24.jimdofree.com/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-233dacae5167@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:10K · 第45回新春春日井マラソン · Aichi
+LOCATION:春日井市総合体育館\, 愛知県春日井市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 10 Jan
+  2027 · Aichi · 愛知県春日井市\n\nDistances: 10 km · 3 km · 2 k
+ m\nEvents: 10km · 3km · 2km · ジョギング3km\nStart: 09:40 10km · 
+ 09:45 3km · 09:55 2km · 10:00 ジョギング3km\nVenue: 春日井市総
+ 合体育館\nEntry: 1 Oct – 31 Oct 2026 · closed\nFee: 10km一般3\,50
+ 0円（高校生以下2\,500円）、３km・2km800円、ジョギング
+ 一般800円（高校生以下500円）\nCapacity: 10km競技の部 各部
+ 門合計3000人、3km競技の部中学生 男女合計500人、2km競技
+ の部小学5･6年生 男女合計500人、3kmジョギングの部 2500
+ 人（いずれも先着順）\nTime limits: 10km 1時間10分、関門約
+ 6.5km地点45分 · 3km 20分 · 2km 20分 · ジョギング3km 40分\nOr
+ ganiser: 春日井市、春日井市教育委員会、春日井市スポ
+ ーツ協会、春日井市スポーツ推進委員連絡協議会、春
+ 日井市スポーツ振興会連絡協議会、(公財)春日井市…\nL
+ ast edition: 5\,782人\nAbout: コースが平坦で走りやすく、市
+ 街地のため声援も多いです。\n\nOfficial: https://www.kasugai-m
+ arathon.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=395454&div=1\n\nSources: RUNNET · checked 2 D
+ ec 2026
+URL:https://www.kasugai-marathon.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bbfa7c21bf9f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:10K · 第25回いちのみやタワーパークマラソン · Aic
+ hi
+LOCATION:一宮市光明寺公園球技場周辺\, 愛知県一宮市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nMon 11 Jan
+  2027 · Aichi · 愛知県一宮市\n\nDistances: 10 km · 5 km · 3 km 
+ · 2 km\nEvents: マラソン10km · マラソン5km · マラソン3km ·
+  ジョギング2km ※記録計測なし\nStart: 10:45 マラソン10km 
+ · 10:35 マラソン5km · 09:45 マラソン3km · 10:00 ジョギング
+ 2km ※記録計測なし\nVenue: 一宮市光明寺公園球技場周辺\
+ nEntry: 1 Sep – 16 Oct 2026 · closed\nFee: マラソン一般3\,500円 
+ 高校生2\,500円 中学生2\,000円 ジョギング一般3\,000円 親
+ 子1組3\,000円 高校生2\,000円 小中学生1\,500円 ※参加賞な
+ しの場合は500円引き\nCapacity: マラソン10km1\,300人、5km300
+ 人、3km200人、ジョギング2km1\,200人 ※先着\nTime limits: マ
+ ラソン10km なし · マラソン5km なし · マラソン3km なし 
+ · ジョギング2km ※記録計測なし なし\nOrganiser: いちの
+ みやタワーパークマラソン実行委員会 【共催】一宮市
+ 、一宮市教育委員会、一宮市陸上競技協会、中日新聞
+ 社\nAbout: 新年の走り初めに！自己記録を狙う方も、楽
+ しくジョギングする方も、自然豊かな国営木曽三川公
+ 園138タワーパーク周辺の爽快感あふれるコースを気持
+ ちよく走りましょう。\n\nOfficial: https://ichinomiya-sport.jp/ma
+ rathon/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitio
+ nDetailAction.do?raceId=392054&div=1\n\nSources: RUNNET · checked 2 Dec 2
+ 026
+URL:https://ichinomiya-sport.jp/marathon/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-78e79190166f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:TRACK · 第5回KeisoProject〜繋走 · Shizuoka
+LOCATION:静岡県裾野市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nMon 11 Jan 2027 · Shizuoka · 静岡県裾野市\n\nEvents: 400m(小
+ 学生3年生以下) · 1000m(一般） · 1000m(高校生以下） · 福
+ 男1000m · 福女1000m · 3000m(一般） · 3000m(高校生以下）\nSt
+ art: check-in from 08:00\nEntry: 23 Nov – 11 Dec 2026 · open\nFee: ¥50
+ 0–¥2\,000\nOrganiser: Keiso project\nAbout: 静岡県で開催してい
+ る非公認の記録会です。 静岡県で活躍している市民ラ
+ ンナーや現役の箱根ランナー、実業団選手がランナー
+ 皆さんの自己ベスト更新をサポートします。 新年一発
+ 目の記録会は是非KeisoProjectで！！第５回 KeisoProj…\n\nEnt
+ ry (e-moshicom): https://moshicom.com/158300\n\nSources: e-moshicom · che
+ cked 2 Dec 2026
+URL:https://moshicom.com/158300
+CATEGORIES:Track\, XC & Time Trials,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3b221e35c74a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:TRAIL · 第三回 御嶽古道初詣レース · Yamanashi
+LOCATION:常説寺・金櫻神社・御嶽古道\, 山梨県甲斐市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nMon 11 Jan 2027 · Y
+ amanashi · 山梨県甲斐市\n\nDistances: 20 km\nEvents: 御嶽古道
+ 初詣レース\nStart: check-in from 07:00\nVenue: 常説寺・金櫻神
+ 社・御嶽古道\nEntry: 1 Jul – 8 Dec 2026 · closed\nFee: ¥6\,500\n
+ Capacity: 50人\nOrganiser: 御嶽古道初詣レース事務局\nAbout: 
+ 日本遺産「甲州の匠の源流・御嶽昇仙峡」に登録され
+ た御嶽古道の魅力を伝える、初詣トレイルランニング
+ レースを開催します。 このレースは、常説寺から金櫻
+ 神社を巡り、再び常説寺へ戻るコースです。金櫻神社
+ での初詣参拝が必須で、常説寺への到着順に福男…\n\nO
+ fficial: https://pasapasa.parasite.jp/newyears-visit-race-along-the-mitake
+ -ancient-trai/\nEntry (e-moshicom): https://moshicom.com/147628\nGuide (Tr
+ ailRunner.jp): https://trailrunner.jp/race-detail-mitake-kodo-hatsumode-ra
+ ce.html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://pasapasa.parasite.jp/newyears-visit-race-along-the-mitake-ancie
+ nt-trai/
+CATEGORIES:Trail & Mountain,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-554c512dda37@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:HALF · 1/16ナゴヤウインターロングトライアル2027 ·
+  Aichi
+LOCATION:庄内緑地 多目的広場（第3駐車場横）\, 愛知県名
+ 古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSat 16 Jan 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 30 km · 21.0975 km · 10 km\nEve
+ nts: 【早割】30kmチャレンジ男子 · 【早割】30kmチャレン
+ ジ女子 · 【早割】ハーフマラソン男子 · 【早割】ハー
+ フマラソン女子 · 【早割】10km男子 · 【早割】10km女子 
+ · 【早割】ハーフリレーマラソン 2人チーム · 【早割
+ 】ハーフリレーマラソン 3人チーム · 【早割】ハーフ
+ リレーマラソン 4人チーム · 【早割】ハー…\nStart: check
+ -in from 08:30\nVenue: 庄内緑地 多目的広場（第3駐車場横）\
+ nEntry: 6 Oct – 24 Oct 2026 · closed\nFee: ¥3\,000–¥22\,500\nOrgani
+ ser: ランコレクション\nAbout: 新春の庄内緑地を舞台に開
+ 催する「ナゴヤウインターロングトライアル2027」！30km
+ チャレンジ、ハーフ、10km、ハーフリレーの4種目を実施
+ します。30kmにはキロ4分～6分まで15秒間隔のペーサーを
+ 用意。新年の走り初めや冬の走力チェック…\n\nEntry (e-m
+ oshicom): https://moshicom.com/155811\n\nSources: e-moshicom · checked 2 
+ Dec 2026
+URL:https://moshicom.com/155811
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9adc4c0f3137@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:HALF · NAGOYA WINTER LONG TRIAL2027 · Aichi
+LOCATION:庄内緑地多目的広場\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSat 16 Jan 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 30 km · 21.0975 km · 10 km\nEve
+ nts: 30kmチャレンジ · ハーフマラソン · 10kmレース · ハ
+ ーフリレーマラソン\nStart: 10:00\nVenue: 庄内緑地多目的広
+ 場\nEntry: 26 Oct 2026 – 3 Jan 2027 · open\nFee: 30km4500円 ハーフ
+ 4000円 10km3500円 ハーフリレー1人：3000円\nCapacity: 全種目
+ 合計 500人\nTime limits: 30kmチャレンジ 4時間30分 · ハーフ
+ マラソン 4時間30分 · 10kmレース 4時間30分 · ハーフリレ
+ ーマラソン 4時間30分\nOrganiser: 株式会社ランコレクショ
+ ン\nAbout: 新春の庄内緑地を舞台に開催する「ナゴヤウ
+ インターロングトライアル2027」！30kmチャレンジ、ハー
+ フ、10km、ハーフリレーの4種目を実施します。30kmには
+ キロ4分～6分まで15秒間隔のペーサーを用意。新年の走
+ り初めや冬の走力チェック…\n\nOfficial: https://run-colle.net
+ /event/Nagoya-WINTER-LONG-TRIAL2027/\nEntry (RUNNET): https://runnet.jp/en
+ try/runtes/user/pc/competitionDetailAction.do?raceId=398382&div=1\n\nSourc
+ es: RUNNET · checked 2 Dec 2026
+URL:https://run-colle.net/event/Nagoya-WINTER-LONG-TRIAL2027/
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-36f2e61f37d7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:RELAY · KOSAIリレーマラソン2027 · Shizuoka
+LOCATION:湖西運動公園陸上競技場\, 静岡県湖西市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県湖西市\n\nEvents: 一般の部【市内】 
+ · 一般の部【市外】 · 男女混合の部【市内】 · 男女混
+ 合の部【市外】 · 中学生の部 · 小学生の部\nStart: 09:00\
+ nVenue: 湖西運動公園陸上競技場\nEntry: 1 Sep 2026 – 3 Jan 202
+ 7 · open\nFee: 一般の部・男女混合の部 (市内) 1人2\,500円 (
+ 市外)1人3\,000円、中学生の部・小学生の部1人1\,000円\nCap
+ acity: ①一般の部(市内)35チーム ②一般の部(市外)30チー
+ ム ③男女混合の部(市内)30チーム ④男女混合の部(市外)
+ 20チーム ⑤中学生の部10チーム ⑥小学生の部10チーム\nT
+ ime limits: 一般の部【市内】 12時競技終了 · 一般の部【
+ 市外】 12時競技終了 · 男女混合の部【市内】 12時競技
+ 終了 · 男女混合の部【市外】 12時競技終了 · 中学生の
+ 部 12時競技終了\nOrganiser: KOSAIリレーマラソン実行委員
+ 会\nLast edition: 66チーム548人\nAbout: 湖西運動公園内の１
+ 周約1.5kmのコースを、友人・職場の仲間・家族などと一
+ 緒にチームを組んで、3時間以内に何周走れるかを競う
+ 、アットホームな大会です。\n\nEntry (RUNNET): https://runnet.
+ jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=396181&div=1\nEn
+ try (RUNNET · レイトエントリー): https://runnet.jp/entry/runtes/u
+ ser/pc/competitionDetailAction.do?raceId=405116&div=1\n\nSources: RUNNET 
+ · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396181&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-200a785c81de@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 交通安全 第78回岡崎市民駅伝競走大会 · Ai
+ chi
+LOCATION:岡崎中央総合公園モニュメント前（中学校男女・
+ 高校男子・一般男子）、矢作川左岸大聖寺上堤防道路
+ （高校女子・一般女子・一般…\, 愛知県岡崎市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Aichi · 愛知県岡崎市\n\nDistances: 25.5 km · 14.1 km · 12.1
+  km\nEvents: 駅伝12.1km/5区間 · 駅伝25.5km/6区間 · 駅伝14.1km/
+ 5区間\nStart: 09:28 駅伝12.1km/5区間 · 09:29 駅伝12.1km/5区間 
+ · 09:30 駅伝25.5km/6区間 · 10:00 駅伝14.1km/5区間 · 10:01 駅
+ 伝14.1km/5区間 …\nVenue: 岡崎中央総合公園モニュメント
+ 前（中学校男女・高校男子・一般男子）、矢作川左岸
+ 大聖寺上堤防道路（高校女子・一般女子・一般Ⅱ部）\n
+ Entry: 1 Dec – 17 Dec 2026 · open\nFee: 中学校男女7\,000円、高
+ 校男女10\,000円、一般女子・一般Ⅱ12\,000円、一般男子15\
+ ,000円\nTime limits: 駅伝25.5km/6区間 各選手5kmを22分以内で
+ 走ることができる者\nOrganiser: 岡崎市民駅伝競走大会実
+ 行委員会 岡崎市、岡崎市教育委員会、公益財団法人岡
+ 崎市スポーツ協会、中日新聞社\nLast edition: 1\,191人\nAbout
+ : 岡崎市内一円をコースとした市民駅伝競走大会です。
+ \n\nOfficial: https://www.city.okazaki.lg.jp/kanko/event/1009572/1014705.h
+ tml\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDet
+ ailAction.do?raceId=403297&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.okazaki.lg.jp/kanko/event/1009572/1014705.html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cf89f72896ca@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第20回 藤枝リバティ駅伝 · Shizuoka
+LOCATION:大井川河川敷陸上競技場付近\, 静岡県藤枝市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県藤枝市\n\nDistances: 3 km · 1.5 km\nEvents:
+  小学生クラス駅伝〈1.5km✕全5区〉 · 中学生ショートク
+ ラス駅伝〈1.5km✕全5区〉 · 一般ショートクラス駅伝〈1
+ .5km✕全5区〉 · 中学生ロングクラス駅伝〈3km✕全5区〉 
+ · 一般・高校生クラス駅伝〈3km✕全5区〉 · 一般男女混
+ 合クラス駅伝〈3km✕全5区〉 · 1.5km\nStart: 09:00 小学生ク
+ ラス駅伝〈1.5km✕全5区〉 · 09:00 中学生ショートクラス
+ 駅伝〈1.5km✕全5… · 09:00 一般ショートクラス駅伝〈1.5k
+ m✕全5区〉 · 09:55 中学生ロングクラス駅伝〈3km✕全5区
+ 〉 · 09:55 一般・高校生クラス駅伝〈3km✕全5区〉 …\nVen
+ ue: 大井川河川敷陸上競技場付近\nEntry: 1 Oct – 24 Nov 2026 
+ · closed\nFee: 一般・高校生クラス1チーム7500円 小学生・
+ 中学生クラス1チーム5000円 ファミリーペアマラソン1組1
+ 000円\nCapacity: 【駅伝】小学30チーム、中学ショート10チ
+ ーム、中学ロング男女各5チーム、一般・高校生50チー
+ ム、一般男女混合80チーム、一般ショート20チーム【フ
+ ァンラン】ファミリーペア30組\nOrganiser: 藤枝リバティ
+ 駅伝大会実行委員会\nLast edition: 931人（173チーム、33ペ
+ ア）\nAbout: 藤枝リバティ駅伝大会特徴①オリジナルタ
+ オルと地元協賛社の商品を参加者全員にプレゼント！
+ （ファミリーペアマラソンは1組に1つ） ②特定の参加
+ チームには飛び賞が当たります！ ③地元の食材を使っ
+ た美味しい豚汁サービスあり！（1人1杯） ④足に優…\n
+ \nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=397517&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397517&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3bf4ab93e9bc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:EKIDEN · 第75回島田・中日駅伝競走大会 · Shizuoka
+LOCATION:静岡県島田市横井地先
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 17 Jan 20
+ 27 · Shizuoka · 静岡県島田市\n\nDistances: 3 km · 2 km · 1.5 km\
+ nEvents: 小学生の部（1.5キロ×４区間）※男女混合も可 ·
+  女子の部（1.5キロ×４区間） · 中学生の部（３キロ×
+ ４区間）※男女混合も可 · 高校生の部（３キロ×４区
+ 間）※男女混合も可 · 一般の部（３キロ×４区間）※
+ 男女混合も可 · フリーの部（２キロ×４区間）※小学
+ 生以上、男女不問\nStart: check-in from 08:00\nEntry: 26 Sep – 7 
+ Dec 2026 · open\nFee: ¥3\,000–¥4\,000\nOrganiser: 特定非営利活
+ 動法人 島田市スポーツ協会\nAbout: 静岡県島田市のある
+ マラソンコース「リバティ」で小学生から大人を対象
+ とした駅伝競走大会を開催します。 参加者全員に参加
+ 賞、成績上位のチーム及び部門トップ走者には賞状や
+ 賞品を授与します。 個人及び団体の記録測定（プリン
+ ター一体型ストップウォッ…\n\nOfficial: https://www.shimadasp
+ okyo.jp/\nEntry (e-moshicom): https://moshicom.com/149077\n\nSources: e-mo
+ shicom · checked 2 Dec 2026
+URL:https://www.shimadaspokyo.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-dac8d2740aa9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FULL · THE CHALLENGE RACE NAGOYA 1 · Aichi
+LOCATION:名古屋市西区山田町大字上小田井3527\, 愛知県名
+ 古屋市
+DESCRIPTION:MARATHON · フルマラソン\nSun 17 Jan 2027 · Aichi · 愛
+ 知県名古屋市\n\nDistances: 42.195 km · 30 km · 21.0975 km · 10 km
+  · 5 km · 1.6 km\nEvents: フルマラソン · 30km(非公認） · ハ
+ ーフマラソン · 10km · 5km · 1マイル · 【R.LEAGUE登録者】
+ フルマラソン · 【R.LEAGUE登録者】30km · 【R.LEAGUE登録者
+ 】ハーフマラソン · 【R.LEAGUE登録者】10km\nStart: check-in f
+ rom 08:00\nVenue: 名古屋市西区山田町大字上小田井3527\nEntry
+ : 12 Aug 2026 – 12 Jan 2027 · open\nFee: ¥3\,000–¥11\,000\nOrganise
+ r: 株式会社OFFICE YAGI\nNotes: JAAF-certified course\nAbout: 愛知・
+ 名古屋で開催の日本陸連公認レース！フルマラソン・30
+ kmハーフマラソン・10K・5K・1マイルで開催！申込規約を
+ ご一読の上、エントリーをお願いします。＜大会の4つ
+ の特徴＞①記録更新の徹底サポート種目は1マイル・5km
+ ・10km・ハー…\n\nOfficial: https://race.rdc-run.com/series/nagoya/\n
+ Entry (Sports Entry): https://www.sportsentry.ne.jp/event/t/106833\nEntry 
+ (e-moshicom): https://moshicom.com/152362\nEntry (LAWSON DO! SPORTS): http
+ s://do.l-tike.com/app/dss/race/detail?acd=TUUA3_hFA9v\n\nSources: Sports E
+ ntry · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/nagoya/
+CATEGORIES:Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-634b35bdc0f4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FULL · 第28回木曽三川マラソン · Gifu
+LOCATION:木曽三川公園”アクアフィールド ”マラソンコ
+ ース” 岐阜県海津市海津町
+DESCRIPTION:MARATHON · フルマラソン\nSun 17 Jan 2027 · Gifu · 岐
+ 阜県海津市\n\nDistances: 42.195 km · 21.0975 km · 10.6 km\nEvents: 
+ フル（42.195km） · ハーフ（21km） · クォーター（10.55km
+ ）\nStart: 09:05 フル（42.195km · 09:05 ハーフ（21km · 08:55 ク
+ ォーター（10.55km\nVenue: 木曽三川公園”アクアフィール
+ ド ”マラソンコース” 岐阜県海津市海津町\nEntry: 1 Sep 
+ – 20 Nov 2026 · closed\nFee: フル4000円 ハーフ・クォーター3
+ 000円\nCapacity: クォーター200人、ハーフ300人 、フル800人\
+ nTime limits: フル（42.195km） 6時間、最終ラップスタート14
+ 時10分まで · ハーフ（21km） 最終ラップスタート14時10
+ 分まで\nOrganiser: 木曽三川マラソン大会実行委員会\nLast 
+ edition: 1200人\nAbout: 平坦な河川敷の周回コース。車の心
+ 配もないので、誰でも参加しやすい大会です。フルマ
+ ラソンは、4周回。1周60分で総合4時間と、タイムを合わ
+ せやすい。\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/
+ competitionDetailAction.do?raceId=397175&div=1\n\nSources: RUNNET · check
+ ed 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397175&div=1
+CATEGORIES:Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c585a30c9154@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FULL · 第5回にしおマラソン · Aichi
+LOCATION:西尾市役所（フルマラソン）、横須賀公園（5km、
+ 2km）\, 愛知県西尾市
+DESCRIPTION:MARATHON · フルマラソン\nSun 17 Jan 2027 · Aichi · 愛
+ 知県西尾市\n\nDistances: 42.195 km · 5 km · 2 km\nEvents: フルマ
+ ラソン · 5km · 2km\nStart: 09:00 フルマラソン · 10:00 5km · 1
+ 0:10 2km\nVenue: 西尾市役所（フルマラソン）、横須賀公園
+ （5km、2km）\nEntry: 17 Jul – 31 Oct 2026 · closed\nFee: フルマ
+ ラソン（西尾市民）13000円 フルマラソン（一般）14000円
+  5km一般4500円 5km高校生2500円 2km2000円 ※駐車場あり+2000
+ 円 ※お土産付き+10000円\nCapacity: フルマラソン8000人 5km
+ 一般470人 5km高校生30人 2km中学生30人 2km小学生150人 2kmジ
+ ョギング300人 2km車いす20人\nTime limits: フルマラソン 6時
+ 間30分、関門あり9か所（予定） · 5km 1時間 · 2km 40分\nOr
+ ganiser: にしおマラソン実行委員会\nLast edition: 7402人\nNote
+ s: 全日本マラソンランキング対象 · RUNNET 大会100撰\nAbou
+ t: にしおマラソンは愛知県内で唯一、男女が一緒に公
+ 道を走ることができるフルマラソン大会。城下町、海
+ 、川、茶畑など三河の小京都の魅力を満喫できるコー
+ スに、西尾の抹茶や一色産うなぎなどの特産品エイド
+ も用意。ランナーをあたたかく迎える応援、演出で大
+ …\n\nOfficial: https://nishio-marathon.jp/\nEntry (RUNNET): https://runn
+ et.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=392698&div=1\
+ nEntry (RUNNET · 学RUN枠): https://runnet.jp/entry/runtes/user/pc/compe
+ titionDetailAction.do?raceId=396413&div=1\n\nSources: RUNNET · checked 2 
+ Dec 2026
+URL:https://nishio-marathon.jp/
+CATEGORIES:Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-267272df1d37@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:10K · 伊東市健康保養地づくり事業 第61回 伊東オ
+ レンジビーチマラソン2027 · Shizuoka
+LOCATION:伊東市 伊東市観光会館（スタート・フィニッシ
+ ュ）、国道135号バイパス\, 静岡県伊東市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 17 Jan
+  2027 · Shizuoka · 静岡県伊東市\n\nDistances: 10 km · 5 km · 2 k
+ m\nEvents: 10Km · 5Km · 5Km未満 · 親子（ファミリー）\nVenue:
+  伊東市 伊東市観光会館（スタート・フィニッシュ）、
+ 国道135号バイパス\nEntry: 15 Sep – 9 Nov 2026 · closed\nFee: ¥1
+ \,500–¥3\,500\nCapacity: ［10km］1000人 ［5km］1000人 ［2km］70
+ 0人 ※定員に達し次第、締め切り\nOrganiser: 伊東オレン
+ ジビーチマラソン事務局\nAbout: 花と海といで湯のまち
+ 「伊東温泉」新春の風物詩「伊東オレンジビーチマラ
+ ソン」が今年も開催されます。伊東市健康保養地づく
+ り実行委員会が主催する健康増進のためのマラソン大
+ 会も61回目を迎えスタッフ一同、なお一層おもてなしの
+ 心で参加者の皆様をお迎…\n\nOfficial: https://www.city.ito.shi
+ zuoka.jp/gyosei/soshikikarasagasu/shogaigakushuka/bunka_supotsu/1/orangebe
+ achmarathon1/2027orangebeachmarathon_1/index.html\nEntry (Sports Entry): h
+ ttps://www.sportsentry.ne.jp/event/t/106752\n\nSources: Sports Entry · ch
+ ecked 2 Dec 2026
+URL:https://www.city.ito.shizuoka.jp/gyosei/soshikikarasagasu/shogaigakushu
+ ka/bunka_supotsu/1/orangebeachmarathon1/2027orangebeachmarathon_1/index.ht
+ ml
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c42724d39928@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:TRAIL · サカホギトレラン2027 · Gifu
+LOCATION:坂祝町行幸公園\, 岐阜県加茂郡坂祝町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 17 Jan 2027 · G
+ ifu · 岐阜県加茂郡坂祝町\n\nDistances: 12.1 km\nEvents: サカ
+ ホギトレラン2027\nStart: check-in from 08:00\nVenue: 坂祝町行幸
+ 公園\nEntry: 1 Oct 2026 – 10 Jan 2027 · closed\nFee: ¥3\,000\nCapaci
+ ty: 50名\nOrganiser: ＮＰＯさかほぎ\nAbout: 木曽川（日本ラ
+ イン）の美しい景色と坂祝町の里山を舞台にした、約12
+ kmのトレイルラン大会です。 猿ばみ城展望台やアルプ
+ スハイキングコース、二ツ岩展望テラスなどを巡る、
+ 獲得標高約720mのコース。 制限時間は4時間。順位を競
+ うだけでなく、坂…\n\nOfficial: https://www.sakahogismile.com\nEn
+ try (e-moshicom): https://moshicom.com/154291\nGuide (TrailRunner.jp): htt
+ ps://trailrunner.jp/race-detail-sakahogi-trail-run.html\n\nSources: e-mosh
+ icom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.sakahogismile.com
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8c952694066d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:RELAY · 第7回 2時間耐久リレーマラソン モンキーパ
+ ーク · Aichi
+LOCATION:日本モンキーパーク内 催事館前\, 愛知県犬山市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 23 Jan 20
+ 27 · Aichi · 愛知県犬山市\n\nFormat: 2 h\nEvents: 2時間耐久リ
+ レーマラソン\nStart: 09:00\nVenue: 日本モンキーパーク内 
+ 催事館前\nEntry: 8 Sep – 13 Dec 2026 · open\nFee: 2～5人チーム
+ 1人3600円（2歳～小学生1人3100円） 6～10人チーム1人3200円
+ （2歳～小学生1人2600円）※参加料にモンキーパークの
+ 入園料含む。※応援・同行者は600円（2歳以上）当日購
+ 入の場合：700円（2歳以上）\nCapacity: 2時間耐久リレーマ
+ ラソン 250チーム\nTime limits: 2時間耐久リレーマラソン 1
+ 時間59分30秒\nOrganiser: 株式会社名鉄インプレス\nLast editi
+ on: 155チーム、901人\nAbout: 愛知県犬山市にある遊園地「
+ 日本モンキーパーク」でリレーマラソンが今年も開催
+ ！！フルマラソン世界記録（1時間59分30秒）の制限時間
+ 内で何周できるか、チーム一丸となって遊園地内を駆
+ けまわろう♪２時間耐久リレーマラソン後は幼児（２
+ 才～6才）限…\n\nOfficial: https://monkey-marathon.jp/\nEntry (RUNNE
+ T): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?race
+ Id=397574&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://monkey-marathon.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7f5de51882a3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FULL · 庄内緑地マラソングランプリ202701(フルマラ
+ ソン・ハーフマラソン・リレー) · Aichi
+LOCATION:名古屋市西区庄内緑地公園\, 愛知県名古屋市
+DESCRIPTION:MARATHON · フルマラソン\nSat 23 Jan 2027 · Aichi · 愛
+ 知県名古屋市\n\nDistances: 42.195 km · 21.0975 km · 20 km\nEvents:
+  フルマラソン · ハーフマラソン・20km · 駅伝・リレー
+ マラソン\nStart: check-in from 08:00\nVenue: 名古屋市西区庄内
+ 緑地公園\nEntry: 17 Oct 2026 – 11 Jan 2027 · open\nFee: 無料–¥
+ 3\,960\nCapacity: ［フル・ハーフ］合計400名 ［リレー］100
+ チーム ※定員になり次第、締め切り\nOrganiser: aTHMICOス
+ ポーツイベント実行委員会\nAbout: 庄内緑地マラソング
+ ランプリ202701（フルマラソン・ハーフマラソン・リレ
+ ー）(愛知県 名古屋市西区庄内緑地公園、2027年1月23日(
+ 土)開催)の開催情報とエントリー方法。\n\nOfficial: https:/
+ /athmico.jp/item/sg2701\nEntry (Sports Entry): https://www.sportsentry.ne.
+ jp/event/t/107626\nEntry (e-moshicom): https://moshicom.com/156406\n\nSour
+ ces: Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://athmico.jp/item/sg2701
+CATEGORIES:Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-76cca62f6601@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:RUN · 岐阜パンクエスト · Gifu
+LOCATION:正木古川公園\, 岐阜県岐阜市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
+  2027 · Gifu · 岐阜県岐阜市\n\nEvents: 岐阜パンクエスト 
+ ランの部 · 岐阜パンクエスト自転車の部（自転車は各
+ 自で持ってきて下さい）\nStart: check-in from 09:15\nVenue: 正
+ 木古川公園\nEntry: 30 Nov – 19 Dec 2026 · open\nFee: ¥500\nCapaci
+ ty: 15人\nOrganiser: ジーパンランナーポカリ\nAbout: 岐阜パ
+ ンラン協会 2027年初パン!!岐阜パンエクスト～パンを求
+ めて、岐阜の町を駆け抜けろ!!～ 2027年、パンランが新
+ しく生まれ変わります！新年最初のパンランは、岐阜
+ 市を舞台に開催!!岐阜の町並み、長良川、金華山を眺め
+ ながら、みんなで…\n\nEntry (e-moshicom): https://moshicom.com/15
+ 9177\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/159177
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-113929484fa7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRAIL · 【名古屋から17分】愛知・東山公園トレイ
+ ルラン入門10km|初心者歓迎 · Aichi
+LOCATION:10:00 名古屋市営地下鉄「東山公園駅」改札前（東
+ 山動物園側）にトイレを済ませ着替えて集合（受付9:50
+ ～）\, 愛知県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 23 Jan 2027 · A
+ ichi · 愛知県\n\nDistances: 10 km\nEvents: 一般\nVenue: 10:00 名古
+ 屋市営地下鉄「東山公園駅」改札前（東山動物園側）
+ にトイレを済ませ着替えて集合（受付9:50～）\nEntry: 8 No
+ v 2026 – 20 Jan 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルラ
+ ンナーズ大阪\nAbout: はじめてのトレイルランに挑戦！
+ 名古屋駅から地下鉄一本、約17分！いつものランニング
+ ウェアとロード用ランニングシューズで、山を走る楽
+ しさを体験してみませんか？緑豊かな東山公園を舞台
+ に、服装・装備・マナーから登り・下りの基本まで学
+ べる、やさし…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry
+  (Sports Entry): https://www.sportsentry.ne.jp/event/t/107805\n\nSources: 
+ Sports Entry · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2c0a93465ee5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRAIL · がまごおりベイサイドトレイル · Aichi
+LOCATION:子安弘法大師（受付場所から約2kmの距離）\, 愛知
+ 県蒲郡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 23 Jan 2027 · A
+ ichi · 愛知県蒲郡市\n\nDistances: 31 km · 13 km · 2 km · 1 km\nE
+ vents: ロング31km【駐車場あり（第一駐車場）】 · ロン
+ グ31km【駐車場あり（第二駐車場）】 · ロング31km【駐
+ 車場なし（エコ割）】 · ショート13km【駐車場あり（第
+ 一駐車場）】 · ショート13km【駐車場あり（第二駐車場
+ ）】 · ショート13km【駐車場なし（エコ割）】 · キッ
+ ズ2km · キッズ1km\nStart: 08:00 ロング31km【駐車場あり（第
+ 一駐車場 · 08:00 ロング31km【駐車場あり（第二駐車場 ·
+  08:00 ロング31km【駐車場なし（エコ割 · 10:00 ショート13
+ km【駐車場あり（第一駐車場 · 10:00 ショート13km【駐車
+ 場あり（第二駐車場 …\nVenue: 子安弘法大師（受付場所
+ から約2kmの距離）\nEntry: 25 Oct 2026 – 4 Jan 2027 · open\nFee: 
+ ロング31km駐車場あり11\,300円、駐車場なし（エコ割）9\,
+ 800円 ショート13km駐車場あり8\,500円、駐車場なし（エコ
+ 割）7\,000円 キッズ小学2000円\nCapacity: ロング31km600名、
+ ショート13km300名、キッズ小学生100名\nTime limits: ロング3
+ 1km【駐車場あり（第一駐車場）】 8時間30分 · ロング31k
+ m【駐車場あり（第二駐車場）】 8時間30分 · ロング31km
+ 【駐車場なし（エコ割）】 8時間30分 · ショート13km【
+ 駐車場あり（第一駐車場）】 4時間 · ショート13km【駐
+ 車場あり（第二駐車場）】 4時間\nOrganiser: がまごおり
+ ベイサイドトレイル実行委員会\nLast edition: 926人\nAbout: 
+ 参加者目線で楽しんでもらえる大会をめざしています
+ 。三河湾を眺めながらのトレイルラン大会です。蒲郡
+ 市の山と海の絶景を楽しみましょう！\n\nOfficial: https://w
+ ww.nature-scene.net/gamagori/\nEntry (RUNNET): https://runnet.jp/entry/run
+ tes/user/pc/competitionDetailAction.do?raceId=398341&div=1\nGuide (TrailRu
+ nner.jp): https://trailrunner.jp/race-detail-gamagori-bayside-trail.html\n
+ \nSources: RUNNET · TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.nature-scene.net/gamagori/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ac6ac829a62e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRAIL · 有度山(日本平)トレイル三昧 トレイルラン
+ ニングミニレース2027 · Shizuoka
+LOCATION:静岡市清水区船越497 船越堤公園 中央広場（受付
+ ）\, 静岡県静岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 23 Jan 2027 · S
+ hizuoka · 静岡県静岡市\n\nDistances: 13.5 km · 10 km · 9 km · 5 
+ km\nEvents: トレイルラン・山岳レース・クロスカントリ
+ ー・スカイランニング · 10Km · 5Km\nVenue: 静岡市清水区
+ 船越497 船越堤公園 中央広場（受付）\nEntry: 1 Nov – 31 De
+ c 2026 · open\nFee: ¥1\,500–¥3\,500\nCapacity: 250人 ※定員に達
+ した時点で受付終了いたします。\nOrganiser: NPO法人M-nop\n
+ About: トレランの1年を冬でも穏やかな気候の静岡市で始
+ めませんか？小さな手作り大会ですが皆様に支えられ
+ て18年目となりました。トップ選手お気に入りのジェッ
+ トコースターコースをご堪能ください！ショート（5km
+ ）、ミドル（9km）に加え2大会前からロ…\n\nOfficial: https
+ ://www.m-nop.com/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/eve
+ nt/t/107334\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-ud
+ oyama-trail.html\n\nSources: Sports Entry · TrailRunner.jp · checked 2 D
+ ec 2026
+URL:https://www.m-nop.com/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2ea773bbe4d9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:EKIDEN · 令和9(2027)年新春みよし市マラソン駅伝大
+ 会 · Aichi
+LOCATION:三好公園陸上競技場(ジョギング/マラソン)三好池
+ カヌーセンター(駅伝)\, 愛知県みよし市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 24 Jan 20
+ 27 · Aichi · 愛知県みよし市\n\nDistances: 15.6 km · 10 km · 5 k
+ m · 2.6 km · 1.6 km\nEvents: 地区対抗中学生駅伝（15.6km） · 
+ 地区対抗一般駅伝（15.6km） · 中学生駅伝（15.6km） · 一
+ 般駅伝（15.6km） · 10km · 5.0km · 2.6km · 1.6km · ふれあい
+ ジョギング(1.6km)\nStart: 10:25 地区対抗中学生駅伝（15.6km 
+ · 10:25 地区対抗一般駅伝（15.6km · 10:25 中学生駅伝（15.6
+ km · 10:25 一般駅伝（15.6km · 09:35 10km …\nVenue: 三好公園
+ 陸上競技場(ジョギング/マラソン)三好池カヌーセンタ
+ ー(駅伝)\nEntry: 1 Sep – 10 Nov 2026 · closed\nFee: 【ジョギン
+ グの部】中学生以下500円 一般1\,000円 【マラソンの部】
+ 中学生以下500円 一般2\,000円 【駅伝の部】地区対抗一般
+ 及び一般／1チーム12\,000円 地区対抗中学生及び中学生
+ の部／1チーム3\,000円\nCapacity: なし\nTime limits: 地区対抗
+ 中学生駅伝（15.6km） 区間制限あり · 地区対抗一般駅伝
+ （15.6km） 区間制限あり · 中学生駅伝（15.6km） 区間制
+ 限あり · 一般駅伝（15.6km） 区間制限あり · 10km 1時間10
+ 分\nOrganiser: みよし市、みよし市教育委員会\nLast edition: 
+ 約2\,300人\nAbout: 「新春のみよしを駆け抜けろ」をキャ
+ ッチフレーズにマラソン駅伝大会を開催！今年もグラ
+ ンパス公式マスコットの「グララ」が大会オリジナル
+ 法被を着て登場！キッチンカーも出店するほか、参加
+ 者限定の抽選会ではApple Watchなど豪華景品をご用意…\n\
+ nOfficial: https://www.city.aichi-miyoshi.lg.jp/soshiki/kyoiku/sports/even
+ ts/11517.html\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/comp
+ etitionDetailAction.do?raceId=397240&div=1\nEntry (Sports Entry): https://
+ www.sportsentry.ne.jp/event/t/106859\n\nSources: RUNNET · Sports Entry ·
+  checked 2 Dec 2026
+URL:https://www.city.aichi-miyoshi.lg.jp/soshiki/kyoiku/sports/events/11517
+ .html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7a36bbdefa42@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:HALF · 第9回 ロングトライアル女子30Kマラソン in 
+ 愛知池 · Aichi
+LOCATION:愛知池 漕艇場広場\, 愛知県東郷町
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 24 Jan 2027 · Aich
+ i · 愛知県東郷町\n\nDistances: 30 km · 22.5 km · 15 km\nEvents: 
+ ビクトリーコース（30km） · ステップアップコース（22.
+ 5km） · チャレンジコース（15km） · 30kmパートナーエン
+ トリー\nStart: 09:30 ビクトリーコース（30km · 09:45 ステッ
+ プアップコース（22.5km · 09:45 チャレンジコース（15km ·
+  09:30 30kmパートナーエントリー\nVenue: 愛知池 漕艇場広
+ 場\nEntry: 12 Sep 2026 – 10 Jan 2027 · open\nFee: 30km5\,500円 22.5km
+ 4\,800円 15km4\,300円 30kmパートナーエントリー（2人1組）9\
+ ,000円\nCapacity: 募集定員 30kmの部 400名 22.5kmの部 150名 15km
+ の部 150名 30kmパートナーエントリーの部 50組\nTime limits:
+  ビクトリーコース（30km） 4時間30分 · ステップアップ
+ コース（22.5km） 3時間30分 · チャレンジコース（15km） 2
+ 時間30分 · 30kmパートナーエントリー 4時間30分\nOrganiser:
+  ロングトライアルマラソン女子30K実行委員会\nAbout: フ
+ ルマラソン完走やタイムアップを目指す女性ランナー
+ におすすめ！愛知池を舞台に15km・22.5km・30kmの3コース
+ を用意。30kmにはペースランナーも配置。本番前のトラ
+ イアルとして目標達成をサポート。給食やボディケア
+ 、完走後の温かいス…\n\nEntry (RUNNET): https://runnet.jp/entry/
+ runtes/user/pc/competitionDetailAction.do?raceId=397221&div=1\n\nSources: 
+ RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397221&div=1
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e6dda1c51645@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:10K · 第28回高浜シティマラソン · Aichi
+LOCATION:高浜市立高浜中学校グランド\, 愛知県高浜市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 24 Jan
+  2027 · Aichi · 愛知県高浜市\n\nDistances: 10 km · 9.7 km · 3 km
+  · 1.5 km\nEvents: 10km（実測9.7km） · 3km · 1.5km · ジョギン
+ グ（1.5km）\nStart: 09:50 10km（実測9.7km · 09:15 3km · 09:20 3km 
+ · 09:30 1.5km · 09:30 ジョギング（1.5km\nVenue: 高浜市立高浜
+ 中学校グランド\nEntry: 19 Oct – 9 Nov 2026 · closed\nFee: 【10k
+ m】3000円 【3km、1.5km、ジョギング】1000円 ※未就学児は
+ 保護者1名につき＋1000円\nCapacity: 1500人\nTime limits: 10km（
+ 実測9.7km） 1時間10分、関門あり\nOrganiser: 高浜市・高浜
+ 市教育委員会・NPO法人たかはまスポーツクラブ\nLast edit
+ ion: 1347名\nAbout: 走る楽しさ、地域の絆、そして笑顔が
+ あふれる一日。 初心者からベテランまで、誰でも参加O
+ K！ 爽快なコースと温かな応援が、あなたを待っていま
+ す。 高浜の街を駆け抜けて、心も身体もリフレッシュ
+ しよう！大会当日、ケーブルテレビにて放送予定です
+ 。…\n\nOfficial: https://www.tsc-7.com/takahamaCityMarathon/\nEntry (RU
+ NNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?r
+ aceId=398314&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.tsc-7.com/takahamaCityMarathon/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-57e51444fa68@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:10K · 第37回小牧シティマラソン大会 · Aichi
+LOCATION:パークアリーナ小牧\, 愛知県小牧市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 24 Jan
+  2027 · Aichi · 愛知県小牧市\n\nDistances: 10 km · 5 km · 2 km\n
+ Events: 10km · 5km · 2kmジョギング\nStart: 09:30 10km · 09:40 5km 
+ · 09:45 2kmジョギング\nVenue: パークアリーナ小牧\nEntry: 1 
+ Oct – 25 Oct 2026 · closed\nFee: 10km一般 3000円・高校生 500円
+ 、5km一般 3000円・高校生 500円・中学生 500円、2kmジョギ
+ ング一般 1000円・小学生以上高校生以下 500円\nCapacity: 10
+ km：3000人、5km：1000人、2km：制限なし\nTime limits: 10km 関
+ 門約5km地点40分、約8km地点1時間 · 5km 40分 · 2kmジョギン
+ グ なし\nOrganiser: 小牧市、小牧市教育委員会、(公財)小
+ 牧市スポーツ協会\nLast edition: 4\,046人\nAbout: 平坦で走り
+ やすく種目も多いので、ビギナーからベテランランナ
+ ーまで、みんなが楽しめる大会です。\n\nOfficial: https://k
+ omakicity-marathon.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/use
+ r/pc/competitionDetailAction.do?raceId=397754&div=1\n\nSources: RUNNET · 
+ checked 2 Dec 2026
+URL:https://komakicity-marathon.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-577854e83d44@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:10K · 第48回新城マラソン · Aichi
+LOCATION:県営新城総合公園 陸上競技場\, 愛知県新城市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 24 Jan
+  2027 · Aichi · 愛知県新城市\n\nDistances: 10 km · 2 km · 1.5 km
+ \nEvents: 10km · 1.5km · 2km健康ジョギング※非計測\nStart: 10
+ :20 10km · 10:00 1.5km · 10:35 2km健康ジョギング※非計測\nVen
+ ue: 県営新城総合公園 陸上競技場\nEntry: 1 Oct – 15 Dec 2026
+  · open\nFee: 10km 3300円(ミニタオルあり 3850円)／高校生 165
+ 0円(ミニタオルあり 2200円)、1.5km 1100円(ミニタオルあり 
+ 1650円)、 健康ジョギング1650円(ミニタオルあり 2200円)\nT
+ ime limits: 10km 1時間20分、関門あり\nOrganiser: 新城市、新
+ 城市教育委員会、新城市スポーツ協会\nLast edition: 975人\
+ nAbout: 新城マラソン大会は、長篠・設楽原の戦いが行わ
+ れた戦地を舞台に、凛とした冷たい空気や風花の輝き
+ など、豊かな自然・歴史を感じることができるコース
+ 設定となっています。\n\nOfficial: https://www.city.shinshiro.lg.
+ jp/kanko/event/sports/marathon2027.html\nEntry (RUNNET): https://runnet.jp
+ /entry/runtes/user/pc/competitionDetailAction.do?raceId=397573&div=1\n\nSo
+ urces: RUNNET · checked 2 Dec 2026
+URL:https://www.city.shinshiro.lg.jp/kanko/event/sports/marathon2027.html
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f38547a2d673@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:TRAIL · 【アルプスの大絶景】岐阜・各務原アルプ
+ ストレイルラン16km · Gifu
+LOCATION:（お車の方）9:30までに、うぬまの森「もりの本
+ やさん・森の交流館」前（無料駐車場あり）へ走れる
+ 服装で直接集合。（電車…\, 岐阜県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 24 Jan 2027 · G
+ ifu · 岐阜県\n\nDistances: 16 km\nEvents: 一般\nVenue: （お車の
+ 方）9:30までに、うぬまの森「もりの本やさん・森の交
+ 流館」前（無料駐車場あり）へ走れる服装で直接集合
+ 。（電車の方）名鉄「新鵜沼駅…\nEntry: 24 Nov 2026 – 20 J
+ an 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルランナーズ大
+ 阪\nAbout: アルプスの大絶景を眺めにいく！雪化粧した
+ 御嶽山や乗鞍岳、北アルプスの名峰を望む、岐阜・各
+ 務原アルプスの縦走トレイルラン！■ コースの魅力岐
+ 阜・各務原（かかみがはら）アルプスを縦走する、健
+ 脚者向けのトレイルランツアーです。標高は高くあり
+ ませ…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Sports Ent
+ ry): https://www.sportsentry.ne.jp/event/t/107935\n\nSources: Sports Entry
+  · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-eb79def9bbb5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:HALF · 第95回エンジョイヘイジツマラソン · Aichi
+LOCATION:庄内緑地公園\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nThu 28 Jan 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 21.0975 km · 10 km · 5 km\nEven
+ ts: ハーフマラソン男子 · ハーフマラソン女子 · 10km男
+ 子 · 10km女子 · 5km男子 · 5km女子\nStart: check-in from 08:45\nV
+ enue: 庄内緑地公園\nEntry: 6 Oct 2026 – 14 Jan 2027 · open\nFee: 
+ ¥2\,800\nOrganiser: nagorun\nAbout: 緑豊かでフラットな周回コ
+ ースは走りやすく、初心者の方から自己ベスト更新を
+ 目指すランナーまで、幅広いレベルの方にお楽しみい
+ ただけます。種目はハーフマラソン・10km・5kmの3種目。
+  ランニングチップによる記録計測を実施。秋の爽やか
+ な気候の…\n\nOfficial: http://nagorun.com\nEntry (e-moshicom): https
+ ://moshicom.com/155810\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:http://nagorun.com
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b30010020302@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:13K · 沼津かのがわマラソン2027 · Shizuoka
+LOCATION:沼津市 中央公園\, 静岡県沼津市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 30 Jan
+  2027 · Shizuoka · 静岡県沼津市\n\nDistances: 13.2 km · 10 km · 
+ 5 km · 2 km · 1 km\nEvents: チャレンジ（13.2km） · 5km · 2km ·
+  1km（ファミリー）\nStart: 10:30\nVenue: 沼津市 中央公園\nEn
+ try: 28 Aug 2026 – 10 Jan 2027 · open\nFee: ■チャレンジ3\,500円
+  ■5km2\,500円 ■2km2\,000円 ■1km1\,000円[小学生以下]・1\,500
+ 円[中学生以上] ※全て税込料金です。\nCapacity: チャレ
+ ンジ：400人・5km：200人・2km：200人・1km：200人\nTime limits:
+  チャレンジ（13.2km） なし · 5km なし · 2km なし · 1km（
+ ファミリー） なし\nOrganiser: 沼津ランニングステーショ
+ ンクラブ\nAbout: 北に富士山、南に駿河湾。美しい景観
+ を作り出す「かのがわView Line」をコースにしたハーフ
+ マラソン大会。\n\nOfficial: https://bdpac.com\nEntry (RUNNET): http
+ s://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=39815
+ 6&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/10690
+ 4\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://bdpac.com
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0664be16cf1d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RELAY · クルマ、買います KOYAMA presents 第14回 K-MIX 42
+ .195kmリレーマラソン in エコパスタジアム · Shizuoka
+LOCATION:エコパスタジアム\, 静岡県袋井市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Shizuoka · 静岡県袋井市\n\nDistances: 42.195 km\nEvents: 42.1
+ 95kmリレー\nStart: 10:30\nVenue: エコパスタジアム\nEntry: 1 Sep
+  2026 – 7 Jan 2027 · open\nFee: 高校以上3600円 中学以下2100円
+ \nCapacity: 350チーム\nTime limits: 42.195kmリレー 4時間\nOrganise
+ r: 合同会社PRIME RISE\nLast edition: 173チーム1\,422人\nAbout: 2
+ 年ぶりに開催が決定いたしました！！多くの参加者で
+ 盛り上がった大会！仲間と一緒に思い出をつくりまし
+ ょう！！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/com
+ petitionDetailAction.do?raceId=381336&div=1\n\nSources: RUNNET · checked 
+ 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=381336&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8d801c6dc635@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:EKIDEN · 第14回 掛川市城下町駅伝競走大会 · Shizuoka
+LOCATION:掛川城三の丸広場周辺の緑橋\, 静岡県掛川市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 31 Jan 20
+ 27 · Shizuoka · 静岡県掛川市\n\nDistances: 8.3 km · 6.7 km\nEvent
+ s: 8.31kｍ駅伝（全4区） · 8.31km駅伝（全4区） · 6.71km駅
+ 伝（全4区）\nStart: 09:30 8.31kｍ駅伝（全4区 · 10:30 8.31km駅
+ 伝（全4区 · 08:40 6.71km駅伝（全4区\nVenue: 掛川城三の丸
+ 広場周辺の緑橋\nEntry: 4 Nov – 20 Dec 2026 · open\nFee: 一般
+ の部1チーム6000円 高校の部1チーム4000円 小・中学の部1
+ チーム3000円\nCapacity: 8.31km一般男子の部130チーム・一般
+ 女子の部20チーム・一般男女混合の部50チーム・高校生
+ の部30チーム 6.71km小・中学生の部100チーム\nOrganiser: 掛
+ 川市城下町駅伝競走大会実行委員会\nLast edition: エント
+ リー 326チーム\nAbout: 掛川市のシンボルにもなっている
+ 『掛川城』の城下にある街中を周回コースで走る駅伝
+ 大会です。昨年からコースをリニューアルし、走りや
+ すいコースとなりました。また、昨年からレースを増
+ やし中継点の混雑を解消しています。\n\nOfficial: https://w
+ ww.city.kakegawa.shizuoka.jp/gyosei/docs/329792.html\nEntry (RUNNET): http
+ s://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=40083
+ 3&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.city.kakegawa.shizuoka.jp/gyosei/docs/329792.html
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ff716e00be59@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:HALF · リバーサイドマラトレin海津 · Gifu
+LOCATION:海津市長良川リバーサイドプラザ（旧平田リバー
+ サイドプラザ）\, 岐阜県海津市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 31 Jan 2027 · Gifu
+  · 岐阜県海津市\n\nDistances: 30 km · 21.0975 km · 10 km\nEvents:
+  【早割】30km男子 · 【早割】30km女子 · 【早割】ハーフ
+ マラソン男子 · 【早割】ハーフマラソン女子 · 【早割
+ 】10km男子 · 【早割】10km女子\nStart: check-in from 08:30\nVenue
+ : 海津市長良川リバーサイドプラザ（旧平田リバーサイ
+ ドプラザ）\nEntry: 16 Nov – 13 Dec 2026 · open\nFee: ¥2\,000–¥
+ 3\,000\nOrganiser: ランコレクション\nAbout: 長良川の開放感
+ あふれるリバーサイドコースを走ろう！30km・ハーフマ
+ ラソン・10kmの3種目を開催。30kmの部には4分15秒～6分00
+ 秒/kmのペーサーを配置し、フルマラソン前の実践練習
+ や目標タイムへの挑戦に最適です。新年の走り始めに
+ …\n\nOfficial: https://datsusarawriter.com/?lp=riverside-maratore-kaizu\
+ nEntry (e-moshicom): https://moshicom.com/158360\n\nSources: e-moshicom ·
+  checked 2 Dec 2026
+URL:https://datsusarawriter.com/?lp=riverside-maratore-kaizu
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-348d477af0cc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:HALF · 富士マラソンフェスタ2027 in FUJI SPEEDWAY · Shiz
+ uoka
+LOCATION:富士スピードウェイ レーシングコース\, 静岡県
+ 小山町
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 31 Jan 2027 · Shiz
+ uoka · 静岡県小山町\n\nDistances: 21.0975 km · 10 km · 9.1 km · 
+ 6 km · 4.6 km · 2 km\nEvents: 駅伝の部10km（一般2.0km✕5区間
+ ） · ハーフマラソン · レーシングコース2周（約9.12km
+ ） · レーシングコース1周（約4.56km） · 駅伝の部6km （
+ 小中学生1.5km✕4区間）\nStart: 09:30 駅伝の部10km（一般2.0k
+ m✕5区間 · 10:40 ハーフマラソン · 11:00 レーシングコー
+ ス2周（約9.12km · 11:15 レーシングコース1周（約4.56km · 1
+ 3:20 駅伝の部6km （小中学生1.5km✕4区間\nVenue: 富士スピ
+ ードウェイ レーシングコース\nEntry: 6 Aug – 26 Nov 2026 · 
+ closed\nFee: ハーフ6\,000円（高校生2\,000円） レーシングコ
+ ース1周・2周5\,000円（高校生2\,000円） 駅伝（一般の部
+ ）1チーム10\,000円 駅伝（小中学生の部）1チーム5\,000円\
+ nCapacity: 5\,000人\nTime limits: 駅伝の部10km（一般2.0km✕5区
+ 間） 1時間 · ハーフマラソン 2時間30分 · レーシングコ
+ ース2周（約9.12km） 1時間30分 · レーシングコース1周（
+ 約4.56km） 45分 · 駅伝の部6km （小中学生1.5km✕4区間） 40
+ 分\nOrganiser: 小山町、NPO法人小山町スポーツ協会、富士
+ マラソンフェスタ実行委員会\nLast edition: 2\,506人\nAbout: 
+ 会場は、日本屈指のレーシングコース「富士スピード
+ ウェイ」！東京2020オリンピック自転車競技（ロード）
+ の会場になったレーシングコースを自分の足で駆け抜
+ けてみませんか。2\,000台の無料駐車場、トイレ・休憩
+ 室・更衣室は暖房完備！豚汁無料配布…\n\nOfficial: https:
+ //fuji-marathon-festa.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/
+ user/pc/competitionDetailAction.do?raceId=394660&div=1\n\nSources: RUNNET 
+ · checked 2 Dec 2026
+URL:https://fuji-marathon-festa.jp/
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fe078b514596@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:RUN · 第22回安城リレー・マラソンフェスティバル-
+ チャリティーマラソン · Aichi
+LOCATION:安城市総合運動公園陸上競技場\, 愛知県安城市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 31 Jan
+  2027 · Aichi · 愛知県安城市\n\nFormat: 5 h · 2 h\nEvents: 5時
+ 間マラソン · 5時間リレー · 2時間リレー\nStart: 09:30\nVen
+ ue: 安城市総合運動公園陸上競技場\nEntry: 1 Jul – 12 Dec 20
+ 26 · open\nFee: リレー1人1\,600円（中学以下1人1\,100円） 個
+ 人3\,100円\nCapacity: 5時間マラソン100名、5時間リレー100チ
+ ーム、2時間リレー100チーム\nTime limits: 5時間マラソン 5
+ 時間 · 5時間リレー 5時間 · 2時間リレー 2時間\nOrganiser:
+  安城西部ＲＣ\nLast edition: 724名\nAbout: 走りたい仲間たち
+ の交流の場です。3～10人のチームで走るリレーの部と1
+ 人で走る個人の部があります。老若男女皆様が楽しく
+ 走れる大会です。今年はエンジョイリレーの部（2時間
+ ）を増設しました。\n\nEntry (RUNNET): https://runnet.jp/entry/run
+ tes/user/pc/competitionDetailAction.do?raceId=390738&div=1\n\nSources: RUN
+ NET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=390738&div=1
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-418c7cf09d69@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:10K · 第25回 知立市マラソン大会 · Aichi
+LOCATION:知立市 知立市役所周辺（スタート）／知立市中
+ 央公民館付近（ゴール）\, 愛知県知立市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 31 Jan
+  2027 · Aichi · 愛知県知立市\n\nDistances: 10 km · 5 km · 3 km 
+ · 1.1 km\nEvents: 5Km未満 · 5Km · 10Km\nVenue: 知立市 知立市役
+ 所周辺（スタート）／知立市中央公民館付近（ゴール
+ ）\nEntry: 23 Oct – 18 Dec 2026 · open\nFee: 無料–¥3\,000\nOrgani
+ ser: 生涯学習スポーツ課スポーツ振興係（スギ薬局知立
+ 福祉アリーナ内）\nAbout: 第25回 知立市マラソン大会(愛
+ 知県 知立市 知立市役所周辺（スタート）／知立市中央
+ 公民館付近（ゴール）、2027年1月31日(日)開催)の開催情
+ 報とエントリー方法。\n\nEntry (Sports Entry): https://www.sports
+ entry.ne.jp/event/t/107292\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107292
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cb78845fd24b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TRAIL · 雪上クライムラン IN 牛岳温泉スキー場 · To
+ yama
+LOCATION:牛岳温泉スキー場（受付：管理センター、※前回
+ 実績）\, 富山県富山市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 6 Feb 2027 · To
+ yama · 富山県富山市\n\nDistances: 1.6 km\nEvents: 約1.6k\nVenue: 
+ 牛岳温泉スキー場（受付：管理センター、※前回実績
+ ）\nEntry: 1 Dec 2025 – 23 Jan 2026 · closed\nCapacity: 一般男子
+ （40歳未満）25名／一般男子（40歳以上）25名／一般女子
+  20名／小学生男子 15名／小学生女子 15名（※前回実績
+ ）\nOrganiser: 牛岳スノーフェスタ実行委員会（※前回実
+ 績）\nNotes: Distances from previous edition\n\nOfficial: https://ushida
+ ke.com/ski/event-2/2027-02-06/\nGuide (TrailRunner.jp): https://trailrunne
+ r.jp/race-detail-ushidake-snow-climb-run.html\n\nSources: TrailRunner.jp 
+ · checked 2 Dec 2026
+URL:https://ushidake.com/ski/event-2/2027-02-06/
+CATEGORIES:Trail & Mountain,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5b860aa28e53@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:ULTRA · THE CHALLENGE RACE NAGOYA 2 · Aichi
+LOCATION:名古屋市西区山田町大字上小田井3527\, 愛知県名
+ 古屋市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 6 Feb 2027 · Ai
+ chi · 愛知県名古屋市\n\nDistances: 50 km · 42.195 km · 30 km · 
+ 21.0975 km · 10 km · 5 km\nEvents: フルマラソン · 30km(非公認
+ ） · ハーフマラソン · 10km · 5km · 1マイル · 【R.LEAGUE
+ 登録者】フルマラソン · 【R.LEAGUE登録者】30km · 【R.LEAG
+ UE登録者】ハーフマラソン · 【R.LEAGUE登録者】10km\nStart:
+  check-in from 08:00\nVenue: 名古屋市西区山田町大字上小田井
+ 3527\nEntry: 12 Aug 2026 – 2 Feb 2027 · open\nFee: ¥3\,000–¥14\,300
+ \nOrganiser: 株式会社OFFICE YAGI\nNotes: JAAF-certified course\nAbout:
+  愛知・名古屋で開催の日本陸連公認レース！IAU 50km世
+ 界選手権 日本代表選考シリーズ 指定大会50km・フルマ
+ ラソン・30kmハーフマラソン・10K・5K・1マイルで開催！
+ 申込規約をご一読の上、エントリーをお願いします。
+ ＜大会の4つの…\n\nOfficial: https://race.rdc-run.com/series/nagoya
+ /\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/106836\nEnt
+ ry (e-moshicom): https://moshicom.com/152363\nEntry (LAWSON DO! SPORTS): h
+ ttps://do.l-tike.com/app/dss/race/detail?acd=nGUpZO6XMzC\n\nSources: Sport
+ s Entry · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/nagoya/
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-693855ba1e22@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:EKIDEN · 第11回おかざき小学生駅伝競走大会/おかざ
+ きハーフリレーマラソン · Aichi
+LOCATION:岡崎市龍北総合運動場 陸上競技場\, 愛知県岡崎
+ 市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Feb 202
+ 7 · Aichi · 愛知県岡崎市\n\nDistances: 21.0975 km · 7.7 km\nEvent
+ s: 小学生駅伝（7.7km） · ハーフリレーマラソン（21.0975k
+ m）\nStart: 10:00 小学生駅伝（7.7km · 13:00 ハーフリレーマ
+ ラソン（21.0975km\nVenue: 岡崎市龍北総合運動場 陸上競技
+ 場\nEntry: 7 Nov – 20 Dec 2026 · open\nFee: 小学生駅伝1チーム4
+ \,000円 ハーフリレーマラソン1人2\,000円\nCapacity: 小学生
+ 駅伝：各部門50チーム ハーフリレーマラソン：各部門70
+ チーム\nTime limits: 小学生駅伝（7.7km） 制限時間なし · 
+ ハーフリレーマラソン（21.0975km） 2時間\nOrganiser: （公
+ 財）岡崎市スポーツ協会\nLast edition: 1\,136人\nAbout: 午前
+ 中に小学生駅伝、午後から高校生以上の方を対象とし
+ たハーフリレーマラソンを開催します。陸上競技場及
+ びサッカー場内を走ることのできる大会です。参加賞
+ 、副賞、地元企業の協賛品のほか、ラッキー賞、トビ
+ 賞もご用意しています。多くの皆様のご参加を…\n\nOffi
+ cial: https://i-sam.co.jp/okazaki-r/\nEntry (RUNNET): https://runnet.jp/en
+ try/runtes/user/pc/competitionDetailAction.do?raceId=398371&div=1\n\nSourc
+ es: RUNNET · checked 2 Dec 2026
+URL:https://i-sam.co.jp/okazaki-r/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-78e38eda886f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:HALF · 第54回 森町ロードレース大会 · Shizuoka
+LOCATION:周智郡 森町文化会館\, 静岡県
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 7 Feb 2027 · Shizu
+ oka · 静岡県\n\nDistances: 21.0975 km · 20 km · 10 km · 5 km\nEvent
+ s: ハーフマラソン・20km · 10Km · 5Km · 5Km未満 · 親子（
+ ファミリー）\nVenue: 周智郡 森町文化会館\nEntry: 16 Sep –
+  29 Nov 2026 · closed\nFee: ¥2\,000–¥5\,500\nCapacity: 参加申込
+ 総数2\,500名に達した時点で締切ります。\nOrganiser: 森町
+ ロードレース大会実行委員会事務局\nAbout: 第54回 森町
+ ロードレース大会(静岡県 周智郡 森町文化会館、2027年2
+ 月7日(日)開催)の開催情報とエントリー方法。\n\nOfficial:
+  https://www.morimachi-sports.com\nEntry (Sports Entry): https://www.sport
+ sentry.ne.jp/event/t/106889\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.morimachi-sports.com
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2ed50778fc36@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:TRAIL · スノートレイルランナーズカップ越後丘陵
+ 公園2027 · Niigata
+LOCATION:国営越後丘陵公園\, 新潟県長岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 7 Feb 2027 · Ni
+ igata · 新潟県長岡市\n\nDistances: 8 km · 4 km\nEvents: 4㎞ (未
+ 就学児) 保護者の伴走費含む · 4㎞ (小学1年・伴走あり)
+  · 4㎞ (小学1年・伴走なし) · 4㎞ (小学2年・伴走あり) 
+ · 4㎞ (小学2年・伴走なし) · 4㎞ (小学3年～6年) · 4㎞ (
+ 中学生) · 4㎞ (高校生～24歳) · 4㎞ (25歳以上) · 8㎞ (中
+ 学生)\nStart: check-in from 09:30\nVenue: 国営越後丘陵公園\nEntr
+ y: 29 May 2026 – 22 Jan 2027 · open\nFee: ¥3\,000–¥10\,000\nOrganis
+ er: トレイルランナーズ\nAbout: 越後丘陵公園のトレイル
+ ランニングコースで、美しい森の中、雪と戯れる特別
+ な時間。真っ白な雪原に身を委ねながら、ガンガン追
+ い込むもよし、親子でのんびり楽しむもよし。 スノー
+ トレイル4㎞は3歳から楽しめる、日本一敷居の低いレー
+ スイベントです。雪…\n\nOfficial: https://trailrunners.jp/event/
+ snowechigo-2027/\nEntry (e-moshicom): https://moshicom.com/146766\nGuide (
+ TrailRunner.jp): https://trailrunner.jp/race-detail-snow-trailrunners-cup-
+ echigo.html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://trailrunners.jp/event/snowechigo-2027/
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7fc483158c16@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RELAY · 第2回 TOGOリレーマラソン · Aichi
+LOCATION:新城総合公園空の広場\, 愛知県新城市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Feb 20
+ 27 · Aichi · 愛知県新城市\n\nDistances: 21.0975 km\nEvents: 21km
+ リレーマラソン\nStart: 10:00\nVenue: 新城総合公園空の広場
+ \nEntry: 1 Oct – 25 Dec 2026 · open\nFee: 中学生以上3\,000円、
+ 小学生1\,500円\nCapacity: 100チーム\nTime limits: 21kmリレーマ
+ ラソン 3時間\nOrganiser: 新城市東郷体育振興会\nLast edition
+ : 120名\nAbout: 舞台は「長篠・設楽原の戦い」が行われた
+ 愛知県新城総合公園！歴史ロマンあふれる東郷地域の
+ 豊かな自然の中、みんなで楽しくタスキをつなぐリレ
+ ーマラソンを開催します。ガチで走るもよし、和気あ
+ いあいと楽しむもよし。職場の仲間や家族、友人と一
+ 緒に、笑…\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/
+ competitionDetailAction.do?raceId=398377&div=1\n\nSources: RUNNET · check
+ ed 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398377&div=1
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c066dacceb39@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:HALF · リビング×メ~テレマラソンパラダイス2027 in 
+ モリコロパーク · Aichi
+LOCATION:モリコロパークサイクリングコース（予定）\, 愛
+ 知県長久手市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 14 Feb 2027 · Aich
+ i · 愛知県長久手市\n\nDistances: 30 km · 21.0975 km · 20 km · 1
+ 0 km · 5 km\nEvents: 30kmラン · 20kmラン · 20km駅伝（約5km✕4
+ 人) · 10kmラン\nStart: 09:30 30kmラン · 09:35 20kmラン · 13:30 2
+ 0km駅伝（約5km✕4人 · 09:40 10kmラン\nVenue: モリコロパー
+ クサイクリングコース（予定）\nEntry: 1 Oct 2026 – 15 Jan 2
+ 027 · open\nFee: 30kmラン7300円 20kmラン6800円 20km駅伝1チーム
+ 1万8000円 10kmラン5300円\nCapacity: 3\,500人\nTime limits: 30kmラ
+ ン 5時間 · 20kmラン 3時間30分 · 20km駅伝（約5km✕4人) 3時
+ 間（繰り上げスタートあり） · 10kmラン 1時間40分\nOrgani
+ ser: リビング×メ～テレマラソンパラダイス大会実行委
+ 員会（主管：名古屋リビング新聞社）\nLast edition: 3\,279
+ 人\nAbout: 今年も30kmラン、20kmラン、10kmラン、20km駅伝を
+ 開催！ランナーの力になる栄養補給フードエイドも登
+ 場。 モリコロパークのサイクリングコースを使った特
+ 設コースを走れるのはリビング×メ～テレマラソンパラ
+ ダイスならでは。 人気DJの…\n\nOfficial: https://marathon-para
+ dise.com\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competiti
+ onDetailAction.do?raceId=398373&div=1\nEntry (Sports Entry): https://www.s
+ portsentry.ne.jp/event/t/107208\n\nSources: RUNNET · Sports Entry · chec
+ ked 2 Dec 2026
+URL:https://marathon-paradise.com
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3574617b307c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:HALF · 第23回浜松シティマラソン · Shizuoka
+LOCATION:①ハーフマラソン：浜松市役所前 ②5km・1.5km：四
+ ツ池公園陸上競技場\, 静岡県浜松市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 14 Feb 2027 · Shiz
+ uoka · 静岡県浜松市\n\nDistances: 21.0975 km · 5 km · 1.5 km\nEve
+ nts: ハーフマラソン（21.0975km） · 5km · 1.5km\nStart: 09:00 
+ ハーフマラソン（21.0975km · 08:50 5km · 08:15 1.5km\nVenue: ①
+ ハーフマラソン：浜松市役所前 ②5km・1.5km：四ツ池公
+ 園陸上競技場\nEntry: 1 Sep – 15 Nov 2026 · closed\nFee: ハーフ
+ マラソン7\,500円 5km4\,000円（中高生2\,500円） 1.5km（ソロ
+ 小学生2\,000円）ファミリー4\,500円（3人目からは1\,000円/
+ 人）\nCapacity: ハーフマラソン5\,000人 5km1\,500人 1.5km2\,000
+ 人\nTime limits: ハーフマラソン（21.0975km） 2時間30分、関
+ 門13.6km地点：1時間35分、19.0km地点：2時間10分 · 5km 40分
+ 、関門4km地点：32分 · 1.5km ソロ10分、ファミリー15分\nOr
+ ganiser: 浜松シティマラソン実行委員会\nLast edition: 7\,690
+ 人\nNotes: JAAF-certified course · ハーフマラソンランキング
+ 対象\nAbout: 出世城・浜松城をスタートして浜松市の中
+ 心市街地（ザザシティ・浜松駅・アクトタワー等）を
+ 駆け抜けるハーフマラソンと四ツ池公園陸上競技場を
+ 発着する5kmと1.5kmの3種目を実施。1.5kmには家族で楽しめ
+ るファミリーの部があります。地域に愛…\n\nOfficial: htt
+ ps://hamamatsu-city-marathon.com/\nEntry (RUNNET): https://runnet.jp/entry
+ /runtes/user/pc/competitionDetailAction.do?raceId=396338&div=1\n\nSources:
+  RUNNET · checked 2 Dec 2026
+URL:https://hamamatsu-city-marathon.com/
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-966e30292f6f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:10K · 第41回美浜タウンマラソン · Aichi
+LOCATION:UENO SPORTS VILLAGE MIHAMA（美浜町運動公園陸上競技場
+ ）周辺\, 愛知県知多郡美浜町
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 14 Feb
+  2027 · Aichi · 愛知県知多郡美浜町\n\nDistances: 10 km · 1.7 k
+ m\nEvents: 【マラソン計測あり】10㎞コース 一般男子の部
+  · 【マラソン計測あり】10㎞コース 一般女子の部 · 【
+ ジョギング計測なし】1.7㎞コース ジョギングの部（高
+ 校生以上） · 【ジョギング計測なし】1.7㎞コース 仮装
+ ランの部（高校生以上） · 【ジョギング計測なし】1.7
+ ㎞コース 同伴者（ひとりにつきひとりまで） · 【ジョ
+ ギング計測…\nStart: check-in from 08:00\nVenue: UENO SPORTS VILLAGE
+  MIHAMA（美浜町運動公園陸上競技場）周辺\nEntry: 1 Nov – 
+ 6 Dec 2026 · open\nFee: ¥500–¥2\,500\nOrganiser: 美浜タウンマ
+ ラソン実行委員会\nAbout: 「第４１回美浜タウンマラソ
+ ン」自然豊かな”みはまのまち”を駆け抜けませんか
+ ？ 「第４１回美浜タウンマラソン」 子どもから高齢者
+ の方まで誰でも参加できる大会です。 前回大会でも注
+ 目を集めた”仮装ランの部”において唯一無二のユニ
+ ークな仮装をし…\n\nOfficial: https://mihama-town-marathon.com\nEn
+ try (e-moshicom): https://moshicom.com/149237\n\nSources: e-moshicom · ch
+ ecked 2 Dec 2026
+URL:https://mihama-town-marathon.com
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c09195fe3369@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:10K · 第43回三河湾健康マラソン大会 · Aichi
+LOCATION:蒲郡市民会館前\, 愛知県蒲郡市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 14 Feb
+  2027 · Aichi · 愛知県蒲郡市\n\nDistances: 10 km · 3 km\nEvents: 
+ 10km · 車イス10km · ジョギング3km※計測なし\nStart: 10:20 1
+ 0km · 10:18 車イス10km · 09:30 ジョギング3km※計測なし\nVen
+ ue: 蒲郡市民会館前\nEntry: 7 Oct – 3 Dec 2026 · open\nFee: 10km2
+ 900円（小中高1700円・競技用車椅子2900円） 3km900円（中
+ 高600円、小学以下300円）\nCapacity: 10km2100人・3km1300人、
+ 車椅子10km30人\nTime limits: 10km 1時間20分 · 車イス10km 45分 
+ · ジョギング3km※計測なし 35分\nOrganiser: 蒲郡市、蒲郡
+ 市教育委員会、蒲郡市スポーツ協会、蒲郡市スポーツ
+ 推進委員会、中日新聞社\nLast edition: 2\,975人(10km 1\,838人
+ 、3km 1\,137人)\nAbout: 三河湾国定公園のシンボル「竹島」
+ を望むコースで、景観を楽しみながら走ってみません
+ か?\n\nOfficial: https://mikawabay-marathon.com/\nEntry (RUNNET): https:/
+ /runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397654&d
+ iv=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://mikawabay-marathon.com/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ff1d340518ea@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:10K · 第53回刈谷市かきつばたマラソン大会 · Aichi
+LOCATION:ウェーブスタジアム刈谷\, 愛知県刈谷市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 14 Feb
+  2027 · Aichi · 愛知県刈谷市\n\nDistances: 10 km · 3 km · 1.5 km
+ \nEvents: 10km · 3km · 1.5km · 3kmジョギング ※非計測\nStart: 
+ 10:40 10km · 10:05 3km · 09:50 1.5km · 10:05 3kmジョギング ※非
+ 計測\nVenue: ウェーブスタジアム刈谷\nEntry: 1 Nov – 22 Dec 
+ 2026 · open\nFee: 10km3500円 3km・1.5km1500円 ジョギング1000円\n
+ Capacity: 10km1500人 3kmおよび1.5km各部門50人 ジョギング3km30
+ 0人\nTime limits: 10km 1時間10分、関門①3km地点25分②8.6km地
+ 点65分以内\nOrganiser: 刈谷市教育委員会、刈谷市かきつ
+ ばたマラソン大会実行委員会\nLast edition: 2\,187人\nAbout: 
+ スポーツを愛する方々の体力づくりと健康増進を図り
+ 、参加者相互の交流を深めることを目的に大会を開催
+ します。\n\nOfficial: https://www.city.kariya.lg.jp/kankobunka/sports/
+ 1009312/1023211.html\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/
+ pc/competitionDetailAction.do?raceId=398155&div=1\n\nSources: RUNNET · ch
+ ecked 2 Dec 2026
+URL:https://www.city.kariya.lg.jp/kankobunka/sports/1009312/1023211.html
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e7bea099e6f5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:TRAIL · 丸子アルプストレイルラン · Shizuoka
+LOCATION:匠宿第2駐車場\, 静岡県静岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 14 Feb 2027 · S
+ hizuoka · 静岡県静岡市\n\nDistances: 22 km · 2.4 km\nEvents: ロ
+ ング（22km） · キッズ（2.4km）\nStart: 08:30 ロング（22km ·
+  09:00 キッズ（2.4km\nVenue: 匠宿第2駐車場\nEntry: 3 Oct – 30 
+ Nov 2026 · closed\nFee: ロング駐車場無し・丸子在住枠7\,500
+ 円 駐車場有り8\,000円 キッズ 2\,000円\nCapacity: ロング（
+ 駐車場無し）200名 ロング（丸子在住枠）20名 ロング（
+ 駐車場有り）315名 キッズ 75名\nTime limits: ロング（22km）
+  FINISH制限時間15時50分、関門あり · キッズ（2.4km） FINIS
+ H制限時間10時\nOrganiser: 丸子アルプストレイルラン実行
+ 委員会\nLast edition: 575名\nAbout: 東海道20番目の宿場町と
+ して栄えた丸子宿。周辺の山々をつなぐ約22kmのトレイ
+ ルを駆け巡ります。エイドやゴールでは、天神屋のし
+ ぞ〜かおでん、丁子屋のとろろ汁、丸子紅茶など、地
+ 元の味覚でランナーの皆さまをおもてなしします。\n\nO
+ fficial: https://marikoalps.com/\nEntry (RUNNET): https://runnet.jp/entry/
+ runtes/user/pc/competitionDetailAction.do?raceId=398349&div=1\nGuide (Trai
+ lRunner.jp): https://trailrunner.jp/race-detail-mariko-alps-trail-run.html
+ \n\nSources: RUNNET · TrailRunner.jp · checked 2 Dec 2026
+URL:https://marikoalps.com/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f1112429b069@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:HALF · ナゴヤランナーズトライアル71 · Aichi
+LOCATION:庄内緑地 多目的広場から移動\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 21 Feb 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 30 km · 21.0975 km · 10 km\nEve
+ nts: 30kmチャレンジ · ハーフマラソン · ハーフリレーマ
+ ラソン · 10kmレース\nStart: 10:00\nVenue: 庄内緑地 多目的広
+ 場から移動\nEntry: 10 Nov 2026 – 7 Feb 2027 · open\nFee: 30km 4\,5
+ 00円 ハーフ 4\,000円 10km 3\,500円 ハーフリレー 1人3\,000円\
+ nCapacity: 30km 150人 ハーフ 150人 10km 100人 ハーフリレー30
+ チーム\nTime limits: 30kmチャレンジ 4時間30分 ※4’00～6’0
+ 0/kmを30秒刻みでペーサーを配置 · ハーフマラソン 4時
+ 間 · ハーフリレーマラソン 3時間 · 10kmレース 3時間\nOr
+ ganiser: ランコレクション\nAbout: 名古屋・庄内緑地を舞
+ 台に開催する「ナゴヤランナーズトライアル71」！30km
+ チャレンジ、ハーフマラソン、10km、ハーフリレーの4種
+ 目を開催。30kmの部にはペーサーを配置し、目標タイム
+ への挑戦をサポートします。自己ベスト更新を目指す
+ 方も…\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=401814&div=1\nEntry (e-moshicom): https://mosh
+ icom.com/158022\n\nSources: RUNNET · e-moshicom · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401814&div=1
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cdc4c3c5e18c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:10K · 第43回 可児シティマラソン · Gifu
+LOCATION:ぎふワールド・ローズガーデン内\, 岐阜県可児市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 21 Feb
+  2027 · Gifu · 岐阜県可児市\n\nDistances: 10 km · 4.6 km · 1.6 k
+ m\nEvents: 10km · 4.6km · 1マイル（1\,609m） · 1マイル（1\,609
+ m）ジョギング\nStart: 08:30 10km · 08:40 4.6km · 10:30 1マイル
+ （1\,609m · 11:15 1マイル（1\,609m\nVenue: ぎふワールド・ロ
+ ーズガーデン内\nEntry: 1 Oct – 16 Dec 2026 · open\nFee: 10km一
+ 般5\,000円（高校4\,000円） 4.6km一般4\,000円（高校3\,000円
+ ） 1マイル一般3\,000円（小中高2\,000円） ジョギング 1マ
+ イル1\,500円\nTime limits: 10km 1時間40分 · 4.6km 1時間30分 · 1
+ マイル（1\,609m） 10分 · 1マイル（1\,609m）ジョギング 30
+ 分\nOrganiser: 公益財団法人可児市体育連盟\nLast edition: 申
+ 込者数1\,026人\nAbout: 気軽に参加できるワンマイル（1\,60
+ 9ｍ）『KANI MILE』部門があります！ 世界最大級のバラ園
+ がある「ぎふワールド・ローズガーデン」で自然に囲
+ まれたアップダウンのある楽しいコースを走ってみま
+ せんか？ ワンマイルの他に10kmの部、4…\n\nEntry (RUNNET): 
+ https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3
+ 96915&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396915&div=1
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a6da590a214f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:TRAIL · 犬山MOMOTAROトレイルランニングレース 2027 ·
+  Aichi
+LOCATION:栗栖小学校体育館\, 愛知県犬山市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 21 Feb 2027 · A
+ ichi · 愛知県犬山市\n\nDistances: 17 km · 16 km · 10 km · 2.1 km
+  · 1.5 km\nEvents: ロング16km（男子） · ロング16km(女子) · 
+ ラン＆ウォーク10km（男子） · ラン＆ウォーク10km（女
+ 子） · キッズ 小学1・2年生1.５km（保護者伴走必要） ·
+  キッズ 小学3・4年生 1.5km · キッズ 小学５・６年生 2.1k
+ m\nStart: check-in from 07:30\nVenue: 栗栖小学校体育館\nEntry: 20 
+ Nov 2026 – 31 Jan 2027 · open\nFee: ¥2\,500–¥7\,500\nOrganiser: 犬
+ 山MOMOTAROトレイルランニングレース実行委員会\nAbout: 犬
+ 山といえば国宝犬山城がある由緒正しい歴史の町、愛
+ 知県犬山市。かつて信長、秀吉、家康が奪いあったこ
+ の熱い地で2027年2月21日（日）に開催されます！2026年に
+ 続き第2回となる大会は、ロングコースをリニューアル
+ し、皆様の挑戦をお待ちして…\n\nOfficial: https://inuyama-mo
+ motaro-trail.com/\nEntry (e-moshicom): https://moshicom.com/157177\nGuide 
+ (TrailRunner.jp): https://trailrunner.jp/race-detail-inuyama-momotaro-trai
+ l.html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://inuyama-momotaro-trail.com/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-605a98203445@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:TRAIL · 第二回 柚野ファーストステップトレイルレ
+ ース · Shizuoka
+LOCATION:興徳寺（富士宮市立柚野431）\, 静岡県富士宮市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 21 Feb 2027 · S
+ hizuoka · 静岡県富士宮市\n\nEvents: 高学年の部 · 低学年
+ の部 · 未就学児の部（単独） · 未就学児の部（親と並
+ 走）\nStart: check-in from 08:00\nVenue: 興徳寺（富士宮市立柚
+ 野431）\nEntry: 1 Nov 2026 – 31 Jan 2027 · open\nFee: ¥1\,500\nCapac
+ ity: 種目別未発表\nOrganiser: 柚野トレイルレース実行委
+ 員会\nAbout: 子供達の走るきっかけ作りがコンセプト 未
+ 就学児と小学生が対象のトレイルレース このレースを
+ 第一歩として踏み出してほしいため、初心者のコース
+ レイアウトです。 未就学児の部は親と並走できる部門
+ もあります。親と探検感覚で挑戦してみて下さい。 申
+ …\n\nOfficial: https://yuno-trail.com/\nEntry (e-moshicom): https://mosh
+ icom.com/147197\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detai
+ l-yuno-first-step-trail.html\n\nSources: e-moshicom · TrailRunner.jp · c
+ hecked 2 Dec 2026
+URL:https://yuno-trail.com/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2868433a45b1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:TRAIL · 粟ヶ岳トレイルレース · Shizuoka
+LOCATION:掛川東山地域生涯学習センター（静岡県掛川市東
+ 山1265-1）：受付・スタート・ゴール
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 21 Feb 2027 · S
+ hizuoka · 静岡県掛川市\n\nDistances: 19 km\nEvents: 19k\nVenue: 掛
+ 川東山地域生涯学習センター（静岡県掛川市東山1265-1
+ ）：受付・スタート・ゴール\nEntry: 1 Nov – 1 Nov 2026 · cl
+ osed\nCapacity: 50名\nOrganiser: 粟ケ岳トレイルレース実行委
+ 員会\n\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-awaga
+ take-trail-race.html\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://trailrunner.jp/race-detail-awagatake-trail-race.html
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-328d476d68bc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:HALF · 第96回エンジョイヘイジツマラソン · Aichi
+LOCATION:庄内緑地 多目的広場（第3駐車場横）\, 愛知県名
+ 古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nFri 26 Feb 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 21.0975 km · 10 km · 5 km\nEven
+ ts: ハーフマラソン男子 · ハーフマラソン女子 · 10km男
+ 子 · 10km女子 · 5km男子 · 5km女子\nStart: check-in from 08:45\nV
+ enue: 庄内緑地 多目的広場（第3駐車場横）\nEntry: 12 Nov 20
+ 26 – 12 Feb 2027 · open\nFee: ¥2\,800\nOrganiser: nagorun\nAbout: 平
+ 日にみんなで楽しく走ろう！2027年2月26日(金)、庄内緑
+ 地公園で開催。フラットで走りやすい周回コースで、
+ 初心者から自己ベストを狙うランナーまで楽しめます
+ 。種目はハーフ・10km・5kmの3種目、9:30全種目スタート
+ 。ランニングチッ…\n\nOfficial: http://nagorun.com\nEntry (e-mosh
+ icom): https://moshicom.com/158183\n\nSources: e-moshicom · checked 2 Dec
+  2026
+URL:http://nagorun.com
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bc68e9e29d9a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TRAIL · 2027 DA MONDE TRAIL Presents 「Way to Go!」 · Aichi
+LOCATION:愛知県民の森「モリトピア愛知前イベント広場」
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 27 Feb 2027 · A
+ ichi · 愛知県新城市\n\nDistances: 24.9 km · 16.6 km · 8.3 km\nEve
+ nts: Way to Go! （ソロ・男子・U-20／市内） · Way to Go! （ソ
+ ロ・男子・U-20／市外） · Way to Go! （ソロ・男子・一般
+ ） · Way to Go! （ソロ・男子・ルーキー） · Way to Go! （
+ ソロ・男子・マスターズ） · Way to Go! （ソロ・女子・U-
+ 20／市内） · Way t…\nStart: check-in from 08:00\nVenue: 愛知県
+ 民の森「モリトピア愛知前イベント広場」\nEntry: 1 Oct 20
+ 26 – 14 Feb 2027 · open\nFee: ¥1\,500–¥16\,000\nCapacity: 一般部
+ 門は原則各50名・50組／エリート一般枠は10組\nOrganiser: 
+ 一般社団法人ダモンデ\nAbout: あらゆるランナーの為の
+ 挑戦ステージ。初めてのトレイルランニングにぴった
+ りな一周約8.3㎞のコースをソロまたはペアチャレンジ
+ するWay to Go!。自己への挑戦、同コースを2周回するWay to
+  GoGo!!。そしてスピードと自身の限界へ…\n\nOfficial: https
+ ://damonde.jp/waytogo/\nEntry (e-moshicom): https://moshicom.com/153294\nG
+ uide (TrailRunner.jp): https://trailrunner.jp/race-detail-damonde-way-to-g
+ o.html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://damonde.jp/waytogo/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-77f3b65da1d2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TRAIL · 八海山スカイスノー · Niigata
+LOCATION:六日町八海山スキー場\, 新潟県南魚沼市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 27 Feb 2027 · N
+ iigata · 新潟県南魚沼市\n\nDistances: 2.5 km · 1.5 km\nEvents: 2.
+ 5k · 1.5k · 700m\nVenue: 六日町八海山スキー場\nEntry: 1 Dec 
+ – 1 Dec 2026 · closed\nFee: エキスパート6\,500円（24歳以上
+ ）・4\,000円（中学生〜23歳）／ノーマル5\,500円（24歳以
+ 上）・3\,000円（高校生〜23歳）・中学生1\,000円／ビギナ
+ ー2\,500円\nCapacity: 2.5km 250名／1.5km 250名／700m 150名\nOrganis
+ er: 八海山スカイスノー実行委員会\n\nOfficial: https://hakkai
+ san.run/\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-hakka
+ isan-sky-snow.html\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://hakkaisan.run/
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0d8865ebfb42@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:RELAY · 名城公園リレーマラソン · Aichi
+LOCATION:名城公園 北園広場\, 愛知県名古屋市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 28 Feb 20
+ 27 · Aichi · 愛知県名古屋市\n\nDistances: 21.0975 km · 10.5 km\n
+ Events: ハーフリレー 約21km · クオーターリレー 約10.5km\n
+ Start: 11:00\nVenue: 名城公園 北園広場\nEntry: 3 Nov 2026 – 31 J
+ an 2027 · open\nFee: ＜リレーマラソン（ハーフ・クオータ
+ ー）＞高校生以上3\,500円/人 小学生・中学生2\,000円/人 
+ ※チーム登録料マラソン保険代を含む\nCapacity: リレー
+ マラソン（ハーフ/クオーター)合計120チーム\nTime limits: 
+ ハーフリレー 約21km 3時間 · クオーターリレー 約10.5km 2
+ 時間\nOrganiser: さわやか健康運営事務局\nAbout: 2027年2月28
+ 日（日）名古屋市の「名城公園」でリレーマラソンを
+ 開催！タスキを繋ぎ、仲間と力を合わせゴールを目指
+ す。家族や友達、会社の仲間、サークルのメンバーと
+ 一緒に走り、応援し、喜びを分かち合うことで絆が深
+ まる特別な一日に。走る楽しさ…\n\nOfficial: https://skr-mar
+ athon.jp/meijo/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/co
+ mpetitionDetailAction.do?raceId=402233&div=1\n\nSources: RUNNET · checked
+  2 Dec 2026
+URL:https://skr-marathon.jp/meijo/
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-247a9c7c9303@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:HALF · 庄内緑地グリーンランニング(30km20km10km+30km
+ リレー)67th · Aichi
+LOCATION:名古屋市西区庄内緑地公園（会場） 多目的広場
+ 第三駐車場横（集合場所）\, 愛知県名古屋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 28 Feb 2027 · Aich
+ i · 愛知県名古屋市\n\nDistances: 30 km · 21.0975 km · 20 km · 1
+ 0 km\nEvents: 30Km · ハーフマラソン・20km · 10Km · 駅伝・リ
+ レーマラソン\nStart: check-in from 08:30\nVenue: 名古屋市西区
+ 庄内緑地公園（会場） 多目的広場第三駐車場横（集合
+ 場所）\nEntry: 23 Nov 2026 – 15 Feb 2027 · open\nFee: 無料–¥2\,
+ 970\nCapacity: ［30K、20K、10K］合計400人 ［リレーマラソン
+ ］100チーム\nOrganiser: aTHMICOスポーツイベント実行委員会
+ \nAbout: 庄内緑地グリーンランニング（30km20km10km+30kmリレ
+ ー）67th(愛知県 名古屋市西区庄内緑地公園（会場） 多
+ 目的広場第三駐車場横（集合場所）、2027年2月28日(日)
+ 開催)の開催情報とエントリー方法。\n\nOfficial: https://ath
+ mico.jp/item/sg2702\nEntry (Sports Entry): https://www.sportsentry.ne.jp/e
+ vent/t/107934\nEntry (e-moshicom): https://moshicom.com/158639\n\nSources:
+  Sports Entry · e-moshicom · checked 2 Dec 2026
+URL:https://athmico.jp/item/sg2702
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-66efb9db6323@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:HALF · 第46回読売犬山ハーフマラソン · Aichi
+LOCATION:内田防災公園\, 愛知県犬山市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 28 Feb 2027 · Aich
+ i · 愛知県犬山市\n\nDistances: 21.0975 km · 10 km\nEvents: 登録
+ ハーフ · 一般ハーフ＜豪傑＞ · 一般ハーフ＜猛者＞ ·
+  一般ハーフ＜つわもの＞ · 一般ハーフ＜初陣＞ · 登
+ 録10km · 一般10km\nStart: 09:53 登録ハーフ · 09:53 一般ハー
+ フ＜豪傑＞ · 09:56 一般ハーフ＜猛者＞ · 10:01 一般ハー
+ フ＜つわもの＞ · 10:05 一般ハーフ＜初陣＞ …\nVenue: 内
+ 田防災公園\nEntry: 19 Sep – 11 Dec 2026 · open\nFee: ハーフ9\,0
+ 00円 10km6\,000円\nCapacity: 7000人（ハーフ6\,000人、10km1\,000
+ 人）\nTime limits: 登録ハーフ 2時間30分、関門6カ所 · 一
+ 般ハーフ＜豪傑＞ 2時間30分、関門6カ所 · 一般ハーフ
+ ＜猛者＞ 2時間30分、関門6カ所 · 一般ハーフ＜つわも
+ の＞ 2時間30分、関門6カ所 · 一般ハーフ＜初陣＞ 2時間
+ 30分、関門6カ所\nOrganiser: 一般財団法人愛知陸上競技協
+ 会、読売新聞社、犬山市、中京テレビ放送\nLast edition: 6
+ \,941名\nNotes: JAAF-certified course · ハーフマラソンランキ
+ ング対象 · RUNNET 大会100撰\nAbout: 日本陸連公認コース。
+ 国宝・犬山城を望む風光明媚なコースで、高低差が小
+ さく、好タイムが期待できます。一般ハーフマラソン
+ は予想タイム順に4段階に分かれてスタートします。会
+ 場の内田防災公園は名鉄犬山駅、犬山遊園駅から近く
+ 、アクセスは抜群です。\n\nOfficial: https://www.inuyamahalf.com
+ /\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetai
+ lAction.do?raceId=397295&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.inuyamahalf.com/
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-25ab7c6088b0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:5K · 第3回 赤羽根ロングビーチラン · Aichi
+LOCATION:愛知県田原市赤羽根町長沢
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 28 Feb
+  2027 · Aichi · 愛知県田原市\n\nDistances: 5 km · 2.5 km · 1.5 k
+ m · 1 km\nEvents: 1.0km · 1.5km · 2.5km · 5.0km\nStart: 09:30 1.0km ·
+  09:40 1.0km · 09:50 1.5km · 10:00 2.5km · 10:10 5.0km\nVenue: 愛知
+ 県田原市赤羽根町長沢\nEntry: 1 Nov 2026 – 15 Jan 2027 · open\
+ nFee: 親子1組1.0km 1\,500円、小学生1.0km 500円 中学生1.5km 500
+ 円 一般2.5km 2\,500円、シニア2.5km 2\,000円 一般5km 3\,500円
+ 、シニア5km 3\,000円\nCapacity: 全部門の合計数1\,000人\nTime 
+ limits: 1.0km 1時間 · 1.0km 1時間 · 1.5km 1時間 · 2.5km 1時間 
+ · 5.0km 1時間30分\nOrganiser: 田原市スポーツ協会、赤羽根
+ ロングビーチラン実行委員会\nLast edition: 288名\nAbout: 太
+ 平洋ロングビーチで潮の香りと潮騒を楽しみながら、
+ 心身共に健康増進を図り、豊かな自然の恵みや地域と
+ のふれ合いを通じて、参加者相互の交流と親睦を図り
+ ます。\n\nOfficial: https://www.wsresult.com/Site/akabaneLBR/\nEntry (R
+ UNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?
+ raceId=398354&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.wsresult.com/Site/akabaneLBR/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cd405056bbec@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:TRAIL · 美濃國山城トレイル100 FIRST HELD · Gifu
+LOCATION:揖斐郡揖斐川町小島67-1 小島コミュニティセンタ
+ ー\, 岐阜県揖斐郡揖斐川町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 5 – Sun 7 Mar 
+ 2027 · Gifu · 岐阜県揖斐郡揖斐川町\n\nDistances: 160.9 km · 1
+ 60 km · 100 km · 42.195 km · 22 km\nEvents: [100K]美濃國山城トレ
+ イル100 · [100K]美濃國山城トレイル100（IBUKI持参割引） 
+ · [160K]美濃國山城登嶺路百詣 · [160K]美濃國山城登嶺路
+ 百詣（IBUKI持参割引） · [42K]美濃國山城トレイル乱 TAKEB
+ I · [42K]美濃國山城トレイル乱 TAKEBI（IBUKI持参割引） · 
+ [22K]美…\nVenue: 揖斐郡揖斐川町小島67-1 小島コミュニテ
+ ィセンター\nEntry: 10 Sep 2026 – 13 Jan 2027 · closed\nFee: ¥8\,0
+ 00–¥34\,000\nCapacity: 100mile：160名／100K：200名／GT佰：20チ
+ ーム／TAKEBI：160名／OJIMA：100名\nOrganiser: 美濃國山城ト
+ レイル実行委員会\nAbout: 2021年、美濃の山々をひとつの
+ トレイルでつなぐ挑戦が始まりました。美濃地方に点
+ 在する里山や山城跡、古くから人々の暮らしをつない
+ できた道をたどりながら、一つひとつルートをつなぎ
+ 、整え、地域の皆さまとともに育ててきた「美濃國山
+ 城トレイル」。…\n\nOfficial: https://yamajiro100.jp/\nEntry (Spor
+ ts Entry): https://www.sportsentry.ne.jp/event/t/107866\nGuide (TrailRunne
+ r.jp): https://trailrunner.jp/race-detail-minonokuni-yamajiro-firstheld.ht
+ ml\n\nSources: Sports Entry · TrailRunner.jp · checked 2 Dec 2026
+URL:https://yamajiro100.jp/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e38bfe2266f4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:EKIDEN · 第42回安城市民デンパーク駅伝大会 · Aichi
+LOCATION:安城産業文化公園デンパーク\, 愛知県安城市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 7 Mar 202
+ 7 · Aichi · 愛知県安城市\n\nDistances: 16.2 km · 10.9 km · 8.7 k
+ m\nEvents: 一般1部（16.2km） · 一般2部（16.2km） · 一般3部
+ （16.2km） · 一般4部（16.2km） · U15男子（16.2km） · 一般
+ 女子（10.9km） · U15女子（10.9km） · エンジョイ（8.7km）\
+ nStart: 09:30 一般1部（16.2km · 09:30 一般2部（16.2km · 09:32 
+ 一般3部（16.2km · 09:32 一般4部（16.2km · 09:32 U15男子（16.2
+ km …\nVenue: 安城産業文化公園デンパーク\nEntry: 5 Dec 2026 
+ – 31 Jan 2027 · opens 5 Dec 2026\nFee: 【一般1～4部】1チーム6\
+ ,000円 【一般女子】1チーム5\,000円 【エンジョイ】1チー
+ ム4\,000円 【U15男子/U15女子】1チーム1\,000円\nCapacity: 280
+ チーム\nOrganiser: 安城市、安城市教育委員会、公益財団
+ 法人安城市スポーツ協会、安城シティマラソ ン・安城
+ 市民デンパーク駅伝大会実行委員会\nAbout: デンパーク
+ とその周辺道路をコースとして開催します。ご家族や
+ ご友人、職場の皆様との思い出作りにぜひご参加くだ
+ さい。\n\nOfficial: https://www.city.anjo.aichi.jp/tanoshimu/sports/den
+ nparkekidenn/42thdenparkekiden.html\nEntry (RUNNET): https://runnet.jp/ent
+ ry/runtes/user/pc/competitionDetailAction.do?raceId=400593&div=1\n\nSource
+ s: RUNNET · checked 2 Dec 2026
+URL:https://www.city.anjo.aichi.jp/tanoshimu/sports/dennparkekidenn/42thden
+ parkekiden.html
+CATEGORIES:Ekiden & Relay,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-117aace96874@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HALF · ふじえだマラソン2027 · Shizuoka
+LOCATION:藤の瀬会館前\, 静岡県藤枝市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 7 Mar 2027 · Shizu
+ oka · 静岡県藤枝市\n\nDistances: 21.0975 km · 10 km · 5 km · 3 k
+ m\nEvents: ハーフ · 10km · 5km · 3kmジョギング\nStart: 09:00 
+ ハーフ · 09:20 10km · 09:30 5km · 09:10 3kmジョギング\nVenue: 
+ 藤の瀬会館前\nEntry: 1 Nov 2026 – 12 Jan 2027 · open\nFee: 一般
+ 5000円 高校生3500円 中学生2500円 小学生2000円 3kmジョギン
+ グ2500円（小学生2000円）\nCapacity: ハーフ450人 10km600人 5km
+ 250人 3kmジョギング400人\nTime limits: ハーフ 2時間30分（11
+ 時30分まで） · 10km 2時間10分（11時30分まで）\nOrganiser: 
+ ふじえだマラソン実行委員会\nLast edition: 約1500人\nAbout: 
+ 早春の訪れを感じながら、自然豊かな瀬戸谷路をお楽
+ しみください。5km、10kmコースは前半の緩やかな上りの
+ あと、折り返しからゴールまで下りが続きます。ハー
+ フはさらに高低差約300mの急勾配の難所があります。3km
+ ジョギングは、自然豊かな雰…\n\nEntry (RUNNET): https://runn
+ et.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399433&div=1\
+ n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=399433&div=1
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4a0fb9bc1f16@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HALF · 第34回かかみがはらシティマラソン2027 · Gifu
+LOCATION:川崎重工ホッケースタジアム\, 岐阜県各務原市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 7 Mar 2027 · Gifu 
+ · 岐阜県各務原市\n\nDistances: 21.0975 km · 10 km · 3 km\nEvents
+ : ハーフマラソン · 10km · 3km · ジョギング3km\nStart: 09:20
+  ハーフマラソン · 10:15 10km · 09:26 3km · 09:26 ジョギング
+ 3km\nVenue: 川崎重工ホッケースタジアム\nEntry: 1 Oct – 16 N
+ ov 2026 · closed\nFee: ハーフマラソン一般6500円 10km一般5000
+ 円 16～18歳3000円 3km中学生2000円 ジョギング3km一般・フ
+ ァミリー3000円 16～18歳2500円 中学生2000円 小学生1500円\nC
+ apacity: ハーフマラソンの部1100人 10kmの部900人 3kmの部・
+ ジョギング（3km）の部1500人（先着順）\nTime limits: ハー
+ フマラソン 3時間00分（12時20分まで）※関門あり · 10km 
+ 1時間50分（12時05分まで）※関門あり · 3km 40分（10時06
+ 分まで） · ジョギング3km 40分（10時06分まで）\nOrganiser:
+  かかみがはらシティマラソン実行委員会\nLast edition: 283
+ 8人（2026大会申込者数：3195人）\nAbout: 川崎重工ホッケ
+ ースタジアムを発着とし、市内と航空自衛隊岐阜基地
+ 内の外周路を走る特別なコース！岐阜基地の広大な敷
+ 地や自衛隊の航空機を眺めながら、各務原の風を感じ
+ ませんか（10km・ハーフ部門のコースは基地内に入場で
+ きます）。\n\nOfficial: https://www.city.kakamigahara.lg.jp/kankobunk
+ a/sports/1005088/1028502.html\nEntry (RUNNET): https://runnet.jp/entry/run
+ tes/user/pc/competitionDetailAction.do?raceId=396916&div=1\n\nSources: RUN
+ NET · checked 2 Dec 2026
+URL:https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005088/1028502.h
+ tml
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d5f245bc5eb0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:HALF · 春の松本ランニングフェスティバル2027 in 信
+ 州スカイパーク · Nagano
+LOCATION:松本平広域公園陸上競技場\, 長野県松本市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSat 13 Mar 2027 · Naga
+ no · 長野県松本市\n\nDistances: 21.0975 km · 20 km · 10 km · 2 k
+ m\nEvents: ハーフ（21.0975km） · 10km · ファミリー（約2km）
+ \nStart: 10:15 ハーフ（21.0975km · 08:30 10km · 08:35 ファミリ
+ ー（約2km\nVenue: 松本平広域公園陸上競技場\nEntry: 1 Nov 20
+ 26 – 31 Jan 2027 · open\nFee: ハーフ6600円 10km5500円 ファミリ
+ ー2名5500円 3名6600円（小学生以下2名中学生以上1名） 3
+ 名7700円（小学生以下1名中学生以上2名） 4名8800円（小
+ 学生以下・中学生以上各2名）\nCapacity: ハーフ1500人 10km1
+ 000人 ファミリー300組\nTime limits: ハーフ（21.0975km） 3時
+ 間 · 10km 1時間30分 · ファミリー（約2km） 20分\nOrganiser: 
+ TOY BOX、MGプレス\nLast edition: 1500人\nAbout: 数少ない、土曜
+ 開催大会！ 新装された陸上競技場を出発して公園内を
+ 走るコース。信州まつもと空港を離着陸する飛行機を
+ 間近に見ながら、北アルプスや美ヶ原高原を眺めて走
+ れる美景ロケーション！ レース後は公園内の散策や打
+ ち上げも可能です。 早春のス…\n\nOfficial: http://www.haruru
+ n-skypark.jp\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compe
+ titionDetailAction.do?raceId=401593&div=1\nEntry (Sports Entry): https://w
+ ww.sportsentry.ne.jp/event/t/107541\n\nSources: RUNNET · Sports Entry · 
+ checked 2 Dec 2026
+URL:http://www.harurun-skypark.jp
+CATEGORIES:Half Marathon,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-db6ae1b966ee@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RELAY · 第5回記念大会 LOVE浜名湖RUN!やらまいか~!た
+ まねぎリレーマラソン2027in浜名湖ガーデンパーク · Shiz
+ uoka
+LOCATION:浜名湖ガーデンパーク特設コース\, 静岡県浜松市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 14 Mar 20
+ 27 · Shizuoka · 静岡県浜松市\n\nDistances: 42.195 km · 21.0975 km
+  · 10 km\nEvents: 42.195kmリレー · ハーフリレー · 10kmリレ
+ ー\nStart: 10:30\nVenue: 浜名湖ガーデンパーク特設コース\nE
+ ntry: 28 Oct 2026 – 1 Mar 2027 · open\nFee: 1人4000円\nCapacity: 約2
+ 00チーム\nTime limits: 42.195kmリレー 4時間30分 · ハーフリ
+ レー 4時間30分 · 10kmリレー 4時間30分\nOrganiser: TEAM・ゼ
+ ロ事務局\nLast edition: 560名\nAbout: ついに第5回を迎えまし
+ た！いつもご参加ありがとうございます！ガーデンパ
+ ークはとても綺麗でお花や草木の中を楽しく走りませ
+ んか～？名物たまねぎ持ってけエイドもご用意します
+ ♪また、きちんと記録計測をして順位、ラップタイム
+ も出しますよ！毎年、大盛…\n\nOfficial: https://team0.jp/\nEn
+ try (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailActi
+ on.do?raceId=402513&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://team0.jp/
+CATEGORIES:Ekiden & Relay,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4318c66f542f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:HALF · 新潟ハーフマラソン2027 · Niigata
+LOCATION:新潟県スポーツ公園
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 14 Mar 2027 · Niig
+ ata · 新潟県新潟市\n\nDistances: 21.0975 km\nEvents: ハーフマ
+ ラソン\nStart: 09:00\nVenue: 新潟県スポーツ公園\nEntry: 19 Oct
+  2026 – 11 Jan 2027 · open\nFee: 7\,700円\nCapacity: 3\,500名\nTime l
+ imits: ハーフマラソン 3時間、関門あり\nOrganiser: 一般財
+ 団法人新潟陸上競技協会\nLast edition: エントリー数4\,476
+ 名\nNotes: JAAF-certified course · ハーフマラソンランキング
+ 対象\nAbout: デンカビッグスワンスタジアムを会場に、
+ 実業団・学生ランナーから市民ランナーまで参加する
+ ハーフマラソン大会です。初めて参加の方にも安心の3
+ 時間制限。記録も狙えるフラットなコースです。県外
+ からの参加が大幅増加中！お米・お酒・海鮮・ラーメ
+ ン等…\n\nOfficial: https://n-halfmarathon.jp/\nEntry (RUNNET): https:/
+ /runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397515&d
+ iv=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://n-halfmarathon.jp/
+CATEGORIES:Half Marathon,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-182bd5b9d700@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FULL · 名古屋ウィメンズマラソン2027 · Aichi
+LOCATION:バンテリンドーム ナゴヤ（ナゴヤドーム）スタ
+ ート・フィニッシュ\, 愛知県名古屋市
+DESCRIPTION:MARATHON · フルマラソン\nSun 14 Mar 2027 · Aichi · 愛
+ 知県名古屋市\n\nDistances: 42.195 km\nEvents: フルマラソン\nSt
+ art: 09:10\nVenue: バンテリンドーム ナゴヤ（ナゴヤドーム
+ ）スタート・フィニッシュ\nCapacity: 22\,000人\nSeries: MGCシ
+ リーズ2026-27（女子G1）\nEnglish name: Nagoya Women’s Marathon\nN
+ otes: JAAF calendar · MGC Series 2026-27 · AIMS member race\n\nOfficial:
+  https://womens-marathon.nagoya/\nJAAF: https://www.jaaf.or.jp/competition
+ /detail/2101/\nGuide (RunDida): https://rundida.com/ja/marathon/nagoya/\nA
+ IMS: https://aims-worldrunning.org/races/672.html\n\nSources: JAAF · RunD
+ ida · AIMS · checked 2 Dec 2026
+URL:https://womens-marathon.nagoya/
+CATEGORIES:Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-125b4cfd4b29@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FULL · 静岡マラソン2027 · Shizuoka
+LOCATION:静岡市役所静岡庁舎前（マラソン・ファンラン）
+ 静岡市民文化会館修景広場前（車いすの部･親子ラン
+ の部）\, 静岡県静岡市
+DESCRIPTION:MARATHON · フルマラソン\nSun 14 Mar 2027 · Shizuoka · 
+ 静岡県静岡市\n\nDistances: 42.195 km · 11.6 km · 1.6 km\nEvents: 
+ マラソン42.195km · ファンラン11.6km · 車いすの部1.6km · 
+ 親子ランの部1.6km\nStart: 08:20 マラソン42.195km · 08:45 ファ
+ ンラン11.6km · 08:40 車いすの部1.6km · 08:50 親子ランの部1
+ .6km\nVenue: 静岡市役所静岡庁舎前（マラソン・ファンラ
+ ン）静岡市民文化会館修景広場前（車いすの部･親子
+ ランの部）\nEntry: 1 Oct – 12 Nov 2026 · closed\nFee: マラソン
+ 16\,000円 ファンラン4\,000円 車いすの部2\,000円 親子ラン
+ の部2\,000円\nCapacity: マラソン13\,000人 ファンラン1\,200人
+  親子ランの部200組400人 車いすの部30人\nTime limits: マラ
+ ソン42.195km 6時間 ※制限時間はグロスタイム（スタート
+ の号砲からフィニッシュまでの時間）を対象としてい
+ ます。関門10ヵ所（予定） · ファンラン11.6km 1時間25分
+ 、関門2ヵ所（予定） · 車いすの部1.6km 40分 · 親子ラン
+ の部1.6km 30分\nOrganiser: 静岡マラソン実行委員会・静岡
+ 市\nLast edition: 14\,892人\nNotes: JAAF-certified course · 全日本
+ マラソンランキング対象 · RUNNET 大会100撰\nAbout: 2014年
+ に誕生した静岡マラソンは、休止期間を経て2027大会で
+ 記念すべき10回目を迎えます。高低差の少ないフラット
+ なコースは走りやすく、初マラソンから自己記録更新
+ を目指す幅広いランナーに人気です。市街地や海岸線
+ 、晴天時には富士山を望める…\n\nOfficial: https://www.shizuo
+ ka-marathon.com/\nEntry (RUNNET · 車いすの部1.6km): https://runnet.j
+ p/entry/runtes/user/pc/competitionDetailAction.do?raceId=399553&div=1\nEnt
+ ry (RUNNET · ファンラン11.6km): https://runnet.jp/entry/runtes/user/
+ pc/competitionDetailAction.do?raceId=399513&div=1\nEntry (RUNNET · 親子
+ ランの部1.6km): https://runnet.jp/entry/runtes/user/pc/competitionDeta
+ ilAction.do?raceId=399473&div=1\nEntry (RUNNET · マラソン42.195km): h
+ ttps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=39
+ 6339&div=1\nEntry (RUNNET · 静岡市内在住者優先エントリー（
+ ファ…): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction
+ .do?raceId=399493&div=1\n\nSources: RUNNET · RunDida · checked 2 Dec 202
+ 6
+URL:https://www.shizuoka-marathon.com/
+CATEGORIES:Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-855fcc6bb358@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:RUN · 第37回 越後まつだい冬の陣 のっとれ!松代城 
+ · Niigata
+LOCATION:十日町市松代総合体育館グラウンド\, 新潟県十日
+ 町市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 14 Mar
+  2027 · Niigata · 新潟県十日町市\n\nDistances: 3.6 km\nEvents: 
+ 約3.6km（雪中鉄人レース）\nStart: 11:00\nVenue: 十日町市松
+ 代総合体育館グラウンド\nEntry: 1 Dec 2026 – 14 Feb 2027 · op
+ en\nFee: 6\,000円\nCapacity: 300人\nTime limits: 約3.6km（雪中鉄人
+ レース） 1時間30分\nOrganiser: 越後松代幕府（越後まつだ
+ い冬の陣実行委員会）\nLast edition: 291人\nAbout: 『越後ま
+ つだい冬の陣』最大の目玉である雪中レース。城下町
+ から山頂の松代城まで標高差約120m総延長約3.6kmの雪上
+ コースに雪の障害物（難関）があり、これを乗り越え
+ て松代城一番乗りを競うレースです。見事一番で入城
+ した戦士を1年間「越後松代…\n\nOfficial: https://fuyunojin.ma
+ tsudai.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competi
+ tionDetailAction.do?raceId=400954&div=1\n\nSources: RUNNET · checked 2 De
+ c 2026
+URL:https://fuyunojin.matsudai.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-84212d76b6d7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:TRAIL · 青葉山トレイルマラソン · Fukui
+LOCATION:内浦公民館（発着）\, 福井県大飯郡高浜町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 14 Mar 2027 · F
+ ukui · 福井県大飯郡高浜町\n\nEvents: 種目未発表\nVenue: 内
+ 浦公民館（発着）\nOrganiser: 未確認（問い合わせ：高浜
+ 町教育委員会事務局）\n\nGuide (TrailRunner.jp): https://trailrun
+ ner.jp/race-detail-aobayama-trail-marathon.html\n\nSources: TrailRunner.jp
+  · checked 2 Dec 2026
+URL:https://trailrunner.jp/race-detail-aobayama-trail-marathon.html
+CATEGORIES:Trail & Mountain,Chubu,Fukui
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4ffbc73f7fc6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:TRAIL · 【名古屋から17分】愛知・東山公園トレイ
+ ルラン入門10km|初心者歓迎 · Aichi
+LOCATION:10:00 名古屋市営地下鉄「東山公園駅」改札前（東
+ 山動物園側）にトイレを済ませ着替えて集合（受付9:50
+ ～）\, 愛知県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 20 Mar 2027 · A
+ ichi · 愛知県\n\nDistances: 10 km\nEvents: 一般\nVenue: 10:00 名古
+ 屋市営地下鉄「東山公園駅」改札前（東山動物園側）
+ にトイレを済ませ着替えて集合（受付9:50～）\nEntry: 3 No
+ v 2026 – 17 Mar 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルラ
+ ンナーズ大阪\nAbout: はじめてのトレイルランに挑戦！
+ 名古屋駅から地下鉄一本、約17分！いつものランニング
+ ウェアとロード用ランニングシューズで、山を走る楽
+ しさを体験してみませんか？緑豊かな東山公園を舞台
+ に、服装・装備・マナーから登り・下りの基本まで学
+ べる、やさし…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry
+  (Sports Entry): https://www.sportsentry.ne.jp/event/t/107713\n\nSources: 
+ Sports Entry · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7fc2a6e79fd0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:TRAIL · 松本6時間ロゲイニング(松本探訪ロゲイニ
+ ングシリーズ) · Nagano
+LOCATION:松本市中央体育館（Ｍウイング北棟 8階）\, 長野
+ 県松本市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 20 Mar 2027 · N
+ agano · 長野県松本市\n\nFormat: 6 h · 3 h\nEvents: 6時間 · 6時
+ 間：大学生以下のみ · 3時間 · 3時間：大学生以下のみ\
+ nStart: check-in from 09:20\nVenue: 松本市中央体育館（Ｍウイ
+ ング北棟 8階）\nEntry: 1 Dec 2026 – 10 Mar 2027 · open\nFee: ¥1\
+ ,000–¥7\,000\nOrganiser: 株式会社未来図\nAbout: 迷宮のよう
+ な城下町と、周囲に広がる里山を、一度に巡るとこん
+ なに楽しい♪ 城下町の細かな路地まで描き込んだオリ
+ エンテーリングマップ。その精度を保ったまま、里山
+ までエリアを広げた地図でロゲイニングを実施。 城下
+ 町から里山、猫の道まで描き切った…\n\nOfficial: https://n
+ avigation-for-all.jp/tanbou/6h_2027/\nEntry (e-moshicom): https://moshicom
+ .com/157487\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://navigation-for-all.jp/tanbou/6h_2027/
+CATEGORIES:Trail & Mountain,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4340800ecade@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HALF · いいとこ白山あさがおマラソン2027 · Ishikawa
+LOCATION:松任総合運動公園 陸上競技場周辺\, 石川県白山
+ 市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 21 Mar 2027 · Ishi
+ kawa · 石川県白山市\n\nDistances: 21.0975 km · 10 km · 2.4 km\nEv
+ ents: ハーフコース · 10kmコース · エンジョイコース（2.
+ 4km）\nStart: 08:15 ハーフコース · 08:40 10kmコース · 08:50 
+ エンジョイコース（2.4km\nVenue: 松任総合運動公園 陸上
+ 競技場周辺\nEntry: 1 Oct 2026 – 8 Jan 2027 · open\nFee: ハーフ
+ コース：6\,500円 10kmコース：5\,500円 エンジョイコース2.
+ 4km：一般3\,000円、中・高校生2\,000円、小学生1\,000円\nCap
+ acity: ハーフコース：3\,000人、10kmコース：1\,500人、エン
+ ジョイコース（2.4km）：500人\nTime limits: ハーフコース 2
+ 時間45分、関門あり · 10kmコース 1時間30分、関門あり ·
+  エンジョイコース（2.4km） 50分\nOrganiser: いいとこ白山
+ あさがおマラソン実行委員会、白山市、白山市教育委
+ 員会、（一財）石川陸上競技協会\nNotes: JAAF-certified cours
+ e · ハーフマラソンランキング対象\nAbout: 白山市は山・
+ 川・海の豊かな自然を感じられるまちで、市全域が「
+ 白山手取川ユネスコ世界ジオパーク」に認定されてい
+ ます。歴史・文化を感じられる町並みや、幸せの黄色
+ い新幹線と呼ばれるドクターイエローが実車展示され
+ ているトレインパーク白山など、市内…\n\nOfficial: https:
+ //asagao-marathon.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=398345&div=1\n\nSources: RUNNET · c
+ hecked 2 Dec 2026
+URL:https://asagao-marathon.jp/
+CATEGORIES:Half Marathon,Chubu,Ishikawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e8fc7a48fecc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HALF · 第22回海津シティマラソン大会 · Gifu
+LOCATION:国営木曽三川公園 長良川サービスセンター地先
+ 河川敷、 テニスコートの北、判定塔（建物）の堤防（
+ 土手）側に集合\, 岐阜県海津市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 21 Mar 2027 · Gifu
+  · 岐阜県海津市\n\nDistances: 21.0975 km · 10.6 km · 5 km · 1.8 
+ km\nEvents: ハーフ（21km） · 10.55kmクォーター · 5km中学生 
+ · 5km一般 · 1.8km小学生高学年 · 1.8km小学生低学年\nStart:
+  09:20 ハーフ（21km · 09:20 10.55kmクォーター · 08:20 5km中学
+ 生 · 08:21 5km一般 · 08:27 1.8km小学生高学年 …\nVenue: 国営
+ 木曽三川公園 長良川サービスセンター地先河川敷、 テ
+ ニスコートの北、判定塔（建物）の堤防（土手）側に
+ 集合\nEntry: 5 Nov 2026 – 15 Jan 2027 · open\nFee: ハーフ4000円
+ 、クォーター3000円、5km一般3000円、中学生・小学生1000
+ 円\nCapacity: ハーフ200人、クォーター150人、5km（中学）50
+ 人、5km（一般）50人、1.8km（小学4～6年）50人、1.8km（小
+ 学1～3年）40人\nTime limits: ハーフ（21km） 最終ラップ通
+ 過11:50かつ競技は12:30まで · 10.55kmクォーター 最終ラッ
+ プ通過11:50かつ競技は12:30まで · 5km中学生 なし · 5km一
+ 般 なし · 1.8km小学生高学年 なし\nOrganiser: 海津シティ
+ マラソン大会実行委員会\nLast edition: 450人\nAbout: 周回コ
+ ースで、ペースがわかりやすく、平坦で走りやすいコ
+ ースですので、初めての人でもぜひチャレンジしてみ
+ てください！\n\nOfficial: http://gtukaizu.web.fc2.com\nEntry (RUNNET
+ ): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401053&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:http://gtukaizu.web.fc2.com
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-490fe2cb3c54@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HALF · 第4回 愛知西浦温泉夕空絶景マラソン大会 ·
+  Aichi
+LOCATION:蒲郡市西浦町パームビーチ\, 愛知県蒲郡市西浦町
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 21 Mar 2027 · Aich
+ i · 愛知県蒲郡市西浦町\n\nDistances: 21.0975 km · 20 km · 10 k
+ m · 5 km\nEvents: ハーフマラソン・20km · 10Km · 5Km · 駅伝
+ ・リレーマラソン\nVenue: 蒲郡市西浦町パームビーチ\nEnt
+ ry: 25 Nov 2026 – 8 Mar 2027 · open\nFee: ¥5\,000–¥34\,000\nCapacit
+ y: ［20K］100人（男女あわせて） ［10K］100人（男女あわ
+ せて） ［5K］100人（男女あわせて） ［リレー］30チー
+ ム ※定員となり次第締め切りといたします。\nOrganiser: 
+ 第4回愛知蒲郡西浦温泉夕空絶景マラソン実行委員会\nAb
+ out: 夕空絶景のパームビーチ海辺を走って温泉に浸かろ
+ う（1）身近な自然環境を利用して健康生活を目指す（2
+ ）年齢、レベルにあわせて楽しくランニングイベント
+ を親しんだのちに温泉に浸かろう（3）それぞれの観光
+ 資源を再認識し、スポーツを通して賑わい創出…\n\nEntr
+ y (Sports Entry): https://www.sportsentry.ne.jp/event/t/107844\n\nSources:
+  Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107844
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4d5c0e253631@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:HALF · 鈴木亜由子杯 穂の国・豊橋ハーフマラソン2
+ 027 · Aichi
+LOCATION:豊橋市陸上競技場\, 愛知県豊橋市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 21 Mar 2027 · Aich
+ i · 愛知県豊橋市\n\nDistances: 21.0975 km\nEvents: ハーフマラ
+ ソン\nStart: 10:00\nVenue: 豊橋市陸上競技場\nEntry: 6 Oct – 3 
+ Dec 2026 · open\nFee: 7500円\nCapacity: 5000人\nTime limits: ハーフ
+ マラソン 3時間、関門7ヵ所\nOrganiser: 豊橋市、豊橋市ス
+ ポーツ協会、愛知陸上競技協会、中日新聞社\nLast edition
+ : 5678人\nNotes: JAAF-certified course · ハーフマラソンランキ
+ ング対象 · RUNNET 大会100撰\nAbout: 豊橋市電通りと桜並木
+ 、そして石巻山を正面に構えるコースで全国からラン
+ ナーを迎えます。参加賞はこの大会ではおなじみの『
+ ビームス製オリジナルTシャツ』。『日本一の応援』と
+ 『日本一安心安全な大会』という2大コンセプトを掲げ
+ ています。\n\nOfficial: https://honokuni-runner.com/\nEntry (RUNNET):
+  https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=
+ 396340&div=1\nEntry (RUNNET · 穂の国ランニングサポーター枠)
+ : https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId
+ =399933&div=1\nEntry (RUNNET · 大会ロゴ入りグッズ付き個人協
+ 賛枠): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do
+ ?raceId=399953&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://honokuni-runner.com/
+CATEGORIES:Half Marathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-960d27605d41@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:XC · 第41回日本大正村クロスカントリー · Gifu
+LOCATION:旧明智中学校南側 県道33号線上\, 岐阜県恵那市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 21 Mar 2027 · Gifu · 岐阜県恵那市\n\nDistances: 16.1 km 
+ · 9.7 km · 3.2 km\nEvents: 10マイル(約16km) · 6マイル(約9.6km) 
+ · 2マイル(約3.2km) · ジョギング・ウォーキング2マイル(
+ 約3.2km)\nStart: 10:15 10マイル(約16km · 10:30 6マイル(約9.6km 
+ · 10:45 2マイル(約3.2km · 10:48 ジョギング・ウォーキング
+ 2マイル(約3.2…\nVenue: 旧明智中学校南側 県道33号線上\nE
+ ntry: 1 Oct 2026 – 11 Jan 2027 · open\nFee: 4500円 高校以下1500円
+  ジョギング・ウォーキング1組3000円\nCapacity: 1800人\nTime 
+ limits: 10マイル(約16km) 2時間 · 6マイル(約9.6km) 1時間45分 
+ · 2マイル(約3.2km) 1時間30分 · ジョギング・ウォーキン
+ グ2マイル(約3.2km) 1時間30分\nOrganiser: 日本大正村クロス
+ カントリー実行委員会\nLast edition: 1612人\nAbout: 当大会の
+ 魅力は、なんといっても大正ロマン街を抜けると待ち
+ 受ける、 全コース舗装路ながらもクロスカントリーと
+ いう名に恥じない 最大標高差約190mのアップダウンしか
+ ない里山林間コースです。スリップ注意！すり減った
+ シューズはご遠慮ください。そ…\n\nEntry (RUNNET): https://r
+ unnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=397773&div
+ =1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397773&div=1
+CATEGORIES:Track\, XC & Time Trials,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d623d2a8a5b9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:TRAIL · 【アルプスの大絶景】岐阜・各務原アルプ
+ ストレイルラン16km · Gifu
+LOCATION:（お車の方）9:30までに、うぬまの森「もりの本
+ やさん・森の交流館」前（無料駐車場あり）へ走れる
+ 服装で直接集合。（電車…\, 岐阜県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 21 Mar 2027 · G
+ ifu · 岐阜県\n\nDistances: 16 km\nEvents: 一般\nVenue: （お車の
+ 方）9:30までに、うぬまの森「もりの本やさん・森の交
+ 流館」前（無料駐車場あり）へ走れる服装で直接集合
+ 。（電車の方）名鉄「新鵜沼駅…\nEntry: 17 Nov 2026 – 17 M
+ ar 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルランナーズ大
+ 阪\nAbout: アルプスの大絶景を眺めにいく！雪化粧した
+ 御嶽山や乗鞍岳、北アルプスの名峰を望む、岐阜・各
+ 務原アルプスの縦走トレイルラン！■ コースの魅力岐
+ 阜・各務原（かかみがはら）アルプスを縦走する、健
+ 脚者向けのトレイルランツアーです。標高は高くあり
+ ませ…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Sports Ent
+ ry): https://www.sportsentry.ne.jp/event/t/107715\n\nSources: Sports Entry
+  · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6d2c391cc14d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:TRAIL · 第10回トレランフェスin岡崎2027 · Aichi
+LOCATION:岡崎市中央総合運動公園 であい橋 発着\, 愛知県
+ 岡崎市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 21 Mar 2027 · A
+ ichi · 愛知県岡崎市\n\nDistances: 20 km · 10 km\nEvents: 20km男
+ 子 · 20km女子 · 10km男子 · 10km女子 · 20km男子＋Tシャツ 
+ · 20㎞女子＋Tシャツ · 10kｍ男子＋Ｔシャツ · 10㎞女子
+ ＋Ｔシャツ · Tシャツ\nStart: check-in from 07:15\nVenue: 岡崎
+ 市中央総合運動公園 であい橋 発着\nEntry: 15 Nov 2026 – 8 
+ Feb 2027 · open\nFee: ¥2\,000–¥8\,900\nOrganiser: 株式会社トラ
+ イアスロンステーション\nAbout: 本大会は愛知県岡崎市
+ と旧額田町を結ぶトレイルを走破する大会です。競技
+ コースは、健康の森エリア・自然観察エリア・林道エ
+ リアと、3 つのゾーンに分かれ三河湾や名古屋市内を一
+ 望できる展望台や東三河の山々が目の前に開け、雄大
+ な景色を楽しめます。競…\n\nOfficial: http://trail-running-fes
+ .jp/wp/\nEntry (e-moshicom): https://moshicom.com/158162\nGuide (TrailRunn
+ er.jp): https://trailrunner.jp/race-detail-trail-running-fes-okazaki.html\
+ n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:http://trail-running-fes.jp/wp/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-cfb26e697d68@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:TRAIL · OSJ新城トレイル2027 · Aichi
+LOCATION:愛知県民の森
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 27 – Sun 28 Ma
+ r 2027 · Aichi · 愛知県新城市\n\nDistances: 64 km · 32 km · 11 k
+ m · 3 km · 1.5 km\nEvents: 64km（28日） · 32km（28日） · 11km（
+ 27日） · キッズ3km（27日） · キッズ1.5km（27日）\nStart: 0
+ 7:00 64km（28日 · 08:00 32km（28日 · 10:00 11km（27日 · 08:30 キ
+ ッズ3km（27日 · 08:33 キッズ1.5km（27日\nVenue: 愛知県民の
+ 森\nEntry: 9 Nov 2026 – 21 Feb 2027 · open\nFee: 64km・32km12\,000円
+ 、11km8\,000円、11Kペア15\,000円、キッズ4\,000円\nCapacity: 64k
+ m100人、32km・11km各700人、キッズ各100名\nTime limits: 64km（2
+ 8日） 11時間、第1関門5時間30分、第2関門7時間、第3関門
+ 9時間、第4関門10時間 · 32km（28日） 10時間、第1関門5時
+ 間、第2関門7時間30分、第3関門9時間 · 11km（27日） 4時
+ 間 · キッズ3km（27日） 1時間 · キッズ1.5km（27日） 1時
+ 間\nOrganiser: OSJ新城トレイル実行委員会\nAbout: ビギナー
+ からエキスパートまでレベルに合わせて楽しめるコー
+ ス設定です。\n\nOfficial: https://www.outdoorsportsjapan.com/trail/s
+ hinshiro/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competit
+ ionDetailAction.do?raceId=398385&div=1\nGuide (TrailRunner.jp): https://tr
+ ailrunner.jp/race-detail-osj-shinshiro-trail.html\n\nSources: RUNNET · Tr
+ ailRunner.jp · checked 2 Dec 2026
+URL:https://www.outdoorsportsjapan.com/trail/shinshiro/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f1d59e847973@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:TRAIL · 浜名湖の絶景を走る!湖西連峰トレイルラン
+ 11km · Aichi
+LOCATION:愛知県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 27 Mar 2027 · A
+ ichi · 愛知県\n\nDistances: 11 km\nEvents: 一般\nEntry: 13 Oct 2026 
+ – 24 Mar 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルランナ
+ ーズ大阪\nAbout: 「湖西連峰を縦走」にチャレンジ！山
+ と湖のダブル絶景が広がる、春のトレイルランツアー
+ 。┌──────────────────────
+ ──┐ │ コースの魅力 │ └───────────
+ ─────────────┘ 湖西連峰トレイルラン
+ にチ…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Sports Ent
+ ry): https://www.sportsentry.ne.jp/event/t/107546\n\nSources: Sports Entry
+  · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8ac90003b064@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:TRAIL · 美濃國山城トレイル乱 KINKA 2027 · Gifu
+LOCATION:500-8001 岐阜県岐阜市鏡岩403-2 岐阜公園 花木広場
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 27 Mar 2027 · G
+ ifu · 岐阜県岐阜市\n\nDistances: 22 km\nEvents: 美濃國山城ト
+ レイル乱2027 KINKA · 美濃國山城トレイル乱2027 KINKA（IBUKI
+ 持参割引） · 美濃國山城トレイル乱2027 KINKA【Wエント
+ リー割引】\nVenue: 500-8001 岐阜県岐阜市鏡岩403-2 岐阜公
+ 園 花木広場\nEntry: 8 Oct 2026 – 13 Jan 2027 · open\nFee: ¥8\,000
+ –¥10\,000\nCapacity: 300名\nOrganiser: 美濃國山城トレイル実
+ 行委員会\nAbout: 金華山の麓、岐阜公園・花木広場を起
+ 点に、岐阜市内の山々を巡る「KINKA」。距離は比較的短
+ いながらも、急登と岩稜帯が幾度も現れ、コンパクト
+ なコースに山を走る醍醐味が凝縮されています。花木
+ 広場をスタートし、ちびっこ天下広場、岐阜城楽市を
+ 抜け…\n\nOfficial: https://yamajiro100.jp/\nEntry (Sports Entry): http
+ s://www.sportsentry.ne.jp/event/t/107213\nGuide (TrailRunner.jp): https://
+ trailrunner.jp/race-detail-minonokuni-yamajiro-ran-kinka.html\n\nSources: 
+ Sports Entry · TrailRunner.jp · checked 2 Dec 2026
+URL:https://yamajiro100.jp/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2ba64242e021@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:FULL · ふくい桜マラソン2027 · Fukui
+LOCATION:福井駅前（大名町交差点）\, 福井県福井市、坂井
+ 市
+DESCRIPTION:MARATHON · フルマラソン\nSun 28 Mar 2027 · Fukui · 福
+ 井県福井市、坂井市\n\nDistances: 42.195 km · 5 km · 1.5 km\nEve
+ nts: マラソン（42.195km） · 5km · 1.5km\nStart: 08:30 マラソン
+ （42.195km · 09:15 5km · 09:30 1.5km\nVenue: 福井駅前（大名町
+ 交差点）\nEntry: 20 Sep – 9 Nov 2026 · closed\nFee: マラソン 14
+ \,000円（福井県民U-22学割枠 9\,900円 福井県民グループ割
+ 枠 12\,000円／人 「The Fst」応援枠 19\,000円）、5km一般4\,00
+ 0円 中高生2\,500円、1.5km1\,500円／人\nCapacity: 13\,200人\nTime
+  limits: マラソン（42.195km） 7時間（第1ウエーブ号砲基準
+ ） · 5km 45分 · 1.5km 30分\nOrganiser: ふくい桜マラソン実行
+ 委員会、福井県、福井市、坂井市、（一財）福井陸上
+ 競技協会、福井新聞社\nNotes: JAAF-certified course · 全日本
+ マラソンランキング対象 · RUNNET 大会100撰\nAbout: ふくい
+ 桜マラソンは、桜の名所や北陸新幹線との並走、コー
+ スの軌跡が恐竜をイメージするなど福井を丸ごと体感
+ できるコース設定と、魅力的な食のおもてなし、沿道
+ のあたたかい応援が特長の大会です。「かける思い、
+ サクラサク。」のスローガンのもと、春の福…\n\nOfficia
+ l: https://www.fukui-sakura-marathon.jp/\nEntry (RUNNET · マラソン（
+ 42.195km）福井県…): https://runnet.jp/entry/runtes/user/pc/competiti
+ onDetailAction.do?raceId=398533&div=1\nEntry (RUNNET · マラソン（42.
+ 195km）・5k…): https://runnet.jp/entry/runtes/user/pc/competitionDetai
+ lAction.do?raceId=394779&div=1\nEntry (RUNNET · マラソン（42.195km
+ ）福井県…): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=398753&div=1\nEntry (RUNNET · マラソン（42.195km）
+ 福井県…): https://runnet.jp/entry/runtes/user/pc/competitionDetailAct
+ ion.do?raceId=398633&div=1\nEntry (RUNNET · マラソン（42.195km）「
+ Th…): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?
+ raceId=398654&div=1\n\nSources: RUNNET · RunDida · checked 2 Dec 2026
+URL:https://www.fukui-sakura-marathon.jp/
+CATEGORIES:Marathon,Chubu,Fukui
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4084e2a049fc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:RUN · 第2回 RunTogether シーサイド バギーランin 下田
+  · Shizuoka
+LOCATION:静岡県下田市 まどが浜海遊公園発着
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 28 Mar
+  2027 · Shizuoka · 静岡県\n\nEvents: 親子ペア(バギーレンタ
+ ル希望) · 親子ペア(マイバギー持ち込み割) · DUOラン（
+ Duoバギーレンタル込み／プッシャー1名とライダー1名 
+ 計2名） · キッズラン（大人1名＋子ども1名／バギーを
+ 卒業した子～小学生以下） · 伊豆在住者割引★キッズ
+ ラン（大人1名＋子ども1名／バギーを卒業した子～小学
+ 生以下）\nVenue: 静岡県下田市 まどが浜海遊公園発着\nEn
+ try: 1 Dec 2026 – 31 Jan 2027 · open\nFee: ¥6\,000–¥9\,000\nOrganis
+ er: RunTogether 実行委員会 （こちらからお問い合わせくだ
+ さい→https://forms.gle/rRnu8wKpUAfrvprC…\nAbout: 2026年3月、つ
+ いに。バギーランが“主役”の大会が、日本で初めて
+ 誕生しました。赤ちゃんと一緒に走る楽しさ。家族で
+ 風を切る気持ちよさ。障がいのある子どもも、大人も
+ 、伴走者も、みんなで同じゴールを目指せる素晴らし
+ さ。子育て中でも、障がいがあ…\n\nOfficial: https://2027.bu
+ ggyrun.jp/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/10
+ 7899\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://2027.buggyrun.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-b163521a83de@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:TRAIL · 山と海ダブル絶景!渥美半島トレイルラン15k
+ m · Aichi
+LOCATION:愛知県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 28 Mar 2027 · A
+ ichi · 愛知県\n\nDistances: 15 km\nEvents: 一般\nEntry: 7 Oct 2026 
+ – 24 Mar 2027 · open\nFee: ¥5\,000\nOrganiser: トレイルランナ
+ ーズ大阪\nAbout: 「渥美半島をぐるりと大縦走」にチャ
+ レンジ！山と海のダブル絶景が広がる、春のトレイル
+ ランツアー。┌─────────────────
+ ───────┐│ コースの魅力 │└───────
+ ─────────────────┘渥美半島トレ
+ イルラン…\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Spor
+ ts Entry): https://www.sportsentry.ne.jp/event/t/107464\n\nSources: Sports
+  Entry · checked 2 Dec 2026
+URL:http://www.trailrunrun.com/blog/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-97016fe9c5a7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:TRAIL · 愛知こどもの国トレイルランクロス · Aichi
+LOCATION:愛知こどもの国 運動広場 特設会場\, 愛知県西尾
+ 市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 28 Mar 2027 · A
+ ichi · 愛知県西尾市\n\nDistances: 2.6 km · 1.2 km · 0.8 km\nEvent
+ s: 4時間耐久 チーム · 4時間耐久ソロ · ジュニア（2.6km
+ ） · キッズＡ（1.2km） · キッズB（1.2km） · キッズＣ（
+ 1.2km） · ちびっこチャレンジ（0.8km）\nStart: 10:00 4時間
+ 耐久 チーム · 10:00 4時間耐久ソロ · 09:55 ジュニア（2.6k
+ m · 09:30 キッズＡ（1.2km · 09:30 キッズB（1.2km …\nVenue: 
+ 愛知こどもの国 運動広場 特設会場\nEntry: 3 Dec 2026 – 2 M
+ ar 2027 · opens 3 Dec 2026\nFee: ちびっこチャレンジ2\,000円 / 
+ キッズ3\,000円 / ジュニア4\,000円 / ソロ7\,000円 / チーム2
+ 名13\,000円 3名18\,000円 4名22\,000円 5名27\,500円 6名33\,000円\
+ nCapacity: ちびっこチャレンジ50名/キッズ50名/ジュニア50
+ 名/ソロ50名/チーム200組\nTime limits: 4時間耐久 チーム 4時
+ 間 · 4時間耐久ソロ 4時間 · ジュニア（2.6km） 45分 · キ
+ ッズＡ（1.2km） 30分 · キッズB（1.2km） 30分\nOrganiser: 株
+ 式会社トライアーティスト\nLast edition: 780名 （2017年）\n
+ About: 自然豊かな100万㎡の広大な園域を舞台に、キッズ
+ ・ジュニア・4時間耐久（リレー・ソロ）のトレイルラ
+ ンイベントを開催します。4時間耐久チームの部は、パ
+ ーク内に設定された2.6kmのトレイルコースをリレー形式
+ でタスキを繋ぎます。家族や仲間とと…\n\nOfficial: https:
+ //www.trailrun-x.com/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=397753&div=1\nGuide (TrailRunner.jp)
+ : https://trailrunner.jp/race-detail-aichi-kodomonokuni-trailrun-x.html\n\
+ nSources: RUNNET · TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.trailrun-x.com/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-717623c26784@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:TRAIL · 第2回 Run Together in 下田【キッズランの部】
+ 親子で楽しむロゲイニング · Shizuoka
+LOCATION:まどが浜海遊公園\, 静岡県下田市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 28 Mar 2027 · S
+ hizuoka · 静岡県下田市\n\nEvents: キッズラン（大人1名＋
+ 子ども1名／バギーを卒業した子〜小学生以下） · 伊豆
+ 在住者割引★キッズラン（大人1名＋子ども1名／バギー
+ を卒業した子〜小学生以下） · 大人1名追加 · 大人2名
+ 追加 · 子ども1名追加 · 子ども2名追加\nStart: check-in from
+  08:30\nVenue: まどが浜海遊公園\nEntry: 1 Dec – 31 Dec 2026 · o
+ pen\nFee: ¥1\,500–¥7\,000\nOrganiser: バギーランステーショ
+ ン\nAbout: 親子で地図を片手に、下田のまちを冒険！ キ
+ ッズランは、速さだけを競う通常のかけっこやマラソ
+ ンとは違い、親子で地図を見ながらチェックポイント
+ を巡るロゲイニング形式のイベントです。 下田の海や
+ まちを楽しみながら、家族で一緒にゴールを目指しま
+ す…\n\nOfficial: https://2027.buggyrun.jp/\nEntry (e-moshicom): https:/
+ /moshicom.com/158653\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://2027.buggyrun.jp/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7300f8a8d062@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:HALF · 第38回燕さくらマラソン · Niigata
+LOCATION:大河津分水さくら公園\, 新潟県燕市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSat 3 Apr 2027 · Niiga
+ ta · 新潟県燕市\n\nDistances: 21.0975 km · 10 km · 5 km · 3 km ·
+  2 km\nEvents: ハーフマラソン · 10km · 3km【Aコース】 · 3km
+ 【Bコース】 · 2km · ウォーキング5km\nStart: 10:15 ハーフ
+ マラソン · 09:35 10km · 09:00 3km【Aコース】 · 09:05 3km【B
+ コース】 · 09:45 2km …\nVenue: 大河津分水さくら公園\nEntr
+ y: 9 Nov 2026 – 20 Jan 2027 · open\nFee: ハーフ6000円、10km5000円
+ 、3km・2km・ウォーキング1500円\nCapacity: ハーフマラソン1
+ 000人、10km400人、3km200人、2km200人、ウォーキング200人\nTi
+ me limits: ハーフマラソン 3時間、関門あり · 10km 1時間20
+ 分、関門あり · 3km【Aコース】 25分、関門あり · 3km【B
+ コース】 25分、関門あり\nOrganiser: 燕さくらマラソン大
+ 会実行委員会、燕市、一般財団法人燕市スポーツ協会\n
+ Last edition: 1\,953人\nNotes: JAAF-certified course · ハーフマラ
+ ソンランキング対象\nAbout: 桜や菜の花が満開の中、信
+ 濃川のリバーサイドを走るアップダウンの少ない好記
+ 録が期待できる自然豊かなコースです。ハーフマラソ
+ ンは日本陸上競技連盟の公認を受けたコースで開催い
+ たします。詳しくはホームページをご確認ください。\n
+ \nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=399853&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=399853&div=1
+CATEGORIES:Half Marathon,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bd213ab5cd24@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:TRAIL · 第10回 各務原アルプスパノラマトレイルラ
+ ン2027 · Gifu
+LOCATION:各務原市 うぬまの森公園（スタート・ゴール）\,
+  岐阜県各務原市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 3 Apr 2027 · Gi
+ fu · 岐阜県各務原市\n\nDistances: 36 km · 30 km · 15 km\nEvents:
+  30Km · トレイルラン・山岳レース・クロスカントリー
+ ・スカイランニング\nStart: check-in from 07:30\nVenue: 各務原
+ 市 うぬまの森公園（スタート・ゴール）\nEntry: 30 Oct 202
+ 6 – 19 Mar 2027 · open\nFee: ¥8\,000–¥10\,000\nCapacity: 各200名 
+ ※定員になり次第、締め切り\nOrganiser: 日本トレイルラ
+ ンサーキット実行委員会\nAbout: 名古屋から１時間以内
+ で行くことのできる各務原は、眺望のすばらしい各務
+ 原アルプスを持ち遠くは北アルプスや御岳を望むこと
+ ができます。また素晴らしい森にも恵まれ、木曽川を
+ 望むうぬまの森や各務野自然遺産の森など豊かな自然
+ 環境があります。春間近の各…\n\nOfficial: https://www.actrep
+ -sports.com/kakamigahara-trailrun/\nEntry (Sports Entry): https://www.spor
+ tsentry.ne.jp/event/t/107800\nEntry (e-moshicom): https://moshicom.com/157
+ 324\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-kakamigaha
+ ra-alps-panorama-trail-run.html\n\nSources: Sports Entry · e-moshicom · 
+ TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.actrep-sports.com/kakamigahara-trailrun/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d500e1d0a49d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:HALF · 第22回 笛吹市桃の里マラソン大会 · Yamanashi
+LOCATION:笛吹市役所一宮支所前\, 山梨県笛吹市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 4 Apr 2027 · Yaman
+ ashi · 山梨県笛吹市\n\nDistances: 21.0975 km · 10 km · 3.5 km\nEv
+ ents: ハーフ · 3.5km（ペア） · 3.5km（個人） · 10km\nStart: 
+ 09:30 ハーフ · 09:45 3.5km（ペア · 09:45 3.5km（個人 · 09:55 1
+ 0km\nVenue: 笛吹市役所一宮支所前\nEntry: 1 Dec 2026 – 12 Feb 2
+ 027 · open\nFee: 一般 6\,000円、中高生 3\,000円、ペア 1組7\,0
+ 00円、3.5km個人壮年 3\,500円\nCapacity: ハーフ 1\,500人、3.5km
+  ペア150組（300人）・個人200人、10km 2\,000人\nTime limits: 
+ ハーフ 2時間35分、関門9.7km地点スタートから1時間20分
+ 後、16.0km地点スタートから2時間0分後\nOrganiser: 笛吹市
+ 、笛吹市教育委員会、笛吹市スポーツ協会、笛吹市ス
+ ポーツ推進委員会、（公財）ふえふき文化・スポーツ
+ 振興財団、笛吹市桃の里マラソン大会実…\nLast edition: 2
+ \,868人\nAbout: 春の香り、花の香り、桃の花に囲まれてマ
+ ラソンを満喫しませんか。ーどこにも負けない桃源郷
+ ー\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionD
+ etailAction.do?raceId=403313&div=1\n\nSources: RUNNET · checked 2 Dec 202
+ 6
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=403313&div=1
+CATEGORIES:Half Marathon,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-87d3616a7f98@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:HALF · 第42回 焼津みなとマラソン · Shizuoka
+LOCATION:焼津漁港新港\, 静岡県焼津市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 4 Apr 2027 · Shizu
+ oka · 静岡県焼津市\n\nDistances: 21.0975 km · 8.6 km · 3.2 km · 
+ 1.9 km\nEvents: ハーフ · 8.6km · 3.2km · 1.9km\nStart: 10:25 ハー
+ フ · 09:05 8.6km · 09:30 3.2km · 08:55 1.9km\nVenue: 焼津漁港新
+ 港\nEntry: 4 Nov 2026 – 19 Jan 2027 · open\nFee: ハーフ一般・ハ
+ ーフ大学・8.6km一般7000円 3.2km一般5500円 高校4000円 小中
+ 学3000円\nCapacity: ハーフ2700人、8.6km2650人、3.2km1150人、1.9
+ km500人\nTime limits: ハーフ 2時間10分、関門4.1km地点26分、7
+ .8km地点49分、11.1km地点69分、16.1km地点100分、19.2km地点119
+ 分 · 8.6km 1時間、関門5.7km地点40分、6.9km地点47分 · 3.2km 
+ 30分 · 1.9km 16分\nOrganiser: 焼津みなとマラソン実行委員
+ 会（主要構成団体）焼津市、NPO法人焼津市スポーツ協
+ 会\nLast edition: 6996人\nNotes: JAAF-certified course · ハーフマ
+ ラソンランキング対象\nAbout: 令和9年4月4日（日）が開
+ 催日となります。潮の香漂う焼津漁港新港を発着点と
+ する海と自然がいっぱいの走りやすいコース。カツオ
+ が飛び賞で10人に3人当たります。\n\nOfficial: https://www.yai
+ zuminato-marathon.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=399233&div=1\n\nSources: RUNNET · c
+ hecked 2 Dec 2026
+URL:https://www.yaizuminato-marathon.jp/
+CATEGORIES:Half Marathon,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ad2f5543f1a4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:10K · 第44回 三好池桜マラソン · Aichi
+LOCATION:みよし市陸上競技場 三好池周回道路\, 愛知県み
+ よし市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 4 Apr 
+ 2027 · Aichi · 愛知県みよし市\n\nDistances: 10 km · 9.5 km · 5 
+ km · 1.4 km\nEvents: 10Km · 5Km · 5Km未満\nVenue: みよし市陸上
+ 競技場 三好池周回道路\nEntry: 4 Jan – 3 Feb 2027 · opens 4 Ja
+ n 2027\nFee: ¥1\,000–¥2\,500\nCapacity: ［Aコース］500人 ［Bコ
+ ース］200人 ［ジョギングコース］300人 ※定員になり次
+ 第、締め切り\nOrganiser: 三好走ろう会事務所\nAbout: 水辺
+ をめぐる桜の名所“三好池”で、お花見と健康づくり
+ を兼ね、誰もが楽しく気軽に参加できる春のスポーツ
+ イベントとして多くの人たちに親しまれ、楽しんでい
+ ただくことを目的とする。\n\nEntry (Sports Entry): https://www.
+ sportsentry.ne.jp/event/t/107641\n\nSources: Sports Entry · checked 2 Dec
+  2026
+URL:https://www.sportsentry.ne.jp/event/t/107641
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8efe6e6834ea@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TRAIL · 加賀海岸シーサイドトレイルラン · Ishikawa
+LOCATION:石川県加賀市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 10 Apr 2027 · I
+ shikawa · 石川県加賀市\n\nDistances: 31 km · 15 km · 6 km · 3 km
+ \nEvents: 約31k · 約15k · キッズ約6k · 約3k\nOrganiser: 加賀
+ 海岸シーサイドトレイルラン実行委員会\nNotes: Distances f
+ rom previous edition\n\nOfficial: https://kagatrail.run/\nGuide (TrailRunn
+ er.jp): https://trailrunner.jp/race-detail-kaga-seaside-trail-run.html\n\n
+ Sources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://kagatrail.run/
+CATEGORIES:Trail & Mountain,Chubu,Ishikawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8c78064dc777@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:HALF · 第12回 角田山一周ハーフマラソン · Niigata
+LOCATION:新潟市城山運動公園\, 新潟県新潟市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 11 Apr 2027 · Niig
+ ata · 新潟県新潟市\n\nDistances: 21.0975 km · 5.5 km\nEvents: ハ
+ ーフ（21.1km） · ファンランコース（5.5km）\nStart: 08:55 
+ ハーフ（21.1km · 09:15 ファンランコース（5.5km\nVenue: 新
+ 潟市城山運動公園\nEntry: 15 Dec 2026 – 15 Feb 2027 · opens 15 D
+ ec 2026\nFee: ハーフ6\,500円 ファンランコース3\,500円\nCapaci
+ ty: ハーフ800人 ファンランコース150人\nTime limits: ハーフ
+ （21.1km） 3時間、関門閉鎖時刻 約7.5km地点10時05分、約13
+ km地点10時45分 · ファンランコース（5.5km） 45分\nOrganiser
+ : 角田山一周ハーフマラソン大会実行委員会\nLast edition:
+  987人\nAbout: 角田山を一周する起伏に富んだ海と山の風
+ 光明媚なコースを是非お楽しみください！\n\nOfficial: htt
+ ps://www.1st-innovation.jp/kakudayama-hm/wp/\nEntry (RUNNET): https://runn
+ et.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=401453&div=1\
+ n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.1st-innovation.jp/kakudayama-hm/wp/
+CATEGORIES:Half Marathon,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-aee3bdd23885@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:RELAY · 富士北麓リレーマラソン · Yamanashi
+LOCATION:富士北麓公園\, 山梨県富士吉田市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 17 Apr 20
+ 27 · Yamanashi · 山梨県富士吉田市\n\nDistances: 5 km · 3 km · 
+ 1.5 km\nEvents: ファンラン1.5km（キッズ） · ファンラン3km
+ （キッズ） · ファンラン1.5km（ファミリー） · 4時間チ
+ ーム · 4時間個人\nStart: 10:30 ファンラン1.5km（キッズ · 
+ 11:00 ファンラン3km（キッズ · 10:30 ファンラン1.5km（フ
+ ァミリー · 12:00 4時間チーム · 12:00 4時間個人\nVenue: 富
+ 士北麓公園\nEntry: 30 Oct 2026 – 31 Jan 2027 · open\nFee: ファ
+ ンラン（キッズ1.5km・3km）1\,000円 ファンラン（ファミ
+ リー）2\,000円 4時間チーム（2～8名）1名あたり 6\,500円 4
+ 時間個人 7\,000円\nCapacity: ファンラン（キッズ1.5km）50名
+  ファンラン（キッズ3km）50名 ファンラン（ファミリー
+ ）50組100名 4時間チーム 2～8名 200チーム 4時間個人 100名
+ \nTime limits: ファンラン1.5km（キッズ） 20分 · ファンラ
+ ン3km（キッズ） 50分 · ファンラン1.5km（ファミリー） 2
+ 0分 · 4時間チーム 4時間 · 4時間個人 4時間\nOrganiser: チ
+ ャレンジ富士五湖実行委員会\nAbout: 世界遺産・富士山
+ の雄大な麓で、大人も子どももみんなで楽しみません
+ か。低学年のファミリーは安心の1.5km、高学年のキッズ
+ は1.5kmと3kmから自分に合った距離を選べます。大人は仲
+ 間とタスキをつなぐリレーに加え、個人で挑む4時間走
+ も用意。\n\nOfficial: https://www.r-wellness.com/fuji5/hokuroku-relay/
+ \nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=402213&div=1\nEntry (Sports Entry): https://www.sportsent
+ ry.ne.jp/event/t/107485\nEntry (LAWSON DO! SPORTS): https://do.l-tike.com/
+ app/dss/race/detail?acd=-L7LoMMLb6H\n\nSources: RUNNET · Sports Entry · 
+ LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://www.r-wellness.com/fuji5/hokuroku-relay/
+CATEGORIES:Ekiden & Relay,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0e06cf1eba9c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:ULTRA · 第6回 渥美半島ウルトラネイチャーラン · A
+ ichi
+LOCATION:田原市ふるさと教育センター\, 愛知県田原市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 17 Apr 2027 · A
+ ichi · 愛知県田原市\n\nDistances: 100 km · 71 km\nEvents: 100km（
+ エキスパートコース） · 71km（チャレンジコース）\nStar
+ t: 05:00 100km（エキスパートコース · 07:00 71km（チャレン
+ ジコース\nVenue: 田原市ふるさと教育センター\nEntry: 6 Nov
+  2026 – 20 Mar 2027 · open\nFee: 100km18\,000円／71km15\,000円\nCapa
+ city: 100km 200名／71km 300名\nTime limits: 100km（エキスパート
+ コース） 14時間 ※関門あり · 71km（チャレンジコース
+ ） 12時間 ※関門あり\nOrganiser: 渥美半島ウルトラネイチ
+ ャーラン実行委員会\nLast edition: 562人\nAbout: 愛知県最南
+ 端の渥美半島で、自然（ネイチャー）を楽しむ100km、71k
+ mのウルトラランニング。「田原市ふるさと教育センタ
+ ー」をスタート・ゴールとして田原市全域の道・山・
+ 海岸の自然の地形を走ります。 常に変化する景色と路
+ 面は飽きさせることな…\n\nOfficial: https://www.aunr.website/\n
+ Entry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAc
+ tion.do?raceId=401833&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.aunr.website/
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4a1ac509301c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:HALF · 第24回恵那峡ハーフマラソン · Gifu
+LOCATION:岐阜県クリスタルパーク恵那スケート場
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 18 Apr 2027 · Gifu
+  · 岐阜県恵那市\n\nDistances: 21.0975 km · 3 km\nEvents: ハーフ
+  · 3km\nStart: 09:10 ハーフ · 09:25 3km · 09:26 3km\nVenue: 岐阜
+ 県クリスタルパーク恵那スケート場\nEntry: 15 Oct 2026 – 3
+ 1 Jan 2027 · open\nFee: 一般（高校以上）5200円 中学以下2500
+ 円・フリージョギング3000円 グループジョギング1組4000
+ 円\nCapacity: 2500名（ハーフマラソン2000名、3km（ロード・
+ ジョギング）500名）\nTime limits: ハーフ 3時間、関門8.1km
+ 地点1時間30分、15.5km地点2時間15分 · 3km 45分 · 3km 44分\nO
+ rganiser: 恵那峡ハーフマラソン大会実行委員会\nLast editio
+ n: 2\,445名\nNotes: ハーフマラソンランキング対象\nAbout: 
+ 起伏に苦しみ、景観にいやされ、走破した達成感は格
+ 別です！ 春の恵那へぜひどうぞ。\n\nOfficial: http://enakyo-
+ halfmarathon.ena-tairen.com/\nEntry (RUNNET): https://runnet.jp/entry/runt
+ es/user/pc/competitionDetailAction.do?raceId=397817&div=1\n\nSources: RUNN
+ ET · checked 2 Dec 2026
+URL:http://enakyo-halfmarathon.ena-tairen.com/
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7f13091a75ff@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:HALF · 第39回笹川流れマラソン · Niigata
+LOCATION:桑川弁天岩駐車場前\, 新潟県村上市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 18 Apr 2027 · Niig
+ ata · 新潟県村上市\n\nDistances: 21.0975 km · 10 km · 3 km\nEvent
+ s: ハーフ · 10km · 3km\nStart: 09:30 ハーフ · 10:00 10km · 10:10
+  3km · 10:15 3km\nVenue: 桑川弁天岩駐車場前\nEntry: 14 Dec 2026 
+ – 28 Feb 2027 · opens 14 Dec 2026\nFee: ハーフ5000円 10km4000円 3k
+ m高校生以上3000円 3km小中学生1000円\nCapacity: ハーフ600名
+ 、10km500名、3km200名\nOrganiser: 村上市、村上市教育委員会
+ 、村上市スポーツ協会\nAbout: 「潮風・ふれあい・さわ
+ やかRUN」見事な景観を誇る笹川流れの美しさ、市民の
+ 心温まるおもてなしと熱い応援にふれてください。公
+ 式サイトではコース動画もご覧いただけます。\n\nEntry (
+ RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do
+ ?raceId=403373&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=403373&div=1
+CATEGORIES:Half Marathon,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2b04d453e22c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:FULL · 第29回長野マラソン · Nagano
+LOCATION:長野運動公園\, 長野県長野市
+DESCRIPTION:MARATHON · フルマラソン\nSun 18 Apr 2027 · Nagano · 
+ 長野県長野市\n\nDistances: 42.195 km\nEvents: 42.195km\nStart: 08:30
+ \nVenue: 長野運動公園\nEntry: 12 Sep – 28 Oct 2026 · closed\nFee:
+  1万4300円\nCapacity: フルマラソン10\,000人\nTime limits: 42.195k
+ m 5時間、約5km毎に関門あり\nOrganiser: 日本オリンピック
+ 委員会、日本陸上競技連盟、長野県、長野市、信濃毎
+ 日新聞社\nLast edition: 10\,847人（2026年第28回大会）\nEnglish
+  name: Nagano Marathon\nNotes: JAAF-certified course · 全日本マラソ
+ ンランキング対象 · RUNNET 大会100撰 · JAAF calendar · AIMS m
+ ember race\nAbout: 1998年の長野冬季オリンピックの理念を継
+ 承した大会。市街地中心部を走り、オリンピック関連
+ 施設を巡るコースです。\n\nOfficial: https://www.naganomarathon.
+ gr.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competition
+ DetailAction.do?raceId=396333&div=1\nEntry (RUNNET · 視覚障がい者
+ の部): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do
+ ?raceId=398459&div=1\nJAAF: https://www.jaaf.or.jp/competition/detail/2130
+ /\nAIMS: https://aims-worldrunning.org/races/703.html\n\nSources: RUNNET 
+ · JAAF · AIMS · checked 2 Dec 2026
+URL:https://www.naganomarathon.gr.jp/
+CATEGORIES:Marathon,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-921c0e731f1e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:TRAIL · トレイルランナーズカップ越後丘陵公園2027
+  · Niigata
+LOCATION:緑の千畳敷\, 新潟県長岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 18 Apr 2027 · N
+ iigata · 新潟県長岡市\n\nDistances: 12 km · 5 km\nEvents: ロン
+ グ12km · ショート5km\nStart: 10:00 ロング12km · 10:05 ロング1
+ 2km · 13:30 ショート5km · 13:35 ショート5km\nVenue: 緑の千畳
+ 敷\nEntry: 13 Nov 2026 – 2 Apr 2027 · open\nFee: 小学生以下 3\,00
+ 0円、中学生 4\,000円、高校生～24歳 5\,000円、25歳以上 6\,
+ 000円、小学1、2年生保護者伴走 1\,500円【ダブルエント
+ リー】中学生 6\,000円、高校生～24歳 8\,000円、25歳以上 1
+ 0\,000円 ※ダブルエントリー適用は中学生以上※参加費
+ （伴走を除く）…\nCapacity: ロング12km250名 ショート5km250
+ 名\nTime limits: ロング12km 3時間（関門あり） · ロング12km
+  3時間（関門あり） · ショート5km 2時間 · ショート5km 2
+ 時間\nOrganiser: トレイルランナーズ、越後公園管理セン
+ ター\nLast edition: 212名\nAbout: 5kmは3歳から気軽に楽しめる
+ 、日本一敷居の低いレースイベントです。2027年も「OUTD
+ OOR PARK」と同時開催！\n\nOfficial: https://trailrunners.jp/event/e
+ chigo-2027/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=395798&div=1\nGuide (TrailRunner.jp): https://
+ trailrunner.jp/race-detail-trailrunners-cup-echigo.html\n\nSources: RUNNET
+  · TrailRunner.jp · checked 2 Dec 2026
+URL:https://trailrunners.jp/event/echigo-2027/
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-033db9acdc64@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第37回チャレンジ富士五湖ウルトラマラソ
+ ン · Yamanashi
+LOCATION:富士北麓公園\, 山梨県富士吉田市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · Y
+ amanashi · 山梨県富士吉田市\n\nDistances: 120 km · 100 km · 80 
+ km · 62 km\nEvents: FUJI 5LAKES 120km · FUJI 4LAKES 100km · FUJI 4LAKES
+  80km · FUJI 3LAKES 62km · FUJI100K RECORD CHALLENGE【エリート】
+ （公認取得計画中） · FUJI100K RECORD CHALLENGE【一般】（公
+ 認取得計画中）\nStart: 04:00 FUJI 5LAKES 120km · 04:30 FUJI 4LAKES
+  100km · 06:00 FUJI 4LAKES 80km · 06:45 FUJI 3LAKES 62km · 05:30 FUJI10
+ 0K RECORD CHALL… …\nVenue: 富士北麓公園\nEntry: 30 Oct 2026 – 
+ 31 Jan 2027 · open\nFee: FUJI 5LAKES 120km25\,000円（U25 20\,000円） 
+ FUJI 4LAKES 100km23\,000円（U25 18\,400円） FUJI 4LAKES 80km21\,500円
+ （U25 17\,200円） FUJI 3LAKES 62km19\,500円（U25 15\,600円）…\nCa
+ pacity: 120km（一般）650人（U25）30人、100km（一般）2\,000人
+ （U25）90人、 80km（一般）1\,000人（U25）40人、 62km（一般
+ ）650人（U25）40人 FUJI100K RECORD C…\nTime limits: FUJI 5LAKES 120
+ km 15時間15分、関門あり · FUJI 4LAKES 100km 14時間、関門あ
+ り · FUJI 4LAKES 80km 12時間30分、関門あり · FUJI 3LAKES 62km 1
+ 1時間、関門あり · FUJI100K RECORD CHALLENGE…\nOrganiser: チャ
+ レンジ富士五湖実行委員会\nLast edition: 4\,494名\nAbout: 世
+ 界遺産である雄大な富士山と美しい湖、満開の桜並木
+ を眺めながら、ウルトラマラソンを存分にご堪能くだ
+ さい。新種目【FUJI100K RECORD CHALLENGE】は日本陸上競技連
+ 盟から公認の取得を計画中です。※審査等の結果によ
+ り、公認さ…\n\nOfficial: https://www.r-wellness.com/fuji5/\nEntry (
+ RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do
+ ?raceId=398347&div=1\nEntry (RUNNET · 二次エントリー): https://run
+ net.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404155&div=1
+ \nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107459\n\nSo
+ urces: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.r-wellness.com/fuji5/
+CATEGORIES:Ultramarathon,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f2002daea953@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:TRAIL · Mt.FUJI100 2027 · Yamanashi
+LOCATION:富士山こどもの国（FUJI100mi）、富士北麓公園富士
+ 山GXスタジアム（KAI70k、ASUMI40k）\, 山梨県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 23 – Sun 25 Ap
+ r 2027 · Yamanashi · 静岡県・山梨県\n\nDistances: 165.3 km · 160
+ .9 km · 70 km · 67.9 km · 40 km · 38.5 km\nEvents: FUJI100mi · KAI70k
+  · ASUMI40k\nStart: 17:00 FUJI100mi · 14:00 KAI70k · 12:00 ASUMI40k\nVe
+ nue: 富士山こどもの国（FUJI100mi）、富士北麓公園富士山
+ GXスタジアム（KAI70k、ASUMI40k）\nEntry: 19 Oct 2026 – 28 Feb 20
+ 27 · open\nFee: FUJI100mi 5万円 KAI70k 3万円 ASUMI40k 2万2\,000円\n
+ Capacity: FUJI100mi 2\,000名 KAI70k 1\,000名 ASUMI40k 1\,000名\nTime li
+ mits: 【4/23】 FUJI100mi 4/25（日）14:30まで · 【4/24】 KAI70k 4
+ /25（日）11:00まで · 【4/24】ASUMI40k 4/24（土）21:30まで\nOr
+ ganiser: Mt.FUJI100実行委員会\nLast edition: 3\,495名\nAbout: World 
+ Trail Majors加盟大会。国内外のトップ選手が参加する日
+ 本最大の100マイルトレイルレース。FUJI100mi、KAI70k、ASUMI
+ 40kの3種目に加えMt.FUJImini、SAKUYAも併催します。フィニ
+ ッシュ…\n\nOfficial: https://mtfuji100.com/\nEntry (RUNNET · 一般
+ 枠): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?ra
+ ceId=397778&div=1\nEntry (RUNNET · 寄附枠): https://runnet.jp/entry/ru
+ ntes/user/pc/competitionDetailAction.do?raceId=402993&div=1\nEntry (RUNNET
+  · Mt.FUJI100 Mini20…): https://runnet.jp/entry/runtes/user/pc/competit
+ ionDetailAction.do?raceId=403533&div=1\nEntry (RUNNET · SAKUYA 一般枠)
+ : https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId
+ =403214&div=1\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-
+ mtfuji100.html\n\nSources: RUNNET · TrailRunner.jp · checked 2 Dec 2026
+URL:https://mtfuji100.com/
+CATEGORIES:Trail & Mountain,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a4e7f9872166@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:HALF · 岐阜2027東アジアハーフマラソン選手権大会(
+ 第3回東アジアハーフマラソン選手権大会) · Gifu
+LOCATION:岐阜・岐阜\, 岐阜県
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 25 Apr 2
+ 027 · Gifu · 岐阜県\n\nDistances: 21.0975 km\nVenue: 岐阜・岐阜\
+ nNotes: JAAF calendar\n\nJAAF: https://www.jaaf.or.jp/competition/detail/2
+ 135/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/competition/detail/2135/
+CATEGORIES:Elite & Championships,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ddcd7725049f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:HALF · 高橋尚子杯 ぎふ清流ハーフマラソン2027 · Gi
+ fu
+LOCATION:岐阜メモリアルセンター・マラソンゲート\, 岐阜
+ 県岐阜市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 25 Apr 2027 · Gifu
+  · 岐阜県岐阜市\n\nDistances: 21.0975 km · 3 km\nEvents: ハーフ
+ マラソン · 3km\nStart: 09:00 ハーフマラソン · 09:25 3km\nVenu
+ e: 岐阜メモリアルセンター・マラソンゲート\nEntry: 16 Oc
+ t 2026 – 17 Jan 2027 · open\nFee: ハーフマラソン 一般11\,000
+ 円 ※U-25 6\,000円\nCapacity: ハーフマラソン1万人 3km最大 1\
+ ,000人\nTime limits: ハーフマラソン 3時間05分（途中関門あ
+ り） · 3km 25分\nOrganiser: 高橋尚子杯ぎふ清流ハーフマラ
+ ソン実行委員会\nLast edition: ＜エントリー数＞ 約11\,000
+ 人\nEnglish name: Gifu Half Marathon\nNotes: JAAF-certified course · ハ
+ ーフマラソンランキング対象 · RUNNET 大会100撰 · JAAF cal
+ endar · AIMS member race\nAbout: 岐阜市出身でシドニー五輪金
+ メダリストの高橋尚子さんが監修した、長良川沿いな
+ ど風光明媚なコースを走る日本最大級のハーフマラソ
+ ン大会です。国内外のエリートランナーも出場するほ
+ か、大会長の高橋尚子さんとのふれあいが人気！ 奮っ
+ てご参加ください！\n\nOfficial: https://www.gifu-marathon.jp/\nEn
+ try (RUNNET · U-25): https://runnet.jp/entry/runtes/user/pc/competitionDe
+ tailAction.do?raceId=402333&div=1\nEntry (RUNNET · 第1期エントリー
+ ): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=397818&div=1\nJAAF: https://www.jaaf.or.jp/competition/detail/2134/\nAIM
+ S: https://aims-worldrunning.org/races/1122.html\n\nSources: RUNNET · JAA
+ F · AIMS · checked 2 Dec 2026
+URL:https://www.gifu-marathon.jp/
+CATEGORIES:Half Marathon,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-70bb55a66587@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:TRAIL · UEDA VERTICAL RACE · Nagano
+LOCATION:太郎山周辺※前回実績\, 長野県上田市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nMon 3 – Tue 4 May 
+ 2027 · Nagano · 長野県上田市\n\nDistances: 27 km · 20 km · 5 km 
+ · 3.5 km · 3 km\nEvents: VT5.0k+1000m · VT3.5k+700m 27k · 20k · 3k\nV
+ enue: 太郎山周辺※前回実績\nEntry: 3 Dec 2025 – 3 Apr 2026 · 
+ closed\nOrganiser: 太郎山登山競走実行委員会\n\nOfficial: https
+ ://www.uedavertical.com/\nGuide (TrailRunner.jp): https://trailrunner.jp/r
+ ace-detail-ueda-vertical-race.html\n\nSources: TrailRunner.jp · checked 2
+  Dec 2026
+URL:https://www.uedavertical.com/
+CATEGORIES:Trail & Mountain,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2700ba858cfc@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:TRAIL · ヤリカン12時間耐久&100mile 2027 · Ishikawa
+LOCATION:むくろじ広場\, 石川県能美市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nMon 3 – Tue 4 May 
+ 2027 · Ishikawa · 石川県能美市\n\nDistances: 160.9 km\nEvents: 100
+ mileコース · 100mile支援金コース · 12時間耐久コース\nSta
+ rt: check-in from 04:00\nVenue: むくろじ広場\nEntry: 13 Dec 2026 –
+  31 Mar 2027 · opens 13 Dec 2026\nFee: ¥6\,000–¥48\,000\nCapacity: 20
+ 27年大会は未発表（2026年実績：100mile 100名／支援金付き
+ 20名／12時間耐久200名）\nOrganiser: ヌシカン★松本\nAbout: 
+ 石川県能美市仏大寺町の遣水観音山、通称ヤリカンで
+ 行われる周回形式の大会です。 12時間耐久コースと100mi
+ leコースがあり、自分のレベルに合ったコースが選べま
+ す。 アットホームかつ中毒性があるヤリカンに是非と
+ もチャレンジしてください！！…\n\nOfficial: https://www.sat
+ oyamaworks.com/event/%E3%83%A4%E3%83%AA%E3%82%AB%E3%83%B312%E6%99%82%E9%96
+ %93%E8%80%90%E4%B9%85-100mile/\nEntry (e-moshicom): https://moshicom.com/1
+ 59316\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-yarikan.
+ html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.satoyamaworks.com/event/%E3%83%A4%E3%83%AA%E3%82%AB%E3%83%B
+ 312%E6%99%82%E9%96%93%E8%80%90%E4%B9%85-100mile/
+CATEGORIES:Trail & Mountain,Chubu,Ishikawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-077253d02393@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:TRAIL · 2027ふどうの森トレイルラン · Gifu
+LOCATION:関市迫間624 （有）臼田精工北駐車場（スタート
+ 、ゴール、本部）\, 岐阜県関市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 9 May 2027 · Gi
+ fu · 岐阜県関市\n\nDistances: 44 km · 42.195 km · 22 km · 21.0975
+  km · 20 km · 10 km\nEvents: フルマラソン · トレイルラン・
+ 山岳レース・クロスカントリー・スカイランニング · 
+ ハーフマラソン・20km · 10Km · 5Km未満\nVenue: 関市迫間624 
+ （有）臼田精工北駐車場（スタート、ゴール、本部）\n
+ Entry: 5 Jan – 28 Feb 2027 · opens 5 Jan 2027\nFee: ¥1\,000–¥9\,500
+ \nCapacity: ［44km］30人 ［22km］280人 ［9km］100人 ［3kmキッ
+ ズ］30人 ［3kmウォーキング］30人 ※定員になり次第、
+ 締め切り\nOrganiser: ふどうの森トレイルラン実行委員会\
+ nAbout: 関市、各務原市、坂祝町にまたがって行われる、
+ トレイルラン大会です。濃尾平野、飛騨山脈を一望で
+ きる、雄大な自然の中を駆け抜けましょう！名古屋方
+ 面からのアクセスも良好。東海北陸自動車道 関ICより15
+ 分です。\n\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/
+ t/107872\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-fudo-
+ no-mori-trail-run.html\n\nSources: Sports Entry · TrailRunner.jp · check
+ ed 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107872
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e8d3fca10c54@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:TRAIL · 万葉の里高岡 二上山トレイルラン · Toyama
+LOCATION:高岡市営城光寺陸上競技場前※前回実績\, 富山県
+ 高岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 9 May 2027 · To
+ yama · 富山県高岡市\n\nDistances: 20 km · 14 km · 1.5 km\nEvents:
+  20k · 14k · キッズ1.5k\nVenue: 高岡市営城光寺陸上競技場
+ 前※前回実績\nCapacity: 20km 400名／14km 200名／キッズ40名
+ ※前回実績\nOrganiser: 二上山トレイルラン実行委員会\nNo
+ tes: Distances from previous edition\n\nOfficial: https://www.futagamitrai
+ l.com/\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-takaoka
+ -futagamiyama-trail.html\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.futagamitrail.com/
+CATEGORIES:Trail & Mountain,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-848d7f6a42f0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:5K · 野辺山キラキラ☆ちびっこマラソン in 国立天
+ 文台 · Nagano
+LOCATION:南佐久郡南牧村野辺山462-2 国立天文台 野辺山宇
+ 宙電波観測所\, 長野県南佐久郡南牧村
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 15 May
+  2027 · Nagano · 長野県南佐久郡南牧村\n\nDistances: 5 km · 2 
+ km · 1 km\nEvents: 5Km未満 · 親子（ファミリー）\nVenue: 南
+ 佐久郡南牧村野辺山462-2 国立天文台 野辺山宇宙電波観
+ 測所\nEntry: 6 Nov 2026 – 12 Mar 2027 · open\nFee: ¥500–¥2\,500\n
+ Capacity: ［1km（小学生）］100名 ［2km（小学生）］100名 
+ ［2km（中学生）］100名 ［1km（親子）］100組 ※締切日前
+ でも定員に達し次第、申込みを締切ります。\nOrganiser: 
+ 野辺山ウルトラマラソン大会事務局\nAbout: 野辺山キラ
+ キラ☆ちびっこマラソン in 国立天文台(長野県 南佐久
+ 郡南牧村野辺山462-2 国立天文台 野辺山宇宙電波観測所
+ 、2027年5月15日(土)開催)の開催情報とエントリー方法。\
+ n\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107483\n\nS
+ ources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107483
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-44380244db7f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:TRAIL · 善光寺街道ウルトラオリエンテーリング · 
+ Nagano
+LOCATION:DOWAめぐるパーク塩尻（塩尻駅前公園）\, 長野県
+ 塩尻市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 15 May 2027 · N
+ agano · 長野県塩尻市\n\nEvents: 混合：2名 · 混合：3名 · 
+ 女子：1名 · 女子：2名 · 女子：3名 · 男子：1名 · 男子
+ ：2名 · 男子：3名\nStart: check-in from 03:30\nVenue: DOWAめぐる
+ パーク塩尻（塩尻駅前公園）\nEntry: 1 Dec 2026 – 30 Apr 2027
+  · open\nFee: ¥17\,000–¥45\,000\nOrganiser: 株式会社未来図\nAb
+ out: ＊地図を手に 歴史をつなぐ 走り旅＊ ウルトラオリ
+ エンテーリングは、ただ走ることだけが目的ではあり
+ ません。 地図を片手に、旧街道に今も残る歴史的建造
+ 物や景観、生活文化をたどり、いにしえに想いを馳せ
+ るジャーニーランです。 ＊令和のいま 更科…\n\nOfficial
+ : https://navigation-for-all.jp/uo/zuo_2027/\nEntry (e-moshicom): https://
+ moshicom.com/157375\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://navigation-for-all.jp/uo/zuo_2027/
+CATEGORIES:Trail & Mountain,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c0da64c169cd@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:HALF · 軽井沢ハーフマラソン2027 · Nagano
+LOCATION:軽井沢プリンスホテルスキー場駐車場\, 長野県軽
+ 井沢町
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 16 May 2027 · Naga
+ no · 長野県軽井沢町\n\nDistances: 21.0975 km · 2.1 km\nEvents: 
+ ハーフマラソン（21.0975km） · ファミリーペア（2.1km）\n
+ Start: 09:00 ハーフマラソン（21.0975km · 09:20 ファミリーペ
+ ア（2.1km\nVenue: 軽井沢プリンスホテルスキー場駐車場\nE
+ ntry: 12 Dec 2026 – 28 Feb 2027 · opens 12 Dec 2026\nFee: ハーフ10\,
+ 000円 ファミリーペア1組5\,000円（小学生が2人の場合は6\
+ ,000円）\nCapacity: ハーフ5500人、ファミリーペア250組500人
+ \nTime limits: ハーフマラソン（21.0975km） 2時間50分、関門4
+ カ所 · ファミリーペア（2.1km） 20分\nOrganiser: 軽井沢町
+ 、軽井沢観光協会、若葉まつり実行委員会、信濃毎日
+ 新聞社\nLast edition: 6\,851人\nAbout: さわやかな新緑の季節
+ に国内有数のリゾート地、軽井沢町を駆け抜ける絶好
+ のチャンスです。新幹線からのアクセスも徒歩8分と抜
+ 群です。大会終了後は「軽井沢・プリンスショッピン
+ グプラザ」でのお買い物や、街並みの散策、お食事、
+ どれをとっても楽しい軽井…\n\nEntry (RUNNET): https://runnet.
+ jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402435&div=1\n\n
+ Sources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=402435&div=1
+CATEGORIES:Half Marathon,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-efbc3e1f6272@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:TRAIL · DA MONDE TRAIL Challenge Spring · Aichi
+LOCATION:未確認（2025年大会は愛知県民の森）
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 16 May 2027 · A
+ ichi · 愛知県新城市\n\nFormat: 3 h\nEvents: 3時間リレー\nVenue
+ : 未確認（2025年大会は愛知県民の森）\nEntry: 10 Jan – 10 
+ Jan 2027 · opens 10 Jan 2027\nOrganiser: 一般社団法人ダモンデ
+ （DA MONDE TRAIL）\nNotes: Distances from previous edition\n\nOfficial: 
+ https://trail.damonde.jp/\nGuide (TrailRunner.jp): https://trailrunner.jp/
+ race-detail-da-monde-trail-challenge-spring.html\n\nSources: TrailRunner.j
+ p · checked 2 Dec 2026
+URL:https://trail.damonde.jp/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3d72273aeeb8@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:TRAIL · トレイルランナーズカップ石川大倉岳2027 ·
+  Ishikawa
+LOCATION:大倉岳高原スキー場\, 石川県小松市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 16 May 2027 · I
+ shikawa · 石川県小松市\n\nDistances: 14 km · 4 km\nEvents: 4㎞ (
+ 未就学児) 保護者の伴走費含む · 4㎞ (小学1年・伴走あ
+ り) · 4㎞ (小学1年・伴走なし) · 4㎞ (小学2年・伴走あ
+ り) · 4㎞ (小学2年・伴走なし) · 4㎞ (小学3年～6年) · 4
+ ㎞ (中学生) · 4㎞ (高校生～24歳) · 4㎞ (25歳以上) · 14㎞
+  (中学生)\nStart: check-in from 07:00\nVenue: 大倉岳高原スキー
+ 場\nEntry: 23 Oct 2026 – 30 Apr 2027 · open\nFee: ¥3\,000–¥10\,000
+ \nOrganiser: トレイルランナーズ\nAbout: ゲレンデをスター
+ トし周辺登山道を進みます。整備の行き届いた幅の広
+ いトレイル。14㎞は山頂付近の急登を越えると遠くに白
+ 山を望めるコースです。 4㎞は3歳から参加できる日本
+ 一敷居の低いレースイベントです。大倉岳で爽やかに
+ 体を動かしましょう。…\n\nOfficial: https://trailrunners.jp/eve
+ nt/ishikawa-2027/\nEntry (e-moshicom): https://moshicom.com/155768\nGuide 
+ (TrailRunner.jp): https://trailrunner.jp/race-detail-trailrunners-cup-ishi
+ kawa-okuradake.html\n\nSources: e-moshicom · TrailRunner.jp · checked 2 
+ Dec 2026
+URL:https://trailrunners.jp/event/ishikawa-2027/
+CATEGORIES:Trail & Mountain,Chubu,Ishikawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-483aa5adddf1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:TRAIL · 鯖街道ウルトラマラソン · Fukui
+LOCATION:スタート：Aコース 小浜市まちの駅／Bコース 梅
+ ノ木 ゴール：賀茂大橋下公園（※前回実績）\, 福井県
+ 小浜市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 16 May 2027 · F
+ ukui · 福井県・京都府\n\nDistances: 77 km · 42.195 km\nEvents: 77
+ k · 42k\nVenue: スタート：Aコース 小浜市まちの駅／Bコー
+ ス 梅ノ木 ゴール：賀茂大橋下公園（※前回実績）\nEntr
+ y: 2 Feb – 28 Feb 2026 · closed\nCapacity: Aコース 600名／Bコー
+ ス 400名（※前回実績）\nOrganiser: 鯖街道ウルトラマラソ
+ ン実行委員会（主管：京都トライアスロンクラブ、※
+ 前回実績）\n\nOfficial: https://saba-ultra.com/\nGuide (TrailRunner.j
+ p): https://trailrunner.jp/race-detail-saba-kaido-ultra-marathon.html\n\nS
+ ources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://saba-ultra.com/
+CATEGORIES:Trail & Mountain,Chubu,Fukui
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fe5b0d5fab5c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:ULTRA · 第33回 星の郷八ヶ岳野辺山高原100kmウルト
+ ラマラソン · Nagano
+LOCATION:南牧村社会体育館\, 長野県南牧村・小海町・北相
+ 木村・南相木村・川上村
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 16 May 2027 · N
+ agano · 長野県南牧村・小海町・北相木村・南相木村・
+ 川上村\n\nDistances: 100 km · 68 km · 42.195 km\nEvents: 100km（一
+ 般） · 68km（一般） · 42km（一般） · 100km（U25） · 68km
+ （U25） · 42km（U25）\nStart: 04:55 100km（一般 · 05:10 68km（
+ 一般 · 05:10 42km（一般 · 04:55 100km（U25 · 05:10 68km（U25 …
+ \nVenue: 南牧村社会体育館\nEntry: 6 Nov 2026 – 12 Mar 2027 · op
+ en\nFee: 【一般】100km 2万3000円、68km 1万9500円、42km 1万2500
+ 円 【U25】100km 1万8400円、68km 1万5600円、42km 1万円\nCapacity
+ : 【一般】2\,670名（100km）、290名（68km）、290名（42km）
+ 【U25】30名（100km）、10名（68km）、10名（42km）\nTime limits
+ : 100km（一般） 14時間、関門あり · 68km（一般） 9時間50
+ 分、関門あり · 42km（一般） 6時間30分、関門あり · 100k
+ m（U25） 14時間、関門あり · 68km（U25） 9時間50分、関門
+ あり\nOrganiser: 星の郷八ヶ岳野辺山高原100kmウルトラマ
+ ラソン実行委員会\nLast edition: 3265名\nAbout: 多くのウルト
+ ラランナーの皆さまに愛され、支えられながら、おか
+ げさまで30回を超える歴史ある大会へと成長することが
+ できました。種目は実力に合わせて選べる「100km、68km
+ 、42km」3種目！ 新緑の山々に囲まれて、雄大な自然を
+ 間近に体感…\n\nOfficial: https://www.r-wellness.com/nobeyama/\nEntr
+ y (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction
+ .do?raceId=401673&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.
+ jp/event/t/107547\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.r-wellness.com/nobeyama/
+CATEGORIES:Ultramarathon,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-20c58e10ab7a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ULTRA · 第7回ランニング&ビーフフェスタin段戸山 ·
+  Aichi
+LOCATION:ばんじゃーる駒ヶ原\, 愛知県北設楽郡設楽町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 22 May 2027 · A
+ ichi · 愛知県北設楽郡設楽町\n\nDistances: 46 km · 9.2 km\nEven
+ ts: ４６ｋｍの部 : · 9.2ｋｍファンラン＆ウォーキング
+ の部 : · 9.2kmファンラン＆ウォーキングの部：（中学生
+ ） : · 9.2kmファンラン＆ウォーキングの部（小学生以下
+ ）★参加賞Tシャツ無し :\nStart: check-in from 08:00\nVenue: ば
+ んじゃーる駒ヶ原\nEntry: 29 Nov 2026 – 18 May 2027 · open\nFee:
+  ¥5\,000–¥12\,500\nCapacity: 160人\nOrganiser: ＲＩＦプロジェ
+ クト\nAbout: 標高９００ｍの段戸山麓黒田湖周回・１周
+ ９．２ｋｍを１人で５周４６ｋｍ走るソロの部、１周
+ ９．２ｋｍをのんびりとファンラン＆ウォーキングの
+ 部の２部門。段戸牛のＢＢＱ、記念Ｔシャツ付きです
+ 。走る前は「お楽しみ抽選会」。走った後は「お肉で
+ 栄養補給…\n\nOfficial: http://sakura-seitai.jpn.com/dandosan\nEntry 
+ (e-moshicom): https://moshicom.com/159049\n\nSources: e-moshicom · checke
+ d 2 Dec 2026
+URL:http://sakura-seitai.jpn.com/dandosan
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c235737609b4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:FULL · 第44回カーター記念黒部名水マラソン · Toyam
+ a
+LOCATION:黒部市総合公園前\, 富山県黒部市
+DESCRIPTION:MARATHON · フルマラソン\nSun 23 May 2027 · Toyama · 
+ 富山県黒部市\n\nDistances: 42.195 km · 10 km · 7.3 km · 3 km\nEve
+ nts: マラソン（42.195km） · 10km · 車いす（7.3km） · 3km · 
+ ジョギング（3km）\nStart: 09:00 マラソン（42.195km · 10:20 10
+ km · 10:10 車いす（7.3km · 09:20 3km · 09:25 3km …\nVenue: 黒部
+ 市総合公園前\nEntry: 1 Dec 2026 – 28 Feb 2027 · open\nFee: マラ
+ ソン11\,000円 10km一般5\,000円 高校2\,000円 車いす（7.3km）
+ ・3km・ジョギング（3km）一般4\,000円 高校2\,000円 中学1\,
+ 500円 小学1\,000円\nCapacity: マラソン一般5\,500人・ふるさ
+ と納税300人、10km2\,000人、車いす（7.3km）15人\nTime limits: 
+ マラソン（42.195km） 6時間、関門あり · 10km 90分、関門
+ あり · 車いす（7.3km） 35分、関門あり · 3km 35分 · 3km 35
+ 分\nOrganiser: 黒部市、（公財）黒部市スポーツ協会、カ
+ ーター記念黒部名水マラソン実行委員会、（一財）富
+ 山陸上競技協会\nLast edition: 9\,239人（第43回大会）\nNotes:
+  JAAF-certified course · 全日本マラソンランキング対象 · RU
+ NNET 大会100撰\nAbout: 【8大会ぶりの1日開催！】再びお祭
+ りのような雰囲気となる会場、アツいおもてなしをマ
+ ラソンシーズン最後に体験しませんか？走る人・支え
+ る人・応援する人みんなが一体となって作り出すマラ
+ ソン大会に、出ない理由はなし！\n\nOfficial: https://www.kur
+ obe-taikyo.jp/road/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/p
+ c/competitionDetailAction.do?raceId=402414&div=1\n\nSources: RUNNET · che
+ cked 2 Dec 2026
+URL:https://www.kurobe-taikyo.jp/road/
+CATEGORIES:Marathon,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2e82e8dc075c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:TRAIL · 天城アタック35 · Shizuoka
+LOCATION:スタート：河津七滝／ゴール：今井浜海岸\, 静岡
+ 県賀茂郡河津町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 23 May 2027 · S
+ hizuoka · 静岡県賀茂郡河津町\n\nDistances: 37 km\nEvents: 約37k
+ \nVenue: スタート：河津七滝／ゴール：今井浜海岸\nEntry:
+  1 Feb – 23 Apr 2026 · closed\nCapacity: 350名（※前回実績：各
+ ウェーブ85名）\nOrganiser: 河津町トレイルレース大会実
+ 行委員会（※前回実績）\n\nOfficial: https://www.amagiattack.com
+ /\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-amagi-attack
+ -35.html\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.amagiattack.com/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-517b33e5dc9f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:HALF · 第47回スポニチ山中湖ロードレース · Yamanash
+ i
+LOCATION:山中湖村役場前交差点\, 山梨県山中湖村
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 30 May 2027 · Yama
+ nashi · 山梨県山中湖村\n\nDistances: 21.0975 km · 13.6 km\nEvents
+ : ハーフマラソン（21.0975km） · 湖畔一周（13.6km）\nStart:
+  09:15 ハーフマラソン（21.0975km · 09:30 湖畔一周（13.6km\nV
+ enue: 山中湖村役場前交差点\nEntry: 1 Dec 2026 – 28 Feb 2027 ·
+  open\nFee: ハーフマラソン7\,000円 湖畔一周6\,000円\nCapacity
+ : 10\,000人\nTime limits: ハーフマラソン（21.0975km） 2時間45
+ 分、関門8.5km地点2時間5分 · 湖畔一周（13.6km） 2時間30
+ 分、関門8.5km地点1時間50分\nOrganiser: 山中湖村、スポー
+ ツニッポン新聞社\nLast edition: 9\,891人\nNotes: ハーフマラ
+ ソンランキング対象\nAbout: ハーフマラソン（約21.0975km
+ ）、山中湖畔一周（約13.6km）の両種目で開催！ 先着で1
+ 0\,000人募集、エントリーはお早めに！ アスリートビブ
+ ス（ナンバーカード）は事前に発送します。会場最寄
+ りで乗降できる直行バスもあります！お申…\n\nOfficial: 
+ https://www.yamanakako-roadrace.com/index.php\nEntry (RUNNET): https://run
+ net.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=402574&div=1
+ \n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.yamanakako-roadrace.com/index.php
+CATEGORIES:Half Marathon,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4d6fb836ed43@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:TRAIL · 奥信濃100 · Nagano
+LOCATION:スノーリゾートロマンスの神様／旧木島平スキー
+ 場（SBCホテル前）（※前回実績）\, 長野県木島平村
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 4 – Sun 6 Jun 
+ 2027 · Nagano · 長野県木島平村\n\nDistances: 100 km · 50 km · 2
+ 5 km · 8 km\nEvents: 100k · 50k · 25k · 8k\nVenue: スノーリゾー
+ トロマンスの神様／旧木島平スキー場（SBCホテル前）
+ （※前回実績）\nOrganiser: 奥信濃100実行委員会\nNotes: Dist
+ ances from previous edition\n\nOfficial: https://okushinano100.com/\nGuide
+  (TrailRunner.jp): https://trailrunner.jp/race-detail-okushinano100.html\n
+ \nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://okushinano100.com/
+CATEGORIES:Trail & Mountain,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-97d75594af72@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:TRAIL · 2027 東尋坊愛のマラニック · Fukui
+LOCATION:坂井市 三国運動公園（スタート・ゴール）\, 福
+ 井県坂井市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 5 Jun 2027 · Fu
+ kui · 福井県坂井市\n\nDistances: 63.5 km\nEvents: ウルトラマ
+ ラソン · トレイルラン・山岳レース・クロスカントリ
+ ー・スカイランニング\nVenue: 坂井市 三国運動公園（ス
+ タート・ゴール）\nEntry: 24 Dec 2026 – 28 Feb 2027 · opens 24 D
+ ec 2026\nFee: ¥16\,000\nCapacity: 500人 ※先着順（定員になり
+ 次第、締め切り）\nOrganiser: 東尋坊愛のマラニック実行
+ 委員会事務局\nAbout: 美味しくて！楽しくて！愛されて
+ ！サア！走ろう！東尋坊は平泉寺で修行に励む文武両
+ 道に優れた僧でした。ある日、彼は平泉寺を出て三国
+ へ歩いていきました。そしてあや姫に出逢い運命の恋
+ におちたのです。東尋坊が歩いただろう路を走り、1\,00
+ 0余年前の…\n\nEntry (Sports Entry): https://www.sportsentry.ne.jp/ev
+ ent/t/107871\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107871
+CATEGORIES:Trail & Mountain,Chubu,Fukui
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a1944e08eaa9@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:24K · 第5回富士山須走五合目競走 · Shizuoka
+LOCATION:ふじあざみライン0kmポスト\, 静岡県駿東郡
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 6 Jun 
+ 2027 · Shizuoka · 静岡県駿東郡\n\nDistances: 23.6 km · 21.0975 km
+  · 20 km · 11.8 km · 10 km\nEvents: 往復の部23.6km（ウェーブ
+ スタート） · 往復の部23.6km【メディカルランナー】 · 
+ 登りの部11.8km（ウェーブスタート）\nStart: 09:20 往復の
+ 部23.6km（ウェーブスタート · 09:20 往復の部23.6km【メデ
+ ィカルランナー】 · 10:00 登りの部11.8km（ウェーブスタ
+ ート\nVenue: ふじあざみライン0kmポスト\nEntry: 1 Dec 2026 –
+  6 Apr 2027 · open\nFee: 往復の部13\,200円 登りの部11\,000円 
+ メディカルランナー4\,000円 学生の部5\,000円\nCapacity: 往
+ 復の部600名、登りの部400名\nTime limits: 往復の部23.6km（
+ ウェーブスタート） 13:30競技終了 · 往復の部23.6km【メ
+ ディカルランナー】 13:30競技終了 · 登りの部11.8km（ウ
+ ェーブスタート） 13:00競技終了\nOrganiser: 富士山須走五
+ 合目競走実行委員会\nAbout: 富士山須走五合目を目指し
+ て。スタートの標高約800m、五合目2\,000m。11.8km登ります
+ 。平均勾配約10％、最大勾配約22％！登りの部は登りっ
+ ぱなし。往復の部は五合目で折り返して急坂を下りっ
+ ぱなし。究極のスーパー坂道RUN。チャレン…\n\nOfficial: 
+ https://fujisansubashiri.jrestart.jp/\nEntry (RUNNET): https://runnet.jp/e
+ ntry/runtes/user/pc/competitionDetailAction.do?raceId=403514&div=1\nEntry 
+ (Sports Entry): https://www.sportsentry.ne.jp/event/t/107855\n\nSources: R
+ UNNET · Sports Entry · checked 2 Dec 2026
+URL:https://fujisansubashiri.jrestart.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e4eb2a06070c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:TRAIL · Nordisk Mountain Trail 第18回富士忍野高原トレイ
+ ルレース · Yamanashi
+LOCATION:忍野中学校\, 山梨県忍野村
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 6 Jun 2027 · Ya
+ manashi · 山梨県忍野村\n\nDistances: 35 km · 21.6 km · 13.2 km ·
+  4 km\nEvents: 約35km ロング · 約21.6km ミドル · 約13.2km シ
+ ョート · 約4kmファミリーラン\nStart: 07:20 約35km ロング 
+ · 07:50 約21.6km ミドル · 08:20 約13.2km ショート · 08:40 約4
+ kmファミリーラン\nVenue: 忍野中学校\nEntry: 16 Oct 2026 – 31
+  Mar 2027 · open\nFee: 35km8000円 21.6km7000円 13.2km6000円（中学35
+ 00円）ファミリーラン3\,000円\nCapacity: ロング700名、ミド
+ ル1\,000名、ショート800名、ファミリーラン300名/150組 合
+ 計2\,800名\nTime limits: 約35km ロング 最終ウエーブから8時
+ 間、関門あり · 約21.6km ミドル 最終ウエーブから6時間
+ 、関門あり · 約13.2km ショート 最終ウエーブから5時間
+ 、関門あり · 約4kmファミリーラン 50分\nOrganiser: 富士忍
+ 野高原トレイルレース大会実行委員会\nLast edition: 2766人
+ \nAbout: Mt.FUJI100フレンドシップレースシリーズ2027として
+ 開催します。給水、誘導も充実していて初心者から上
+ 級者まで楽しめる大会です。参加賞はTシャツ、フィニ
+ ッシュ後の豚汁やお蕎麦、タオルをお渡しします。親
+ 子で楽しめるファミリーラン、ふ…\n\nOfficial: https://oshi
+ notrail.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/compet
+ itionDetailAction.do?raceId=397775&div=1\nGuide (TrailRunner.jp): https://
+ trailrunner.jp/race-detail-fuji-oshino-trail.html\n\nSources: RUNNET · Tr
+ ailRunner.jp · checked 2 Dec 2026
+URL:https://oshinotrail.jp/
+CATEGORIES:Trail & Mountain,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e231f48a3863@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:TRAIL · ECHIGO COUNTRY TRAIL · Niigata
+LOCATION:おぐに森林公園\, 新潟県長岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 13 Jun 2027 · N
+ iigata · 新潟県長岡市\n\nDistances: 63 km · 22 km · 2.5 km\nEvent
+ s: 63km · 22km · 2.5km\nStart: 06:00 63km · 10:30 22km · 11:00 2.5km 
+ · 11:02 2.5km\nVenue: おぐに森林公園\nEntry: 1 Nov 2026 – 23 May
+  2027 · open\nFee: 63km1万5000円 22km9000円 2.5km4000円（小学以
+ 下2000円）※22km、2.5kmは当日申込あり（1000円増し）\nCapa
+ city: 63km500人、22km500人、2.5km200人\nTime limits: 63km 11時間30
+ 分 ※関門あり · 22km 5時間 ※関門あり\nOrganiser: 越後カ
+ ントリートレイル実行委員会\nLast edition: 735人\nAbout: 地
+ 元の人たちとの出会い、そこに伝わる生活と味を知る
+ こと。これぞまさに旅。新潟に住みたくなるそんな経
+ 験ができるレースです。\n\nOfficial: https://echigo-country-trai
+ l.net/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competition
+ DetailAction.do?raceId=401834&div=1\n\nSources: RUNNET · checked 2 Dec 20
+ 26
+URL:https://echigo-country-trail.net/
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6291a581d373@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:TRAIL · 越後カントリートレイル · Niigata
+LOCATION:おぐに森林公園\, 新潟県長岡市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 13 Jun 2027 · N
+ iigata · 新潟県長岡市\n\nDistances: 63 km · 22 km · 2.5 km\nEvent
+ s: 63k · 22k · 2.5k\nVenue: おぐに森林公園\nOrganiser: 越後カ
+ ントリートレイル実行委員会\n\nGuide (TrailRunner.jp): https:/
+ /trailrunner.jp/race-detail-echigo-country-trail.html\n\nSources: TrailRun
+ ner.jp · checked 2 Dec 2026
+URL:https://trailrunner.jp/race-detail-echigo-country-trail.html
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-717643a644d1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:TRAIL · Kaga Spa Trail Endurance 100 by UTMB® · Ishikawa
+LOCATION:石川県加賀市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 19 – Sun 20 Ju
+ n 2027 · Ishikawa · 石川県加賀市\n\nDistances: 97.4 km · 50 km ·
+  20 km\nEvents: 97.4k · ※50K/20K詳細未発表\nEntry: 20 Oct 2026 –
+  31 Mar 2027\nCapacity: 2027年大会は未発表\nOrganiser: KAGA SPA TRA
+ IL ENDURANCE 100 by UTMB®実行委員会\n\nOfficial: https://kagaspa.utm
+ b.world/ja\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-kag
+ a-spa-trail-endurance-100-by-utmb.html\n\nSources: TrailRunner.jp · check
+ ed 2 Dec 2026
+URL:https://kagaspa.utmb.world/ja
+CATEGORIES:Trail & Mountain,Chubu,Ishikawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bd242c84e713@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:TRAIL · DEEP JAPAN ULTRA 100 〜NIIGATA〜 2027 · Niigata
+LOCATION:入広瀬スポーツセンター\, 新潟県魚沼市、長岡市
+ 、三条市、加茂市、湯沢町（受付会場
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 25 – Sun 27 Ju
+ n 2027 · Niigata · 新潟県魚沼市、長岡市、三条市、加茂
+ 市、湯沢町（受付会場\n\nDistances: 160 km · 80 km · 30 km\nEve
+ nts: DEEP JAPAN160km · UONUMA80km · SUMON30km\nStart: 11:00 DEEP JAPAN16
+ 0km · 12:00 UONUMA80km · 10:00 SUMON30km\nVenue: 入広瀬スポーツ
+ センター\nEntry: 25 Sep 2026 – 26 Feb 2027 · open\nFee: 160km 52\,8
+ 00円 80km 40\,700円 30km 18\,700円 ※参加賞、傷害保険、消費
+ 税を含む。160kmは交換用のIBUKI GPS費用を含む。\nCapacity: 
+ 160km 220名 80km 220名 30km 50名\nTime limits: DEEP JAPAN160km 46時間
+ （関門あり） · UONUMA80km 24時間（関門あり） · SUMON30km 1
+ 0時間（関門あり）\nOrganiser: トレイルランナーズ\nLast ed
+ ition: 353人\nAbout: 日本の深い所（DEEP JAPAN）手付かずの自
+ 然の中に入り、自分の深い所を見つめ、なぜ生きるの
+ か、その答えとなる人生の地図を描いていただけるよ
+ うな絶対的な経験を提供。是非ご参加ください！\n\nOffi
+ cial: https://deepjapanultra.com/\nEntry (RUNNET): https://runnet.jp/entry
+ /runtes/user/pc/competitionDetailAction.do?raceId=397523&div=1\nEntry (RUN
+ NET · ペーサー枠): https://runnet.jp/entry/runtes/user/pc/competitio
+ nDetailAction.do?raceId=400633&div=1\nGuide (TrailRunner.jp): https://trai
+ lrunner.jp/race-detail-deep-japan-ultra-100-niigata.html\n\nSources: RUNNE
+ T · TrailRunner.jp · checked 2 Dec 2026
+URL:https://deepjapanultra.com/
+CATEGORIES:Trail & Mountain,Chubu,Niigata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-028abf3307f6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:TRAIL · 貝月山白龍トレイルラン · Gifu
+LOCATION:岐阜県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 3 Jul 2027 · Gi
+ fu · 岐阜県\n\nDistances: 22 km · 11 km · 3 km\nEvents: 22k · 11k 
+ · 3k\nEntry: 15 Jun – 15 Jun 2026 · closed\nFee: 20km 9\,300円／10km
+  6\,800円／3km 1\,000円\nOrganiser: NPO法人 日本トレイルラン
+ サーキット協議会／貝月山白龍トレイルラン実行委員
+ 会\n\nOfficial: https://www.actrep-sports.com/kaidukiyama-hakuryu-trailru
+ n/\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-kaizukiyama
+ -hakuryu-trail-run.html\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.actrep-sports.com/kaidukiyama-hakuryu-trailrun/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c63711dc80b5@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:TRAIL · つるぎ山麓トレイルdu上市 · Toyama
+LOCATION:富士化学スポーツパーク丸山（フジスポ）\, 富山
+ 県上市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 4 Jul 2027 · To
+ yama · 富山県上市\n\nDistances: 56 km · 24 km · 15 km · 1.5 km\nE
+ vents: 56k · 24k · 15k · 親子1.5k\nVenue: 富士化学スポーツパ
+ ーク丸山（フジスポ）\nOrganiser: つるぎ山麓トレイル実
+ 行委員会\nNotes: Distances from previous edition\n\nOfficial: https://
+ www.kamiichmaranik.com/\nGuide (TrailRunner.jp): https://trailrunner.jp/ra
+ ce-detail-tsurugi-sanroku-trail-du-kamiichi.html\n\nSources: TrailRunner.j
+ p · checked 2 Dec 2026
+URL:https://www.kamiichmaranik.com/
+CATEGORIES:Trail & Mountain,Chubu,Toyama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ae16715775da@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:TRAIL · ROUND GIRLS 100 · Shizuoka
+LOCATION:富士山こどもの国\, 静岡県
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 9 – Sun 11 Jul
+  2027 · Shizuoka · 静岡県\n\nDistances: 160.9 km · 100 km · 40 km 
+ · 20 km\nEvents: 100mile · 100k · 40k · 20k\nVenue: 富士山こども
+ の国\nOrganiser: ROUND GIRLS 100 実行委員会\nNotes: Distances from 
+ previous edition\n\nOfficial: https://www.rh-track.com/roundgirls100/\nGui
+ de (TrailRunner.jp): https://trailrunner.jp/race-detail-round-girls-100.ht
+ ml\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.rh-track.com/roundgirls100/
+CATEGORIES:Trail & Mountain,Chubu,Shizuoka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-da34a9c86f4e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:TRAIL · OSJ ONTAKE100 · Nagano
+LOCATION:松原スポーツ公園（受付・スタート・フィニッシ
+ ュ）\, 長野県木曽郡王滝村
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 17 – Sun 18 Ju
+ l 2027 · Nagano · 長野県木曽郡王滝村\n\nDistances: 160.9 km · 
+ 100 km\nEvents: 100mile · 100k\nVenue: 松原スポーツ公園（受付
+ ・スタート・フィニッシュ）\nEntry: 23 Nov 2026 – 13 Jun 202
+ 7\nFee: 100マイル 23\,000円／100K 21\,000円（一般枠。傷害保
+ 険・駐車場またはシャトルバス・記念品込み）\nCapacity:
+  100マイル 200名／100K 1\,200名\nOrganiser: 有限会社パワース
+ ポーツ（大会事務局：OSJ ONTAKE100大会事務局）\n\nOfficial:
+  https://www.outdoorsportsjapan.com/trail/ontake100/\nGuide (TrailRunner.j
+ p): https://trailrunner.jp/race-detail-osj-ontake100.html\n\nSources: Trai
+ lRunner.jp · checked 2 Dec 2026
+URL:https://www.outdoorsportsjapan.com/trail/ontake100/
+CATEGORIES:Trail & Mountain,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-66da8cead136@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:TRAIL · 第14回 奥飛騨トレイルラン · Gifu
+LOCATION:ひだ流葉スキー場 駐車場（スタート＆ゴール）\,
+  岐阜県飛騨市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 1 Aug 2027 · Gi
+ fu · 岐阜県飛騨市\n\nDistances: 30 km · 28 km · 12 km · 10 km ·
+  5 km · 3.5 km\nEvents: トレイルラン・山岳レース・クロス
+ カントリー・スカイランニング · 10Km · 30Km · 5Km未満\nS
+ tart: check-in from 07:00\nVenue: ひだ流葉スキー場 駐車場（ス
+ タート＆ゴール）\nEntry: 24 May 2026 – 10 Jul 2027 · open\nFee:
+  ¥1\,000–¥10\,000\nCapacity: 各300人 ※定員になり次第、締
+ め切り\nOrganiser: 日本トレイルランサーキット実行委員
+ 会\nAbout: 第14回 奥飛騨トレイルラン(岐阜県 ひだ流葉ス
+ キー場 駐車場（スタート＆ゴール）、2027年8月1日(日)
+ 開催)の開催情報とエントリー方法。\n\nOfficial: https://www
+ .actrep-sports.com/okuhida-trailrun/\nEntry (Sports Entry): https://www.sp
+ ortsentry.ne.jp/event/t/107907\nEntry (e-moshicom): https://moshicom.com/1
+ 58493\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-okuhida-
+ trail-run.html\n\nSources: Sports Entry · e-moshicom · TrailRunner.jp ·
+  checked 2 Dec 2026
+URL:https://www.actrep-sports.com/okuhida-trailrun/
+CATEGORIES:Trail & Mountain,Chubu,Gifu
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-13dbab07fff4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:FULL · MGC マラソングランドチャンピオンシップ · 
+ Aichi
+LOCATION:愛知県・名古屋市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 3 Oct 20
+ 27 · Aichi · 愛知県\n\nDistances: 42.195 km\nVenue: 愛知県・名
+ 古屋市\nDoubles as: ロサンゼルス2028オリンピック競技大
+ 会 日本代表選手選考競技会\nNotes: JAAF calendar\n\nOfficial: h
+ ttps://www.mgc42195.jp/mgc/\nJAAF: https://www.jaaf.or.jp/competition/deta
+ il/2117/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.mgc42195.jp/mgc/
+CATEGORIES:Elite & Championships,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-58f24c2a4b34@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:TRAIL · 松平天下トレイルラン · Aichi
+LOCATION:松平郷まつり広場（スタート・フィニッシュ）\, 
+ 愛知県豊田市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 23 Oct 2027 · A
+ ichi · 愛知県豊田市\n\nDistances: 30 km · 15 km · 5.4 km\nEvents:
+  30k · 15k · 5.4k\nVenue: 松平郷まつり広場（スタート・フ
+ ィニッシュ）\nEntry: 7 Oct – 7 Oct 2027 · opens 7 Oct 2027\nFee: 
+ 30km 10\,000円／15km 8\,000円／5.4km 3\,000円（親子で）\nOrganis
+ er: NPO法人日本トレイルランサーキット協議会\n\nOfficial:
+  https://www.actrep-sports.com/matsudaira-tenka-trailrun/\nGuide (TrailRun
+ ner.jp): https://trailrunner.jp/race-detail-matsudaira-tenka-trailrun.html
+ \n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.actrep-sports.com/matsudaira-tenka-trailrun/
+CATEGORIES:Trail & Mountain,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

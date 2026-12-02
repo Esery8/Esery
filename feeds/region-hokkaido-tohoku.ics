@@ -1,0 +1,1742 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Hokkaido & Tohoku
+NAME:JR27 · Hokkaido & Tohoku
+X-WR-CALDESC:All confirmed races in Hokkaido & Tohoku. Running events in Ja
+ pan during 2027 compiled from RUNNET · Sports Entry · e-moshicom · LAWS
+ ON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+DESCRIPTION:All confirmed races in Hokkaido & Tohoku. Running events in Jap
+ an during 2027 compiled from RUNNET · Sports Entry · e-moshicom · LAWSO
+ N DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#4A6FD0
+X-APPLE-CALENDAR-COLOR:#4A6FD0
+BEGIN:VEVENT
+UID:jr27-fb31dd337ecf@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:RUN · 新春いわぬま初日の出マラソン2027 · Miyagi
+LOCATION:いわぬまひつじ村\, 宮城県岩沼市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nFri 1 Jan 
+ 2027 · Miyagi · 宮城県岩沼市\n\nEvents: 新春いわぬま初日
+ の出マラソン2027\nStart: check-in from 05:50\nVenue: いわぬまひ
+ つじ村\nEntry: 1 Oct – 25 Dec 2026 · open\nFee: ¥2\,027\nOrganiser:
+  七転八起.net（ナナコロビヤオキドットネット）\nAbout: 
+ 謹賀新年！新春いわぬま初日の出マラソン 広い海の水
+ 平線から昇る２０２７年の初日の出を拝むイベントで
+ す。防潮堤の上を夜明け前に走り出し、初日の出を拝
+ んで（折り返し）ゴール地点に戻ります。 お年玉賞と
+ して、縁起の良い「七転八起簡易タオル」を全…\n\nEntr
+ y (e-moshicom): https://moshicom.com/155070\n\nSources: e-moshicom · chec
+ ked 2 Dec 2026
+URL:https://moshicom.com/155070
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bce83e12c271@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EKIDEN · 2027鏡石NY駅伝・ロードレース大会 · Fukushim
+ a
+LOCATION:福島県岩瀬郡鏡石町緑町199
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSat 9 Jan 202
+ 7 · Fukushima · 福島県岩瀬郡鏡石町\n\nDistances: 5 km · 3.5 km
+  · 3 km · 1.7 km\nEvents: [ロードレース]①未就学児・親子 8
+ 00m(トラック種目) · [ロードレース]②小学生1.2.3年生男
+ 子1\,5km · [ロードレース]③小学生1.2.3年生女子 1.5km · [
+ ロードレース]④小学生4.5.6年生男子 1.5km · [ロードレー
+ ス]⑤小学生4.5.6年生女子 1.5km · [ロードレース]⑥中学
+ 生男子 3.0…\nStart: check-in from 07:45\nEntry: 2 Dec 2026 – 2 Jan 
+ 2027 · open\nFee: ¥2\,000–¥11\,000\nOrganiser: III F（スリーエ
+ フ）\nAbout: 毎年恒例！今年で7回目の開催となるNY駅伝
+ ・ロードレース大会 今年はゲストランナーとして、積
+ 水化学女子陸上部所属/現800m日本記録保持者、久保凛選
+ 手! 福島へ来てくれます！！ 年明けの走り始めにぜひ
+ ご参加ください！！主催 合同会社III…\n\nEntry (e-moshicom)
+ : https://moshicom.com/159061\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/159061
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-05a8a61cc7cb@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:16K · 大船渡新春ロードレース大会2027 · Iwate
+LOCATION:大船渡市民体育館前\, 岩手県大船渡市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 10 Jan
+  2027 · Iwate · 岩手県大船渡市\n\nDistances: 16.1 km · 10 km · 
+ 5 km\nEvents: 10マイルロードレース（16.094km） · 10kmロード
+ レース · 5kmロードレース\nStart: 09:00 10マイルロードレ
+ ース（16.094km · 09:05 10kmロードレース · 09:07 5kmロードレ
+ ース\nVenue: 大船渡市民体育館前\nEntry: 1 Sep – 13 Nov 2026 
+ · closed\nFee: 一般5\,000円、高校生3\,000円\nTime limits: 10マ
+ イルロードレース（16.094km） 1時間40分 ※関門10.8km地点1
+ 時間06分 · 10kmロードレース 1時間 · 5kmロードレース 30
+ 分 · 5kmロードレース 30分\nOrganiser: 一般財団法人岩手陸
+ 上競技協会 大船渡新春ロードレース大会実行委員会\nLa
+ st edition: 1\,133名\nNotes: JAAF-certified course\nAbout: 岩手県の
+ 陸上シーズン幕開けを告げるこの大会。潮風薫る、こ
+ こ大船渡を走ってみませんか？皆様のご参加お待ちし
+ ております！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/
+ pc/competitionDetailAction.do?raceId=396996&div=1\n\nSources: RUNNET · ch
+ ecked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396996&div=1
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-20c7cc672bfd@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:RUN · 第16回 150分耐久ラン大会 in 名取市サイクル
+ スポーツセンター · Miyagi
+LOCATION:名取市閖上東須賀2-20 名取市サイクルスポーツセ
+ ンター\, 宮城県名取市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 10 Jan
+  2027 · Miyagi · 宮城県名取市\n\nFormat: 1 h\nEvents: 耐久レー
+ ス\nStart: check-in from 08:00\nVenue: 名取市閖上東須賀2-20 名
+ 取市サイクルスポーツセンター\nEntry: 1 Nov – 22 Dec 2026 
+ · open\nFee: ¥3\,000–¥12\,000\nCapacity: ［A・B］800名（駅伝30
+ チーム・1チームの人数は、募集人員800名の中に含みま
+ す） ［C］200名（リレー40チーム・1チーム最大5名は、
+ 募集人員200名の中に含みます）\nOrganiser: 宮城県トライ
+ アスロン協会\nAbout: 潮風を感じながら駆け巡る全長約4
+ キロのサイクリングロード。\n\nOfficial: http://triathlon-7.ma
+ in.jp\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107671\
+ nEntry (e-moshicom): https://moshicom.com/156878\n\nSources: Sports Entry 
+ · e-moshicom · checked 2 Dec 2026
+URL:http://triathlon-7.main.jp
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d3d41b72e27d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:TRAIL · なよろサンピラースノーマラソン · Hokkaido
+LOCATION:北海道立サンピラーパーク・サンピラー交流館
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 17 Jan 2027 · H
+ okkaido · 北海道名寄市\n\nDistances: 10 km · 6 km · 2 km\nEvents:
+  10k · 6k · 2k\nVenue: 北海道立サンピラーパーク・サンピ
+ ラー交流館\nFee: 小学生500円／中学生・高校生1\,000円／
+ 一般3\,000円\nOrganiser: なよろサンピラースノーマラソン
+ 大会実行委員会\n\nOfficial: https://sites.google.com/view/snow-mara
+ thon/details\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-n
+ ayoro-sunpillar-snow-marathon.html\n\nSources: TrailRunner.jp · checked 2
+  Dec 2026
+URL:https://sites.google.com/view/snow-marathon/details
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-276c7ae31d68@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TRAIL · 第13回北海道スノーマラソン大会 · Hokkaido
+LOCATION:学校法人八紘学園北海道農業専門学校 特設コー
+ ス
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 31 Jan 2027 · H
+ okkaido · 北海道札幌市\n\nDistances: 10 km · 3 km\nEvents: 10ｋ
+ ｍ · 3ｋｍ一般 · 3ｋｍ小中学生\nStart: check-in from 08:30\nV
+ enue: 学校法人八紘学園北海道農業専門学校 特設コース\
+ nEntry: 1 Nov – 18 Dec 2026 · open\nFee: ¥1\,000–¥4\,000\nCapacity:
+  510人\nOrganiser: NPO法人ランナーズサポート北海道\nAbout: 
+ 運動不足になりがちなこの季節。 真冬の雪道3ｋｍ、10
+ ｋｍのランニングを楽しむ大会です。冬の北海道はス
+ ノーマラソンです！！ 八紘学園北海道農業専門学校特
+ 設コースを思い切り走ってみませんか？ 3㎞コースと10
+ ㎞コース。平坦なルートを基調に適…\n\nEntry (e-moshicom):
+  https://moshicom.com/155625\nGuide (TrailRunner.jp): https://trailrunner.
+ jp/race-detail-hokkaido-snow-marathon.html\n\nSources: e-moshicom · Trail
+ Runner.jp · checked 2 Dec 2026
+URL:https://moshicom.com/155625
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fb6310753672@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:TRAIL · 第1回 北海道大沼アイスラン2027(本開催) · H
+ okkaido
+LOCATION:北海道亀田郡七飯町大沼町206-1 大沼国定公園 YUKAR
+ Aパーキング
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 31 Jan 2027 · H
+ okkaido · 北海道亀田郡七飯町\n\nDistances: 10 km · 3 km\nEvents
+ : 10kmコース（ロング） · 3㎞コース（ショート） · 500m
+ コース（kids）（子供本人） · 500mコース（kids）（引率
+ 保護者）\nVenue: 北海道亀田郡七飯町大沼町206-1 大沼国
+ 定公園 YUKARAパーキング\nEntry: 1 Nov 2026 – 15 Jan 2027 · open
+ \nFee: ¥500–¥4\,950\nOrganiser: 大沼アイスラン実行委員会\n
+ About: 冬だけに現れる、特別なランニングフィールド…
+ それは、凍った湖の上。2025年、2026年のトライアル大会
+ を経て、多くのランナーの声と地域の皆さまの支えに
+ より、「大沼アイスラン」は2027年、いよいよ本大会と
+ して開催します。舞台は、北海道…\n\nOfficial: https://yuka
+ ra.jp/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107581
+ \nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-onuma-ice-run
+ .html\n\nSources: Sports Entry · TrailRunner.jp · checked 2 Dec 2026
+URL:https://yukara.jp/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-c4fb7a603465@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:10K · 第12回 館ヶ森ごっつおマラソン · Iwate
+LOCATION:花と泉の公園\, 岩手県一関市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 7 Feb 
+ 2027 · Iwate · 岩手県一関市\n\nDistances: 11.5 km · 5 km · 2.5 k
+ m\nEvents: 11.5km（高校生以上）コース：花と泉の公園ごっ
+ つお券付 · 5km（高校生以上）コース：花と泉の公園ご
+ っつお券付 · 2.5km（中学生）コース：花と泉の公園ご
+ っつお券付 · 2.5km（小学生以下）コース：花と泉の公
+ 園ごっつお券付 · 2.5km（親子２名）コース：花と泉の
+ 公園ごっつお券付 · 11.5km（高校生以上）コース：【…\
+ nStart: check-in from 07:30\nVenue: 花と泉の公園\nEntry: 1 Oct – 3
+ 1 Dec 2026 · open\nFee: ¥2\,000–¥7\,000\nOrganiser: エコール館
+ ヶ森\nAbout: 高低差200mを駆け上がれ！第12回館ヶ森ごっ
+ つおマラソン！ 美味しい食事やお土産が付いた特典盛
+ り沢山なマラソン大会です。 毎年本気で早さを競うラ
+ ンナーさんや仮装を行ったランナーさんがいるなどレ
+ ベルを問わず楽しめる、地元手作りのマラソン大…\n\nO
+ fficial: https://www.arkfarm.co.jp/category/news/ecole-tategamori/\nEntry 
+ (e-moshicom): https://moshicom.com/153937\n\nSources: e-moshicom · checke
+ d 2 Dec 2026
+URL:https://www.arkfarm.co.jp/category/news/ecole-tategamori/
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-64287f657764@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:XC · 第54回田尻クロスカントリー大会 · Miyagi
+LOCATION:大崎市田尻総合体育館\, 宮城県大崎市
+DESCRIPTION:TRACK\, XC & TIME TRIALS · 記録会・クロスカントリ
+ ー\nSun 7 Feb 2027 · Miyagi · 宮城県大崎市\n\nDistances: 10 km ·
+  5 km · 3 km · 2.5 km\nEvents: ②10ｋｍ 一般 · ①10ｋｍ 高校
+ 生 · ③5ｋｍ 高校生 · ④5ｋｍ 一般 · ⑤3ｋｍ 壮年男
+ 子 · ⑥3ｋｍ 中学男子 · ⑦2.5ｋｍ 小学男子 · ⑧3ｋｍ 
+ 一般女子 · ⑨3ｋｍ 高校女子 · ⑩3ｋｍ 中学女子\nStart:
+  check-in from 08:30\nVenue: 大崎市田尻総合体育館\nEntry: 20 Nov
+  2026 – 6 Jan 2027 · open\nFee: ¥700–¥3\,500\nOrganiser: 田尻ク
+ ロスカントリー大会実行委員会\nAbout: 宮城県大崎市か
+ ら飛び交うマガンたちを眺めながら冬のレースを楽し
+ みましょう！ 東北では数少ない冬季開催のランニング
+ 大会「田尻クロスカントリー大会」。 練習の成果を試
+ したい方から、冬のレースに挑戦したい方まで皆さん
+ の参加をお待ちしています。…\n\nEntry (e-moshicom): https://
+ moshicom.com/155579\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/155579
+CATEGORIES:Track\, XC & Time Trials,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4f41e3b82902@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:FULL · 別海アイスマラソン2027 Betsukai IceMarathon 2027 
+ · Hokkaido
+LOCATION:尾岱沼ふれあいキャンプ場より北へ約1.5km (1.5km no
+ rth of "Odaito Fureai Camps…\, 北海道野付郡別海町
+DESCRIPTION:MARATHON · フルマラソン\nSun 14 Feb 2027 · Hokkaido · 
+ 北海道野付郡別海町\n\nDistances: 42.195 km · 41.8 km · 16.1 km 
+ · 4.2 km\nEvents: IceSeaMan 42km（26miles） · IceSeaMan Relay 42km（2
+ 6miles） · Northern Tri 16km（10miles） · Northern Tri Relay 16km（1
+ 0miles） · Ice Tri18over 4.2km（2.6miles） · Ice Tri6-12yrs…\nStart
+ : check-in from 07:00\nVenue: 尾岱沼ふれあいキャンプ場より
+ 北へ約1.5km (1.5km north of "Odaito Fureai Campsite")\nEntry: 1 Aug 202
+ 6 – 17 Jan 2027 · open\nFee: 無料–¥60\,000\nOrganiser: athlonia\nA
+ bout: 日本初！陸地を一度も走らない氷上マラソン！ マ
+ イナス20℃の世界で走るというアドベンチャー体験！ 
+ 人間はどこまでタフになれるのか!? 新たな挑戦をして
+ みよう！！ Japan's first! An ice marathon that ne…\n\nOfficial: htt
+ ps://icemarathon.jp/\nEntry (e-moshicom): https://moshicom.com/150274\n\nS
+ ources: e-moshicom · checked 2 Dec 2026
+URL:https://icemarathon.jp/
+CATEGORIES:Marathon,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-25ce5f4aa879@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:RUN · 第7回 居酒屋亀たろマラソン · Miyagi
+LOCATION:居酒屋亀たろ\, 宮城県岩沼市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 14 Feb
+  2027 · Miyagi · 宮城県岩沼市\n\nEvents: 居酒屋亀たろマラ
+ ソン（一般） · 居酒屋亀たろマラソン（お友達参加） 
+ · 居酒屋亀たろマラソン（親子参加）\nStart: check-in from 
+ 09:00\nVenue: 居酒屋亀たろ\nEntry: 8 Nov 2026 – 31 Jan 2027 · ope
+ n\nFee: ¥3\,600–¥3\,900\nOrganiser: 七転八起.net（ナナコロビ
+ ヤオキドットネット）\nAbout: 走って良し、食べて良し
+ 、極めつけに飲んでも良し！居酒屋マラソン大会です
+ 。 走る！美味しい！気持ちいい！を一度に満たすイベ
+ ントです。 今回は景品争奪の競争指定コース（約10～11
+ km）あり！恒例の自由なフリーコースもあります。 ゴ
+ ール後は…\n\nEntry (e-moshicom): https://moshicom.com/157295\n\nSour
+ ces: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/157295
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-231329bc2d56@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:TRAIL · 別海アイスマラソン · Hokkaido
+LOCATION:尾岱沼ふれあいキャンプ場北約1.5km・野付湾氷上\
+ , 北海道別海町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 14 Feb 2027 · H
+ okkaido · 北海道別海町\n\nDistances: 42.195 km · 16 km · 4.2 km\n
+ Events: 42k · 16k · 4.2k\nVenue: 尾岱沼ふれあいキャンプ場北
+ 約1.5km・野付湾氷上\nEntry: 1 Aug 2026 – 31 Jan 2027\nFee: 42km 
+ 個人36\,000円／リレー60\,000円、16km 個人24\,000円／リレー
+ 40\,000円、4.2km 2\,500〜10\,000円\nOrganiser: 別海アイスマラ
+ ソン実行委員会\n\nOfficial: https://icemarathon.info/\nGuide (Trail
+ Runner.jp): https://trailrunner.jp/race-detail-betsukai-ice-marathon.html\
+ n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://icemarathon.info/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8cd39c8b7787@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:EKIDEN · 第3回 Ark館ヶ森ごっつお駅伝 · Iwate
+LOCATION:Ark館ヶ森\, 岩手県一関市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Feb 20
+ 27 · Iwate · 岩手県一関市\n\nEvents: 第3回Ark館ヶ森ごっつ
+ お駅伝（１チーム4名）\nStart: check-in from 07:00\nVenue: Ark館
+ ヶ森\nEntry: 1 Oct 2026 – 20 Jan 2027 · open\nFee: ¥24\,000\nOrganis
+ er: エコール館ヶ森\nAbout: 高低差200ｍの館ヶ森高原を駆
+ け抜けよう！ 第３回の開催となります「Ark館ヶ森ごっ
+ つお駅伝」は、美味しい食事と、お土産チケット、Ark
+ 館ヶ森生産品のお振舞いが付いた特典盛り沢山な駅伝
+ 大会です。さらに、今回の優勝チームには、館ヶ森高
+ 原豚…\n\nEntry (e-moshicom): https://moshicom.com/153703\n\nSources: e
+ -moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/153703
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1a3d69164348@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:RUN · 2027年冬のティラノサウルス大運動会 in 大空
+ 町 · Hokkaido
+LOCATION:網走湖氷上特設コース（予定）\, 北海道網走郡大
+ 空町
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 21 Feb
+  2027 · Hokkaido · 北海道網走郡大空町\n\nEvents: たまご（
+ 未就学児） · 幼獣（小学生） · 成獣（中・高校生） ·
+  成獣（大人・49歳以下） · 成獣（大人・50歳以上）\nSta
+ rt: check-in from 08:30\nVenue: 網走湖氷上特設コース（予定）
+ \nEntry: 8 Nov 2026 – 7 Feb 2027 · open\nFee: 無料–¥2\,000\nCapaci
+ ty: 100人\nOrganiser: 大空町ティラノサウルスレース実行委
+ 員会\nAbout: ＼恐竜たちよ、再び氷上に集結せよ！！／ 2
+ 027年冬のティラノサウルス大運動会 in 大空町 開催決定
+ ！ 日時：2027年2月21日（日）10:00〜 場所：女満別湖畔 
+ 網走湖氷上特設コース（予定） 凍った網走湖の上を、
+ ティラノサウルスた…\n\nOfficial: https://www.instagram.com/ozor
+ a.trex/\nEntry (e-moshicom): https://moshicom.com/157805\n\nSources: e-mos
+ hicom · checked 2 Dec 2026
+URL:https://www.instagram.com/ozora.trex/
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-486adbbbb50b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FULL · フラの街 いわきを翔ける 風になれ!第18回い
+ わきサンシャインマラソン · Fukushima
+LOCATION:いわき陸上競技場（42.195km）、小名浜港アクアマ
+ リンパーク（その他）\, 福島県いわき市
+DESCRIPTION:MARATHON · フルマラソン\nSun 28 Feb 2027 · Fukushima ·
+  福島県いわき市\n\nDistances: 42.195 km · 10 km · 5 km · 2 km\nE
+ vents: 42.195km · 10km · 5km · 2km · 2km親子\nStart: 09:00 42.195km 
+ · 09:15 10km · 09:24 5km · 09:05 2km · 08:45 2km親子 …\nVenue: い
+ わき陸上競技場（42.195km）、小名浜港アクアマリンパー
+ ク（その他）\nEntry: 11 Sep – 15 Oct 2026 · closed\nFee: 42.195km
+  9\,000円、一般（10km・5km）4\,500円、高校2\,000円、小中学
+ 1\,500円、親子4\,000円 ※オリジナルナンバーカード＋200
+ 円、駐車場代（フルマラソン）＋500円、寄附＋500円\nCap
+ acity: 42.195km 5\,000人、10km 1\,100人、5km 500人、2km 400人、2km
+ 親子小学1・2年と親600人（300組）、2km親子小学3・4年と
+ 親400人（200組）\nTime limits: 42.195km 6時間、関門あり · 10k
+ m 1時間30分\nOrganiser: いわきサンシャインマラソン実行
+ 委員会、（一財）福島陸上競技協会\nLast edition: 7\,758人\
+ nNotes: JAAF-certified course · 全日本マラソンランキング対
+ 象 · RUNNET 大会100撰\nAbout: いわきサンシャインマラソン
+ は、地域色あふれる沿道応援が魅力的な、福島県唯一
+ の公認フルマラソン大会です。いわき市自慢の銘菓や
+ 特産品が給水所に勢揃い。 輝く海と太陽を感じながら
+ 、「フラの街いわき」を翔け抜けてみませんか？\n\nOffi
+ cial: https://iwaki-marathon.jp\nEntry (RUNNET): https://runnet.jp/entry/r
+ untes/user/pc/competitionDetailAction.do?raceId=396154&div=1\n\nSources: R
+ UNNET · checked 2 Dec 2026
+URL:https://iwaki-marathon.jp
+CATEGORIES:Marathon,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4399bfed7f3c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:TRAIL · SPORTS ENTRY · Miyagi
+LOCATION:女川町 WACK 女川スタジアム\, 宮城県女川町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 5 Mar 2027 · Mi
+ yagi · 宮城県女川町\n\nEvents: ウルトラマラソン · トレ
+ イルラン・山岳レース・クロスカントリー・スカイラ
+ ンニング\nVenue: 女川町 WACK 女川スタジアム\nEntry: 23 Nov 
+ – 7 Dec 2026\nFee: ［100mile］42\,000円 ［110km］33\,000円 ［72km
+ ］25\,000円 ［36km］18\,000円 ［16km］13\,000円 ［ペーサー］
+ 15\,000円 ［1.5km］5\,500円 ※参加費に女川スタジアムの施
+ 設利用料や傷害保険料を含みます。 また、参加費の一
+ 部は女川町の復興…\nCapacity: 100mile 200名程度 110km 120名
+ 程度 72km 120名程度 36km 50名程度 16km 50名程度 小中学生1.5
+ km（ロード） 30名程度 ※定員になり次第、締切り\n\nOffi
+ cial: https://onagawa-100trails-running.com/\nEntry (Sports Entry): https:
+ //www.sportsentry.ne.jp/event/t/107839\n\nSources: Sports Entry · checked
+  2 Dec 2026
+URL:https://onagawa-100trails-running.com/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-224975a3afe7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:TRAIL · 女川100TRAILS · Miyagi
+LOCATION:宮城県牡鹿郡女川町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nFri 5 – Sun 7 Mar 
+ 2027 · Miyagi · 宮城県牡鹿郡女川町\n\nDistances: 160.9 km · 10
+ 5 km · 70 km · 35 km · 16 km\nEvents: 100mile · 105k · 70k · 35k · 
+ 16k\nEntry: 16 Dec 2025 – 9 Feb 2026 · closed\nCapacity: 100mile 120名
+ ／105km 120名／70km 120名／35km 50名／16km 50名※前回実績\nOr
+ ganiser: 女川100TRAILS実行委員会\n\nOfficial: https://onagawa-100tr
+ ails-running.com/\nGuide (TrailRunner.jp): https://trailrunner.jp/race-det
+ ail-onagawa-100-trails.html\n\nSources: TrailRunner.jp · checked 2 Dec 20
+ 26
+URL:https://onagawa-100trails-running.com/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-47cf9452fe5d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:HALF · 第5回 台原森林公園マラソン · Miyagi
+LOCATION:台原森林公園内 ※種目によりスタート地点は異
+ なります（スタート時間になりましたらスタッフが誘
+ 導します。）\, 宮城県仙台市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSat 6 Mar 2027 · Miyag
+ i · 宮城県仙台市\n\nDistances: 30 km · 21.0975 km · 10 km · 5 km
+ \nEvents: 30km · 21km · 10km · 5km\nStart: 10:05 30km · 10:00 21km · 
+ 09:00 10km · 09:05 5km\nVenue: 台原森林公園内 ※種目により
+ スタート地点は異なります（スタート時間になりまし
+ たらスタッフが誘導します。）\nEntry: 16 Oct 2026 – 23 Feb 
+ 2027 · open\nFee: 30km 6000円 21km 5000円 10km 4000円 5km 3500円\nCap
+ acity: 30km 200人・21km 200人・10km 200人・5km 100人\nTime limits: 
+ 30km 4時間30分 · 21km 3時間30分 · 10km 1時間40分 · 5km 50分\n
+ Organiser: NPO法人日本ライフロングスポーツ協会\nLast editi
+ on: 800名\nAbout: 市街地の中にあり森林浴も楽しめる台原
+ 森林公園にて「台原森林公園マラソン」を開催致しま
+ す。 変化にとんだコースを存分にお楽しみください。\
+ n\nOfficial: https://sendainoharashinrin.jimdofree.com/\nEntry (RUNNET): h
+ ttps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=40
+ 2913&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/10
+ 7554\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://sendainoharashinrin.jimdofree.com/
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e5a78dc11162@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:FULL · THE CHALLENGE RACE SENDAI 2 · Miyagi
+LOCATION:名取市サイクルスポーツセンター\, 宮城県名取市
+DESCRIPTION:MARATHON · フルマラソン\nSat 6 Mar 2027 · Miyagi · 宮
+ 城県名取市\n\nDistances: 42.195 km · 21.0975 km · 10 km · 5 km · 
+ 1.6 km\nEvents: フルマラソン · ハーフマラソン · 10km · 5km
+  · 1マイル · 【R.LEAGUE登録者】フルマラソン · 【R.LEAGUE
+ 登録者】ハーフマラソン · 【R.LEAGUE登録者】10km · 【R.L
+ EAGUE登録者】5km · 【R.LEAGUE登録者】1マイル\nStart: check-in
+  from 08:00\nVenue: 名取市サイクルスポーツセンター\nEntry: 
+ 27 May 2026 – 2 Mar 2027 · open\nFee: ¥3\,000–¥11\,000\nOrganiser: 
+ YAGI\nNotes: JAAF-certified course\nAbout: 宮城・仙台で開催の日
+ 本陸連公認レース！フルマラソン・ハーフマラソン・10
+ K・5K・1マイルで開催！申込規約をご一読の上、エント
+ リーをお願いします。＜大会の4つの特徴＞①記録更新
+ の徹底サポート種目は1マイル・5km・10km・ハーフマラソ
+ ン…\n\nOfficial: https://race.rdc-run.com/series/sendai\nEntry (Sports 
+ Entry): https://www.sportsentry.ne.jp/event/t/105823\nEntry (e-moshicom): 
+ https://moshicom.com/147488\nEntry (LAWSON DO! SPORTS): https://do.l-tike.
+ com/app/dss/race/detail?acd=HOKTYPNXgKz\n\nSources: Sports Entry · e-mosh
+ icom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/sendai
+CATEGORIES:Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-8da2fd0e50d4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:HALF · 第10回いしのまき復興マラソン · Miyagi
+LOCATION:セイホクパーク石巻（石巻市総合運動公園）\, 宮
+ 城県石巻市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 14 Mar 2027 · Miya
+ gi · 宮城県石巻市\n\nDistances: 21.0975 km · 10 km · 5 km · 2 km
+ \nEvents: ハーフマラソン · 10km · 5km · 2km（中学生） · 2k
+ m（小学生） · ファミリーA：2km · ファミリーB：2km\nStar
+ t: 09:00 ハーフマラソン · 10:00 10km · 10:20 5km · 09:20 2km（
+ 中学生 · 09:30 2km（小学生 …\nVenue: セイホクパーク石巻
+ （石巻市総合運動公園）\nEntry: 8 Oct 2026 – 8 Jan 2027 · ope
+ n\nFee: ハーフマラソン 6\,600円 10km 5\,600円（高校生3\,000
+ 円） 5km 4\,600円（高校生2\,000円） 2km 2\,000円 ファミリー
+ A・ファミリーB 4\,000円\nCapacity: ハーフマラソンの部 1\,7
+ 00人 10kmの部 1\,000人 5kmの部 400人 2kmの部 400人 ファミリ
+ ーA＆B 150組300人\nTime limits: ハーフマラソン 12時00分競技
+ 終了（3時間00分） 第1関門6.7km付近10時00分 第2関門13.5km
+ 付近10時57分 第3関門16.8km付近11時25分 · 10km 11時40分競技
+ 終了（1時間40分） · 5km 11時20分競技終了（1時間） · 2km
+ （中学生） 9時50分競技…\nOrganiser: いしのまき復興マラ
+ ソン実行委員会\nLast edition: 3\,000人\nAbout: 東日本大震災
+ から復興した石巻の姿を全国に発信するとともに、全
+ 国の被災地の復興を祈念、応援することを目的に「あ
+ つまろう・たのしもう・きずなラン」をキャッチフレ
+ ーズとし、ランナーの参加はもちろんのこと、沿道で
+ の応援や大会運営を支えるボランティ…\n\nEntry (RUNNET): 
+ https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3
+ 99093&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=399093&div=1
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1dea6ab3019e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RELAY · ぴあ presents 第2回 札幌リレーマラソン in プ
+ レミストドーム · Hokkaido
+LOCATION:屋内アリーナのコース上に設定\, 北海道札幌市
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Hokkaido · 北海道札幌市\n\nDistances: 42.195 km · 21.0975 km
+ \nEvents: ハーフリレー（21km） · フルリレー（42km）\nStart
+ : 10:40 ハーフリレー（21km · 13:30 フルリレー（42km\nVenue: 
+ 屋内アリーナのコース上に設定\nEntry: 5 Nov 2026 – 7 Mar 20
+ 27 · open\nFee: 1名4\,500円\nCapacity: ハーフリレー 350チーム
+ 、フルリレー 350チーム\nTime limits: ハーフリレー（21km）
+  2時間30分 · フルリレー（42km） 4時間30分\nOrganiser: ぴあ
+ ライブクリエイティブ株式会社\nLast edition: ハーフリレ
+ ー 65チーム、フルリレー 75チーム\nAbout: 積雪のないラ
+ ンコース！家族と仲間とたすきをつないで、プレミス
+ トドームを満喫しよう！\n\nEntry (RUNNET): https://runnet.jp/ent
+ ry/runtes/user/pc/competitionDetailAction.do?raceId=401613&div=1\n\nSource
+ s: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401613&div=1
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-231c02a9bfc7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RELAY · 第2回みちのく春風リレーマラソン · Miyagi
+LOCATION:湖畔のひろば\, 宮城県川崎町
+DESCRIPTION:EKIDEN & RELAY · 駅伝・リレーマラソン\nSun 21 Mar 20
+ 27 · Miyagi · 宮城県川崎町\n\nDistances: 42.195 km · 21.0975 km 
+ · 2 km · 1.4 km · 1 km\nEvents: リレーマラソン 42.195kmの部 (1
+ 周約1.4km×30周) · リレーマラソン 21.0975kmの部 (1周約1.4km
+ ×15周) · キッズラン(2km) コース約2周 · 親子ラン(1km) コ
+ ース約1周\nStart: 10:30 リレーマラソン 42.195kmの部 (1… · 
+ 10:30 リレーマラソン 21.0975kmの部… · 10:10 キッズラン(2k
+ m · 10:00 親子ラン(1km\nVenue: 湖畔のひろば\nEntry: 20 Nov 2026
+  – 8 Feb 2027 · open\nFee: リレーマラソン：(4～10名)1人3\,50
+ 0円 (11～15名)1チーム38\,000円 / キッズラン：1人2\,500円 / 
+ 親子ラン：1組3\,500円 ※入園料･参加賞･保険料含む 
+ ※お申し込み後の減員による参加料の返金不可。予め
+ ご了承ください。\nCapacity: リレーマラソン：42.195knの部
+  150チーム・21.0975kmの部 100チーム / キッズラン(2km)：100
+ 名 / 親子ラン(1km)：100組\nTime limits: リレーマラソン 42.19
+ 5kmの部 (1周約1.4km×30周) 4時間 · リレーマラソン 21.0975km
+ の部 (1周約1.4km×15周) 2時間30分 · キッズラン(2km) コー
+ ス約2周 15分 · 親子ラン(1km) コース約1周 15分\nOrganiser: 
+ 仙台放送エンタープライズ・国営みちのく杜の湖畔公
+ 園\nLast edition: 842名\nAbout: 春の風が心地よい「みちのく
+ 杜の湖畔公園」で、笑顔があふれるランイベント開催
+ ！仲間とたすきをつなぐリレーマラソンは、42.195kmと21.
+ 0975kmの2つの距離から選べます。家族で楽しめる親子ラ
+ ンやキッズランも！自然あふれる湖畔公園で…\n\nOfficia
+ l: https://www.michinoku-harukazerun.com\nEntry (RUNNET): https://runnet.j
+ p/entry/runtes/user/pc/competitionDetailAction.do?raceId=399893&div=1\n\nS
+ ources: RUNNET · checked 2 Dec 2026
+URL:https://www.michinoku-harukazerun.com
+CATEGORIES:Ekiden & Relay,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-bf9fa6db14cd@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:10K · 第48回 白糠町ロードレース大会 · Hokkaido
+LOCATION:白糠町 白糠町総合体育館前発着\, 北海道白糠町
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 21 Mar
+  2027 · Hokkaido · 北海道白糠町\n\nDistances: 10 km · 5 km · 3 k
+ m\nEvents: 10Km · 5Km · 5Km未満 · 親子（ファミリー）\nVenue:
+  白糠町 白糠町総合体育館前発着\nEntry: 4 Nov 2026 – 14 Feb
+  2027 · open\nFee: ¥1\,200–¥3\,700\nCapacity: 先着700名 ※定員
+ に達し次第、締め切り\nOrganiser: 白糠陸上競技協会\nAbout
+ : ―1年の走り始めは白糠から―参加者大募集お友達を
+ お誘いの上お気軽にご参加を！\n\nOfficial: http://shiranukari
+ kkyo.webnode.jp\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event
+ /t/107551\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:http://shiranukarikkyo.webnode.jp
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2f81ce5cf5ef@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:RUN · 第5回 いわぬま激坂最登王決定戦 · Miyagi
+LOCATION:食菜館ひまわり\, 宮城県岩沼市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 21 Mar
+  2027 · Miyagi · 宮城県岩沼市\n\nEvents: 第5回いわぬま激坂
+ 最登王決定戦\nStart: check-in from 07:30\nVenue: 食菜館ひまわ
+ り\nEntry: 1 Dec 2026 – 28 Feb 2027 · open\nFee: ¥3\,600\nOrganiser: 
+ 七転八起.net（ナナコロビヤオキドットネット）\nAbout: 
+ 第５回記念大会です。激坂を制限時間内に何本登れる
+ か！己に問う過酷なレース！お食事と温泉もセットに
+ なったこの企画。 苦しい！楽しい！きつい！やっぱり
+ 楽しい！変態ドMな急坂を攻略し、激坂最登王の称号を
+ 勝ち取るのはあなたです。 初春の休日にスペ…\n\nEntry 
+ (e-moshicom): https://moshicom.com/158297\n\nSources: e-moshicom · checke
+ d 2 Dec 2026
+URL:https://moshicom.com/158297
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3e8ea24f7fb3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:10K · 第3回 プレミストドームマラソン&親子ペアラ
+ ン supported by ぴあ · Hokkaido
+LOCATION:アリーナ内に設定\, 北海道札幌市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nMon 22 Mar
+  2027 · Hokkaido · 北海道札幌市\n\nDistances: 10 km · 6 km · 1 k
+ m\nEvents: 個人10K：第1部 · 個人10K：第2部 · 個人6K：第1
+ 部 · 個人6K：第2部 · 親子ペアラン（1km）：未就学児の
+ 部 · 親子ペアラン（1km）：小学生の部\nStart: 08:50 個人1
+ 0K：第1部 · 10:20 個人10K：第2部 · 12:45 個人6K：第1部 · 1
+ 3:45 個人6K：第2部 · 12:00 親子ペアラン（1km …\nVenue: ア
+ リーナ内に設定\nEntry: 5 Nov 2026 – 7 Mar 2027 · open\nFee: 10K4
+ \,500円 親子ペアラン1組4500円 6K4000円\nCapacity: 10K 各部350
+ 名、親子ペアラン 各部150組300名、6K 各部350名\nTime limits
+ : 個人10K：第1部 80分 · 個人10K：第2部 80分 · 個人6K：第
+ 1部 50分 · 個人6K：第2部 50分 · 親子ペアラン（1km）：
+ 未就学児の部 12分\nOrganiser: ぴあライブクリエイティブ
+ 株式会社\nLast edition: 約700名\nAbout: 積雪のないランコー
+ ス！親子も仲間も、プレミストドームでひと足早くラ
+ ンシーズン開幕！\n\nEntry (RUNNET): https://runnet.jp/entry/runtes
+ /user/pc/competitionDetailAction.do?raceId=401614&div=1\n\nSources: RUNNET
+  · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401614&div=1
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-28ed4a6197f4@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:10K · 第6回みやぎふぁんマラソン · Miyagi
+LOCATION:国営みちのく杜の湖畔公園南地区『湖畔のひろば
+ 』\, 宮城県柴田郡川崎町
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 27 Mar
+  2027 · Miyagi · 宮城県柴田郡川崎町\n\nDistances: 10 km · 5 km
+  · 1 km\nEvents: 親子ラン(小学１，２年生)１㎞ ※大人入
+ 場料込み(団体割引適応) · 小学３年生 · 小学４年生 · 
+ 小学5年生 · 小学６年生 · 中学生 · 一般、高校生 5㎞ 
+ ※入場料込み(団体割引適応) · 一般、高校生 10㎞ ※入
+ 場料込み(団体割引適応) · オープン未就学児ラン(２歳
+ ～年長)100ｍ · エキシビションマッチ(スウェーデン…\n
+ Start: check-in from 09:00\nVenue: 国営みちのく杜の湖畔公園南
+ 地区『湖畔のひろば』\nEntry: 7 Sep 2026 – 31 Jan 2027 · open\
+ nFee: ¥1\,100–¥5\,790\nCapacity: 520人\nOrganiser: ランナーズハ
+ イ（陸上教室・クラブ）\nAbout: 国営みちのく杜の湖畔
+ 公園南地区で開催するマラソン大会です。『ふぁん』
+ がテーマなので完走制限時間もゆったり♪マラソン初
+ 心者もエリートランナーも楽しめます。奮ってご参加
+ ください。国営みちのく湖畔公園南地区だ開催するマ
+ ラソン大会です。『ふぁん』…\n\nEntry (e-moshicom): https://
+ moshicom.com/153714\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://moshicom.com/153714
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-51d278d651d1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:RUN · 第1回みやぎ生協・コープふくしま・S&B杯ち
+ びっ子健康マラソンin宮城 · Miyagi
+LOCATION:名取市サイクルスポーツセンター サイクリング
+ ロード 各スタートライン\, 宮城県名取市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 10 Apr
+  2027 · Miyagi · 宮城県名取市\n\nDistances: 3 km · 2 km · 1.5 km
+ \nEvents: 1.5km · 2.0km · 3.0km\nStart: 09:30 1.5km · 09:55 1.5km · 10
+ :15 2.0km · 10:40 2.0km · 11:05 3.0km …\nVenue: 名取市サイクル
+ スポーツセンター サイクリングロード 各スタートライ
+ ン\nEntry: 30 Nov 2026 – 31 Jan 2027 · open\nFee: 無料\nCapacity: 
+ 各種目男女別100人\nOrganiser: みやぎ生活協同組合・コー
+ プふくしま エスビー食品株式会社 日本コープ共済生活
+ 協同組合連合会\nAbout: 1984年に産声をあげた「S&B杯ちび
+ っ子健康マラソン大会」が2027年は宮城県でも開催され
+ ます。この大会はスポーツを通じて心身ともに健康な
+ 子ども達を育成しようと全国各地で開催しており、大
+ 会参加者から、オリンピックや全国の駅伝大会など様
+ 々…\n\nOfficial: https://www.sbfoods.co.jp/marathon/information/2026/27
+ 0410_miyagi.html\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/c
+ ompetitionDetailAction.do?raceId=403674&div=1\n\nSources: RUNNET · checke
+ d 2 Dec 2026
+URL:https://www.sbfoods.co.jp/marathon/information/2026/270410_miyagi.html
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-453e54c86667@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:10K · 第65回 伊達ももの里マラソン · Fukushima
+LOCATION:保原中央交流館前\, 福島県伊達市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 11 Apr
+  2027 · Fukushima · 福島県伊達市\n\nDistances: 10 km · 5 km · 3 
+ km · 2 km · 1 km\nEvents: 10km · 5km · 3km · 2km · 1km · 5kmウォ
+ ーク\nStart: 09:00 10km · 10:10 5km · 09:20 3km · 09:10 2km · 09:05 
+ 1km …\nVenue: 保原中央交流館前\nEntry: 24 Nov 2026 – 13 Feb 20
+ 27 · open\nFee: 一般・親子4\,500円 高校2\,000円 小中学1\,500
+ 円 ウォーク1\,500円\nTime limits: 10km 1時間30分、関門2カ所
+ あり · 5km なし · 3km なし · 2km なし · 1km なし\nOrganiser:
+  伊達ももの里マラソン大会実行委員会\nLast edition: 2\,665
+ 人（2026年 64回大会）\nAbout: マラソンシーズン突入への
+ 前哨戦に、桃や桜の花あふれる伊達路を走ってみませ
+ んか！！おもてなしとして「いちご」「桃ジュース」
+ 「豚汁」の無料配布を予定しています。【同時開催】
+ 伊達市物産展\n\nOfficial: https://www.datemomo.jp/\nEntry (RUNNET): 
+ https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3
+ 99894&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.datemomo.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e019d21dcf59@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:TRAIL · トレイルランナーズカップ山形2027 · Yamagata
+LOCATION:山形市少年自然の家 サービスセンター\, 山形県
+ 東村山郡山辺町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 11 Apr 2027 · Y
+ amagata · 山形県東村山郡山辺町\n\nDistances: 8 km · 4 km\nEven
+ ts: 4㎞ (未就学児) 保護者の伴走費含む · 4㎞ (小学1年・
+ 伴走あり) · 4㎞ (小学1年・伴走なし) · 4㎞ (小学2年・
+ 伴走あり) · 4㎞ (小学2年・伴走なし) · 4㎞ (小学3年～6
+ 年) · 4㎞ (中学生) · 4㎞ (高校生～24歳) · 4㎞ (25歳以上)
+  · 8㎞ (中学生)\nStart: check-in from 08:00\nVenue: 山形市少年
+ 自然の家 サービスセンター\nEntry: 9 Oct 2026 – 26 Mar 2027 
+ · open\nFee: ¥3\,000–¥10\,000\nOrganiser: トレイルランナーズ
+ \nAbout: 山形市民の憩いの場、山々が美しい「県民の森
+ 」で、明るい森の中、春の訪れを感じる特別な時間。 
+ 蔵王連峰の山々を望みながら、ガンガン追い込むもよ
+ し、親子でハイキング気分でのんびり楽しむもよし。 4
+ ㎞は3歳から参加できるので、初めての方やファミ…\n\n
+ Official: https://trailrunners.jp/event/yamagata-2027/\nEntry (e-moshicom)
+ : https://moshicom.com/151356\nGuide (TrailRunner.jp): https://trailrunner
+ .jp/race-detail-trailrunners-cup-yamagata.html\n\nSources: e-moshicom · T
+ railRunner.jp · checked 2 Dec 2026
+URL:https://trailrunners.jp/event/yamagata-2027/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e59f86bbe73e@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:FULL · 2027あおもり桜マラソン · Aomori
+LOCATION:野木和公園\, 青森県青森市
+DESCRIPTION:MARATHON · フルマラソン\nSun 18 Apr 2027 · Aomori · 
+ 青森県青森市\n\nDistances: 42.195 km · 21.0975 km · 10 km\nEvents:
+  42.195km · 21.0975km · 10km\nStart: 08:50 42.195km · 09:40 21.0975km 
+ · 09:10 10km\nVenue: 野木和公園\nEntry: 1 Nov 2026 – 29 Jan 2027 
+ · open\nFee: フルマラソン9000円 ハーフマラソン7000円 10km5
+ 000円\nCapacity: フル2\,400人、ハーフ1\,500人、10km1\,600人、
+ 計5\,500人\nTime limits: 42.195km 5時間30分、関門：10.90km01時
+ 間26分、15.25km02時間00分、21.45km02時間48分、26.51km03時間28
+ 分、28.37km03時間42分、31.15km04時間04分、35.10km04時間35分
+ 、38.66km05時間03分 · 21.0975k…\nOrganiser: 青森市、(一財)青
+ 森陸上競技協会、あおもり桜マラソン実行委員会\nLast e
+ dition: 4\,927人\nNotes: JAAF-certified course · 全日本マラソン
+ ランキング対象 · ハーフマラソンランキング対象 · RUN
+ NET 大会100撰\nAbout: スタートは桜の名所の「野木和公園
+ 」、フィニッシュは「青い海公園」です。 コースはほ
+ ぼ平坦ですが高低差20mの「青森ベイブリッジ」が特徴
+ で、雄大な陸奥湾を眺めることができます。青い海公
+ 園は、青森駅から近いウォーターフロントにあり、近
+ くには「…\n\nOfficial: https://aomori-sakuramarathon.com/\nEntry (RU
+ NNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?r
+ aceId=398460&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://aomori-sakuramarathon.com/
+CATEGORIES:Marathon,Hokkaido & Tohoku,Aomori
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5cc5ceb2ecb3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:FULL · 東北風土マラソン2027 · Miyagi
+LOCATION:長沼フートピア トヨテツの丘公園\, 宮城県登米
+ 市
+DESCRIPTION:MARATHON · フルマラソン\nSun 18 Apr 2027 · Miyagi · 
+ 宮城県登米市\n\nDistances: 42.195 km · 21.0975 km · 5 km\nEvents: 
+ フル（8:30スタート） · ハーフ（9:00-9:30スタート） · 
+ ハーフ（9:30-10:00スタート） · ハーフ（10:00-10:30スター
+ ト） · ハーフ（10:30-11:00スタート） · 5キロラン · 親
+ 子ラン（500m）\nStart: 08:30 フル（8:30スタート · 09:00 ハ
+ ーフ（9:00-9:30スタート · 09:30 ハーフ（9:30-10:00スタート
+  · 10:00 ハーフ（10:00-10:30スタート · 10:30 ハーフ（10:30-1
+ 1:00スタート …\nVenue: 長沼フートピア トヨテツの丘公
+ 園\nEntry: 12 Sep 2026 – 14 Mar 2027 · open\nFee: フル12\,100円 ハ
+ ーフ9\,350 円 5キロラン4\,400 円 親子2\,200 円 ※いずれも
+ 税込み\nCapacity: フル1\,500人、ハーフ3\,000人、5km1\,000人
+ 、親子200組400人\nTime limits: フル（8:30スタート） 6時間30
+ 分 · ハーフ（9:00-9:30スタート） 3時間30分 · ハーフ（9:
+ 30-10:00スタート） 3時間30分 · ハーフ（10:00-10:30スター
+ ト） 3時間30分 · ハーフ（10:30-11:00スタート） 3時間30分
+ \nOrganiser: 東北風土マラソン2027実行委員会\nLast edition: 50
+ 22名\nAbout: 「ランナーもランナーじゃなくても楽しいお
+ 祭りマラソン！」東北地方の名物グルメを食べ、日本
+ 酒の仕込み水を飲みながら、新春の美しい湖畔を走る
+ ファンラン大会。ゴール後には東北中の名物グルメと
+ 美味しい日本酒を楽しめるフェスティバルも同時開催
+ 。食べ…\n\nOfficial: https://tohokumarathon.com/\nEntry (RUNNET): htt
+ ps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=3971
+ 71&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://tohokumarathon.com/
+CATEGORIES:Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2b1f734ae7b0@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:10K · 本宮市生誕20周年記念事業 第21回もとみやロ
+ ードレース · Fukushima
+LOCATION:白沢体育館前 ※親子は白沢公民館前\, 福島県本
+ 宮市
+DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 18 Apr
+  2027 · Fukushima · 福島県本宮市\n\nDistances: 10 km · 5 km · 3 
+ km · 2 km · 1 km\nEvents: 10km · 5km · 3km · 2km · 1km\nStart: 10:00
+  10km · 09:20 5km · 09:10 3km · 09:25 2km · 08:45 1km\nVenue: 白沢
+ 体育館前 ※親子は白沢公民館前\nEntry: 20 Nov 2026 – 1 Feb 
+ 2027 · open\nFee: 4000円 高校生2000円 小中学生1500円 親子4000
+ 円（1組）\nCapacity: 2000人\nTime limits: 10km 関門あり\nOrganise
+ r: もとみやロードレース大会実行委員会、本宮市、本
+ 宮市教育委員会、本宮市スポーツ協会\nLast edition: 2\,038
+ 人\nAbout: 桜の咲く時季、市内では≪塩ノ崎の大ザクラ
+ ≫、≪日輪寺の枝垂れ桜≫が見ごろを迎えています。10
+ km部門は一部コースを周回するため熱いレースが繰り広
+ げられます！\n\nOfficial: https://motomiya-roadrace.jp/\nEntry (RUNN
+ ET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?rac
+ eId=401793&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://motomiya-roadrace.jp/
+CATEGORIES:10K\, 5K & Fun Runs,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e89e904e8e92@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第8回 山寺蔵王ウルトラジャーニー · Yamagat
+ a
+LOCATION:山寺駐車場（スタート・ゴール会場）\, 山形県
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · Y
+ amagata · 山形県\n\nDistances: 110 km · 101 km · 52 km\nEvents: ウ
+ ルトラマラソン\nVenue: 山寺駐車場（スタート・ゴール
+ 会場）\nEntry: 1 Oct 2026 – 31 Jan 2027 · open\nFee: ¥15\,500–¥1
+ 9\,500\nCapacity: 400人（入金先着順） ※定員になり次第、
+ 締切り\nOrganiser: 山寺蔵王ウルトラジャーニー実行委員
+ 会\nAbout: 平成30年5月24日、「山寺と紅花」をテーマとし
+ た歴史や文化が「日本遺産」の認定をうけました。本
+ 大会は、山寺をスタートし天童・中山・山辺・上山と5
+ 市町村を巡る事が出来る大会です。桜と雪景色が織り
+ なす風景や、観光名所・温泉・山形の食を楽しみ…\n\nO
+ fficial: ［大会HP］https://jogtrail.wixsite.com/website-2\;［Facebook
+ ］https://www.facebook.com/yamaderaultra/\nEntry (Sports Entry): https://
+ www.sportsentry.ne.jp/event/t/107007\n\nSources: Sports Entry · checked 2
+  Dec 2026
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5f026710d860@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:HALF · 第15回イーハトーブ花巻ハーフマラソン · Iw
+ ate
+LOCATION:日居城野陸上競技場\, 岩手県花巻市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 25 Apr 2027 · Iwat
+ e · 岩手県花巻市\n\nDistances: 21.0975 km · 10 km · 3 km\nEvents:
+  ハーフ · 10km · 3km（女子） · 3km（男子）\nStart: 08:50 ハ
+ ーフ · 09:15 10km · 09:25 3km（女子 · 09:30 3km（男子\nVenue: 
+ 日居城野陸上競技場\nEntry: 28 Nov 2026 – 28 Feb 2027 · open\nF
+ ee: ハーフ7\,000円 10km5\,000円 3km4\,000円 中高生2\,000円\nCapa
+ city: 3\,000名 ※先着順\nTime limits: ハーフ 3時間、関門2カ
+ 所 · 10km 1時間30分\nOrganiser: イーハトーブ花巻ハーフマ
+ ラソン大会実行委員会、一般財団法人岩手陸上競技協
+ 会\nLast edition: 2\,740人（招待選手含む）（当日出走者数
+ ）\nNotes: JAAF-certified course · ハーフマラソンランキング
+ 対象\nAbout: 春の訪れを告げる走り始めの時期に開催す
+ るハーフマラソン大会です。宮沢賢治が生まれたイー
+ ハトーブの地で、皆さまのご参加をお待ちしておりま
+ す。\n\nOfficial: https://hanamaki-half.jp/\nEntry (RUNNET): https://run
+ net.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=399113&div=1
+ \n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://hanamaki-half.jp/
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3ae7bfaa9342@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:HALF · 第43回 河北新報 気仙沼つばきマラソン · Miy
+ agi
+LOCATION:気仙沼市立大島公民館（旧大島中学校）前\, 宮城
+ 県気仙沼市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 25 Apr 2027 · Miya
+ gi · 宮城県気仙沼市\n\nDistances: 21.0975 km · 20 km · 10 km · 
+ 5 km · 3 km\nEvents: ハーフ · 10km · 5km · 3km\nStart: 09:30 ハー
+ フ · 09:40 10km · 09:50 5km · 09:55 3km\nVenue: 気仙沼市立大島
+ 公民館（旧大島中学校）前\nEntry: 1 Nov 2026 – 10 Jan 2027 ·
+  open\nFee: 一般6000円 高校1500円 中学1000円\nCapacity: 1\,100人
+ （ハーフ400人、10km450人、5km150人、3km100人）\nTime limits: 
+ ハーフ 2時間45分、関門あり\nOrganiser: 気仙沼つばきマラ
+ ソン実行委員会、河北新報社、一般社団法人気仙沼市
+ 体育協会、気仙沼市、気仙沼市教育委員会、気仙沼市
+ スポーツ振興基金協会、気仙…\nLast edition: 1086人\nAbout: 
+ 緑の真珠と称される気仙沼大島の椿咲く爽やかな海浜
+ コースを楽しみませんか？ 全体的にアップダウンがあ
+ るコースです。 亀山山頂には、海と空を一望できるテ
+ ラスがオープンしました。島民総出で精一杯のおもて
+ なしをご用意してお待ちしております。\n\nOfficial: https:
+ //www.marathoninfo.net/kesennuma/\nEntry (RUNNET): https://runnet.jp/entry
+ /runtes/user/pc/competitionDetailAction.do?raceId=400993&div=1\nEntry (Spo
+ rts Entry): https://www.sportsentry.ne.jp/event/t/107245\n\nSources: RUNNE
+ T · Sports Entry · checked 2 Dec 2026
+URL:https://www.marathoninfo.net/kesennuma/
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-96319b27ce7c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:FULL · 第1回 ぴあ さっぽろ皐月リレーマラソン&ハ
+ ーフマラソン · Hokkaido
+LOCATION:真駒内セキスイハイムスタジアム フィールド内
+ に設置\, 北海道札幌市
+DESCRIPTION:MARATHON · フルマラソン\nSat 1 – Sun 2 May 2027 · Hok
+ kaido · 北海道札幌市\n\nDistances: 42.195 km · 21.0975 km · 16.1 
+ km · 10 km · 5 km · 1.1 km\nEvents: 【5/1(土)】フルリレー · 
+ 【5/1(土)】ハーフリレー · 【5/1(土)】親子ペアラン （1.
+ 05km） 未就学児の部 · 【5/1(土)】親子ペアラン （1.05km
+ ） 小学生の部 · 【5/2(日)】ハーフマラソン · 【5/2(日)
+ 】10マイル（約16km） · 【5/2(日)】10K · 【5/2(日)】5K\nStar
+ t: 13:00 【5/1(土 · 09:30 【5/1(土 · 12:15 【5/1(土 · 12:30 【5/
+ 1(土 · 09:30 【5/2(日 …\nVenue: 真駒内セキスイハイムスタ
+ ジアム フィールド内に設置\nEntry: 6 Aug 2026 – 17 Apr 2027 
+ · open\nFee: 【5/1(土)】親子ペアラン4\,500円/組、ハーフリ
+ レー・フルリレー4\,500円/名 【5/2(日)】ハーフマラソン6
+ \,000円、10マイル5\,500円、10K5\,000円、5K4\,500円\nCapacity: 
+ 親子ペアラン各部門300組、ハーフリレー500組、フルリ
+ レー500組、ハーフマラソン2\,000名、10マイル2\,000名、10K
+ 2\,000名、5K2\,000名\nTime limits: 【5/1(土)】フルリレー 4時
+ 間30分 · 【5/1(土)】ハーフリレー 2時間30分 · 【5/1(土)
+ 】親子ペアラン （1.05km） 未就学児の部 15分 · 【5/1(土)
+ 】親子ペアラン （1.05km） 小学生の部 15分 · 【5/2(日)】
+ ハーフマラソン 3時間\nOrganiser: ぴあライブクリエイテ
+ ィブ株式会社\nAbout: GWの真駒内公園で1日楽しめる！ひ
+ とりでもチームでも参加できる新しいランニングイベ
+ ントが登場！真駒内公園内を走る周回コースでリレー
+ マラソン、個人レースを2日間に渡って開催します！\n\n
+ Entry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAc
+ tion.do?raceId=396913&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=396913&div=1
+CATEGORIES:Marathon,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-7cfddf30e71b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270505
+SUMMARY:TRAIL · 第3回ステージレース三陸 SRS200/100 · Iwate
+LOCATION:三陸鉄道／JR 宮古駅\, 岩手県宮古市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 1 – Tue 4 May 
+ 2027 · Iwate · 岩手県・宮城県\n\nDistances: 200 km · 100 km\nEve
+ nts: 【SRS200：4日間200km】ソロ · 【SRS200：4日間200km】ペ
+ ア · 【SRS100：2日間100km】ソロ · 【SRS100：2日間100km】ペ
+ ア\nStart: check-in from 06:30\nVenue: 三陸鉄道／JR 宮古駅\nEntry
+ : 11 Sep – 25 Dec 2026 · open\nFee: ¥38\,000–¥100\,000\nOrganiser: 
+ 特定非営利活動法人ディスカバー・リアス\nAbout: 東日
+ 本大震災から15年経つ三陸地方を宿泊しながら走る本格
+ 的ステージレース。4日間200kmと2日間100kmの2種類を開催
+ 。ロードとトレイル、そしてオリエンテーリングを融
+ 合、三陸鉄道の移動もある新しいランニングイベント
+ です。 ※参加料は宿…\n\nOfficial: https://discover-rias.org/srs
+ 200/\nEntry (e-moshicom): https://moshicom.com/152545\nGuide (TrailRunner.
+ jp): https://trailrunner.jp/race-detail-stage-race-sanriku-srs200-100.html
+ \n\nSources: e-moshicom · TrailRunner.jp · checked 2 Dec 2026
+URL:https://discover-rias.org/srs200/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ea28f8f95cb6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:TRAIL · ICT100 / Iwate Coastal Trail 100km · Iwate
+LOCATION:スタート：普代浜園地キラウミ／ゴール：浄土ヶ
+ 浜\, 岩手県普代村
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 8 – Sun 9 May 
+ 2027 · Iwate · 岩手県普代村\n\nDistances: 100 km\nEvents: 約100k\
+ nVenue: スタート：普代浜園地キラウミ／ゴール：浄土ヶ
+ 浜\nEntry: 5 Nov 2026 – 28 Feb 2027\nFee: 23\,000円\nCapacity: 250名\
+ nOrganiser: ICT100実行委員会\nNotes: Distances from previous edition\
+ n\nOfficial: https://iwate-coastal-trail-100km.com/\nGuide (TrailRunner.jp
+ ): https://trailrunner.jp/race-detail-iwate-coastal-trail-100km.html\n\nSo
+ urces: TrailRunner.jp · checked 2 Dec 2026
+URL:https://iwate-coastal-trail-100km.com/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4104af559c67@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:ULTRA · ICT100 2027 · Iwate
+LOCATION:岩手県下閉伊郡普代村「普代浜園地キラウミ」
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 8 – Sun 9 May 
+ 2027 · Iwate · 岩手県普代村・田野畑村・岩泉町・宮古市
+ \n\nDistances: 100 km\nEvents: 100km\nStart: 13:00\nVenue: 岩手県下閉
+ 伊郡普代村「普代浜園地キラウミ」\nEntry: 5 Nov 2026 – 28
+  Feb 2027 · open\nFee: 選手23\,000円、ペーサー7\,500円\nCapacity
+ : 250名\nTime limits: 100km 24時間 関門あり\nOrganiser: ICT100実
+ 行委員会\nLast edition: 85名\nAbout: 大会独自のマーキング
+ なし、エイドステーションなし、必要であればコンビ
+ ニや自販機で補給する。事前準備と判断力が試される
+ セルフナビゲーションの過酷なレースです。\n\nOfficial: 
+ https://iwate-coastal-trail-100km.com/\nEntry (RUNNET): https://runnet.jp/
+ entry/runtes/user/pc/competitionDetailAction.do?raceId=402813&div=1\n\nSou
+ rces: RUNNET · checked 2 Dec 2026
+URL:https://iwate-coastal-trail-100km.com/
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f46cc66a12e2@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:HALF · 仙台国際ハーフマラソン2027 · Miyagi
+LOCATION:仙台市陸上競技場（弘進ゴム アスリートパーク
+ 仙台）東側路上\, 宮城県仙台市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 9 May 2027 · Miyag
+ i · 宮城県仙台市\n\nDistances: 21.0975 km\nEvents: エリートの
+ 部 · 日本陸連登録競技者の部 · 一般の部（１・２） ·
+  車いすの部\nStart: 10:05 エリートの部 · 10:05 日本陸連登
+ 録競技者の部 · 10:05 一般の部（１・２ · 09:45 車いすの
+ 部\nVenue: 仙台市陸上競技場（弘進ゴム アスリートパー
+ ク仙台）東側路上\nEntry: 17 Nov – 23 Dec 2026 · open\nFee: ハ
+ ーフ8\,000円 車いすの部7\,000円\nTime limits: エリートの部 
+ 2時間30分、関門あり · 日本陸連登録競技者の部 2時間30
+ 分、関門あり · 一般の部（１・２） 2時間30分、関門あ
+ り · 車いすの部 1時間30分、関門あり\nOrganiser: 仙台市
+ 、(公財)仙台市スポーツ振興事業団、（一財）宮城陸上
+ 競技協会、仙台市陸上競技協会、みやぎ障害者陸上競
+ 技協会、河北新報社、東北放送\nLast edition: 10\,586名［202
+ 6大会］\nNotes: JAAF-certified course · ハーフマラソンランキ
+ ング対象 · RUNNET 大会100撰 · JAAF calendar\nAbout: 新緑に彩
+ られた杜の都仙台を駆け抜ける。国内のトップランナ
+ ーから完走を目指す市民ランナーまでが集う、国内屈
+ 指の都市型ハーフマラソン大会。1万名のランナーを大
+ 募集！！\n\nOfficial: https://www.sendaihalf.com/\nEntry (RUNNET · 
+ 一般の部１): https://runnet.jp/entry/runtes/user/pc/competitionDetail
+ Action.do?raceId=399115&div=1\nEntry (RUNNET · 一般の部２): https://
+ runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404034&di
+ v=1\nEntry (RUNNET · 車いすの部): https://runnet.jp/entry/runtes/use
+ r/pc/competitionDetailAction.do?raceId=403793&div=1\nEntry (RUNNET · チ
+ ャリティ枠（一般の部２）): https://runnet.jp/entry/runtes/user
+ /pc/competitionDetailAction.do?raceId=404455&div=1\nEntry (RUNNET · エ
+ リートの部／日本陸連登録競技者の部): https://runnet.jp/en
+ try/runtes/user/pc/competitionDetailAction.do?raceId=404014&div=1\n\nSourc
+ es: RUNNET · JAAF · checked 2 Dec 2026
+URL:https://www.sendaihalf.com/
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-020bc9cfc478@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:HALF · ふくしまシティハーフマラソン2027 · Fukushima
+LOCATION:誠電社WINDYスタジアム（信夫ケ丘競技場）ほか\, 
+ 福島県福島市
+DESCRIPTION:HALF MARATHON · ハーフマラソン\nSun 16 May 2027 · Fuku
+ shima · 福島県福島市\n\nDistances: 21.0975 km · 10 km · 3 km · 2
+  km · 1 km\nEvents: ハーフマラソン（21.0975km） · 10km · 3km 
+ · 2kmペアの部（ファンラン） · 1kmチャレンジ車いす（
+ ファンラン）\nStart: 08:25 ハーフマラソン（21.0975km · 08:0
+ 0 10km · 08:00 3km · 08:05 2kmペアの部（ファンラン · 08:05 1k
+ mチャレンジ車いす（ファンラン\nVenue: 誠電社WINDYスタ
+ ジアム（信夫ケ丘競技場）ほか\nEntry: 1 Dec 2026 – 5 Mar 20
+ 27 · open\nFee: ハーフマラソン7500円 10km5500円（高校生3000
+ 円）3km4000円(高校生2500円、中学生1500円) 2km1組3000円 1km
+ チャレンジ車いす2000円（高校生1500円、小中学生1000円
+ ）\nCapacity: ハーフマラソン4000人 10km800人 3km300名 2km250組
+  1km25人\nTime limits: ハーフマラソン（21.0975km） 2時間50分 
+ 関門6カ所あり · 10km 1時間30分 関門3カ所あり · 3km 30分 
+ · 2kmペアの部（ファンラン） 20分 · 1kmチャレンジ車い
+ す（ファンラン） 20分\nOrganiser: ふくしまシティハーフ
+ マラソン実行委員会（福島市、公益財団法人福島市ス
+ ポーツ振興公社、福島陸上競技協会）\nLast edition: 5\,742
+ 人\nNotes: JAAF-certified course · ハーフマラソンランキング
+ 対象 · RUNNET 大会100撰\nAbout: 福島市中心市街地や豊かな
+ 自然を巡る、変化に富んだ日本陸連公認コース（ハー
+ フ）。福島市ならではの温かな「応援」と「食」のお
+ もてなしも大好評！前日の「イブフェス」やフィニッ
+ シュ後のイベントも盛りだくさん！皆さまのご参加を
+ 心よりお待ちしておりま…\n\nOfficial: https://www.fukushimahal
+ f.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionD
+ etailAction.do?raceId=401413&div=1\n\nSources: RUNNET · checked 2 Dec 202
+ 6
+URL:https://www.fukushimahalf.jp/
+CATEGORIES:Half Marathon,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-edd29a713b45@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:FULL · 2027第11回いわて奥州きらめきマラソン · Iwat
+ e
+LOCATION:奥州市江刺総合支所\, 岩手県奥州市
+DESCRIPTION:MARATHON · フルマラソン\nSun 16 May 2027 · Iwate · 岩
+ 手県奥州市\n\nDistances: 42.195 km · 10 km · 5 km · 1.7 km\nEvents
+ : 42.195km · 10km · ファンラン（1.7km）\nStart: 08:30 42.195km ·
+  08:45 10km · 08:55 ファンラン（1.7km\nVenue: 奥州市江刺総合
+ 支所\nEntry: 20 Nov 2026 – 27 Feb 2027 · open\nFee: 42.195km13\,000
+ 円、10km6\,000円、ファンラン（1.7km）4\,000円\nCapacity: 42.19
+ 5km 3\,000人 10km 1\,000人 ファンラン800人\nTime limits: 42.195km 
+ 6時間（関門あり） · 10km 1時間30分 · ファンラン（1.7km
+ ） 20分\nOrganiser: いわて奥州きらめきマラソン実行委員
+ 会、奥州市、奥州市教育委員会、一般社団法人奥州市
+ スポーツ協会、一般財団法人岩手陸上競技協会\nLast edit
+ ion: 4\,358人（第10回大会）\nNotes: JAAF-certified course · 全日
+ 本マラソンランキング対象 · RUNNET 大会100撰\nAbout: 「自
+ 分史上最高のRun 市民史上最高のFun」。高速平坦コース
+ が特徴の本大会は、ランナーの記録更新と初心者の完
+ 走を後押しします。春の東北のフルマラソン大会とい
+ えば、きらめきマラソンです！\n\nOfficial: https://oshukirame
+ ki.jp/\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competition
+ DetailAction.do?raceId=399173&div=1\nEntry (Sports Entry): https://www.spo
+ rtsentry.ne.jp/event/t/107938\n\nSources: RUNNET · Sports Entry · checke
+ d 2 Dec 2026
+URL:https://oshukirameki.jp/
+CATEGORIES:Marathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-50bb74dd7cbe@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:TRAIL · 第6回会津磐梯山ウルトラマラソン&猪苗代
+ キッズトレイルランレース · Fukushima
+LOCATION:【100km/エキデン】カメリーナ 【65km】休暇村多目
+ 的広場 【44km】旧オープス磐梯 【キッズ】亀ヶ城公園\,
+  福島県猪苗代町・磐梯町・北塩原村
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 5 – Sun 6 Jun 
+ 2027 · Fukushima · 福島県猪苗代町・磐梯町・北塩原村\n\nD
+ istances: 100 km · 65 km · 44 km · 2 km · 1 km\nEvents: 100kmエキデ
+ ン【6/6】 · 100km【6/6】 · 65km【6/6】 · 44km【6/6】 · 猪苗
+ 代 キッズトレイルランレース（2km）【6/5】 · 猪苗代 
+ キッズトレイルランレース（1km）【6/5】 · 猪苗代 キッ
+ ズトレイルランレース（リレー1km×3名）【6/5】\nStart: 05
+ :00 100kmエキデン【6/6】 · 05:00 100km【6/6】 · 07:00 65km【6/6
+ 】 · 10:00 44km【6/6】 · 13:10 猪苗代 キッズトレイルラン
+ レース（2km …\nVenue: 【100km/エキデン】カメリーナ 【65k
+ m】休暇村多目的広場 【44km】旧オープス磐梯 【キッズ
+ 】亀ヶ城公園\nEntry: 30 Nov 2026 – 9 May 2027 · open\nFee: 100km2
+ 万1\,000円 100kmリピーター2万円 65km1万6\,000円 65kmリピー
+ ター1万5\,500円 44km1万2\,000円 44kmリピーター1万1\,500円 エ
+ キデン1万2\,000円 キッズ4\,000円 キッズリレー7\,500円\nCap
+ acity: 個人種目 100km500名 65km300名 44km100名 団体種目 100km
+ エキデン10チーム（1チーム4名） キッズ1・2年生30名 キ
+ ッズ3・4年生30名 5・6年生50名 キッズリレー10チーム\nTim
+ e limits: 100kmエキデン【6/6】 15時間、関門4ヶ所あり · 100
+ km【6/6】 15時間、関門4ヶ所あり · 65km【6/6】 11時間、関
+ 門3ヶ所あり · 44km【6/6】 7時間30分、関門2ヶ所あり · 
+ 猪苗代 キッズトレイルランレース（2km）【6/5】 30分\nOr
+ ganiser: 会津磐梯山ウルトラマラソン実行委員会\nAbout: 
+ 会津磐梯山エリアはその美しい自然環境と豊かな地理
+ 的特徴で知られています。 山麓の彩り豊かな湖沼群や
+ 田園風景が広がり、磐梯山を望む磐梯吾妻レークライ
+ ンと磐梯山ゴールドラインをつなぐコースは素晴らし
+ い景観が魅力です。\n\nEntry (RUNNET): https://runnet.jp/entry/run
+ tes/user/pc/competitionDetailAction.do?raceId=398386&div=1\n\nSources: RUN
+ NET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398386&div=1
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Fukushima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-27c88bc36480@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:ULTRA · 第21回いわて銀河ウルトラマラソン · Iwate
+LOCATION:【ウルトラ100・ウルトラ50】サンディスクスタジ
+ アムきたかみ（北上総合運動公園 北上陸上競技場）\, 
+ 岩手県北上市・金ケ崎町・奥州市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 13 Jun 2027 · I
+ wate · 岩手県北上市・金ケ崎町・奥州市\n\nDistances: 100 km
+  · 50 km\nEvents: ウルトラ100（100km） · ウルトラ50（50km）\
+ nStart: 04:00 ウルトラ100（100km · 10:00 ウルトラ50（50km\nVenu
+ e: 【ウルトラ100・ウルトラ50】サンディスクスタジアム
+ きたかみ（北上総合運動公園 北上陸上競技場）\nEntry: 1
+ 4 Nov 2026 – 5 May 2027 · open\nFee: 【ウルトラ100】23\,000円、
+ 【ウルトラ50】18\,000円 ※ナンバーカード、競技中の飲
+ 食、保険料、記念品、ゴール後の飲食、シャトルバス
+ 料金を含む。\nCapacity: ウルトラ100／2\,000人、ウルトラ50
+ ／500人\nTime limits: ウルトラ100（100km） 14時間、関門5カ
+ 所 · ウルトラ50（50km） 8時間、関門3カ所\nOrganiser: いわ
+ て銀河ウルトラマラソン大会実行委員会\nLast edition: 1\,5
+ 67人\nAbout: みちのくの大自然を満喫して走る岩手唯一の
+ ウルトラマラソン！ ゴール後の無料飲食サービスは大
+ 好評です。\n\nOfficial: https://iwate-ginga100.jp\nEntry (RUNNET): ht
+ tps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398
+ 380&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://iwate-ginga100.jp
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fbf5632d0765@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:TRAIL · マムートCUP サッポロ・テイネトレイル · Ho
+ kkaido
+LOCATION:テイネオリンピア・スキーセンター前（※前回実
+ 績）\, 北海道札幌市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 20 Jun 2027 · H
+ okkaido · 北海道札幌市\n\nDistances: 50 km · 34 km · 16 km · 5 k
+ m\nEvents: 50k · 34k · 16k · 5k\nVenue: テイネオリンピア・ス
+ キーセンター前（※前回実績）\nCapacity: ※前回実績：
+ スーパーロング 150名／ロング 350名／ミドル 500名／シ
+ ョート 200名\nOrganiser: SAPPORO★テイネトレイル実行委員
+ 会（※前回実績、企画運営：フィールズ）／2027年大会
+ 事務局：フィールズ・スポーツデスク\nNotes: Distances from
+  previous edition\n\nOfficial: https://fields-co.jp/teine/2027/\nGuide (Tr
+ ailRunner.jp): https://trailrunner.jp/race-detail-sapporo-teine-trail.html
+ \n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://fields-co.jp/teine/2027/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f7bb916daeb8@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:TRACK · ディスタンスチャレンジ2027 · Hokkaido
+LOCATION:北海道・士別市陸上競技場／深川市陸上競技場／
+ 北見市東陵公園陸上競技場／網走市営陸上競技場／千
+ 歳市青葉陸上競技場
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSat 26 Jun 2
+ 027 · Hokkaido · 北海道\n\nVenue: 北海道・士別市陸上競技
+ 場／深川市陸上競技場／北見市東陵公園陸上競技場／
+ 網走市営陸上競技場／千歳市青葉陸上競技場\nNotes: JAAF 
+ calendar\n\nOfficial: https://www.jaaf.or.jp/distance/\nJAAF: https://www.
+ jaaf.or.jp/competition/detail/2144/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/distance/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4762054713e6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:FULL · 2027函館マラソン · Hokkaido
+LOCATION:Hakodate Dock Sports Garden（千代台公園陸上競技場）ス
+ タート・フィニッシュ\, 北海道函館市
+DESCRIPTION:MARATHON · フルマラソン\nSun 27 Jun 2027 · Hokkaido · 
+ 北海道函館市\n\nDistances: 42.195 km\nVenue: Hakodate Dock Sports Ga
+ rden（千代台公園陸上競技場）スタート・フィニッシュ\
+ nNotes: JAAF calendar\n\nOfficial: https://hakodate-marathon.jp/\nJAAF: ht
+ tps://www.jaaf.or.jp/competition/detail/2146/\n\nSources: JAAF · checked 
+ 2 Dec 2026
+URL:https://hakodate-marathon.jp/
+CATEGORIES:Marathon,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ebcc1ae49908@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:TRAIL · 第8回八森山.大高根山トレイルフェスタ · Y
+ amagata
+LOCATION:山の内自然体験交流施設 やまばと\, 山形県村山
+ 市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 27 Jun 2027 · Y
+ amagata · 山形県村山市\n\nDistances: 30 km · 20 km · 10 km\nEvent
+ s: 10km男子 · 10km女子 · 20km男子 · 20km女子 · 30kmチャレ
+ ンジ男子 · 30kmチャレンジ女子\nStart: check-in from 07:45\nVen
+ ue: 山の内自然体験交流施設 やまばと\nEntry: 1 Jan – 6 Jun
+  2027 · opens 1 Jan 2027\nFee: ¥6\,000–¥8\,000\nCapacity: 30km：20
+ 名／20km：50名／10km：50名\nOrganiser: Jog＆Trail\nAbout: これ
+ からトレイルランニングをはじめたい方にもおすすめ
+ ！初心者から経験者まで楽しめるトレイルフェスタで
+ す。第8回八森山.大高根山トレイルフェスタ ☆お申込
+ 後にゼッケンや書類などの事前発送はありません。当
+ 日受付にてゼッケンをお渡しします。 ※…\n\nOfficial: ht
+ tps://jogtrail.wixsite.com/website\nEntry (e-moshicom): https://moshicom.c
+ om/151382\nGuide (TrailRunner.jp): https://trailrunner.jp/race-detail-hach
+ imoriyama-otakane-trail-festa.html\n\nSources: e-moshicom · TrailRunner.j
+ p · checked 2 Dec 2026
+URL:https://jogtrail.wixsite.com/website
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-405bfeec0c5f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:ULTRA · サロマ湖100kmウルトラマラソン · Hokkaido
+LOCATION:北海道
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 27 Jun 2027 · H
+ okkaido · 北海道\n\nDistances: 100 km · 42.195 km\nEnglish name: Lake
+  Saroma 100km Ultra Marathon\nNotes: AIMS member race\n\nOfficial: https:/
+ /saromanblue.jp/index.shtml\nAIMS: https://aims-worldrunning.org/races/758
+ .html\n\nSources: AIMS · checked 2 Dec 2026
+URL:https://saromanblue.jp/index.shtml
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-70c711d9db86@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:XC · 第50回蔵王坊平クロスカントリー大会 · Yamagat
+ a
+LOCATION:蔵王坊平アスリートヴィレッジ\, 山形県上山市
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 1 Aug 20
+ 27 · Yamagata · 山形県上山市\n\nVenue: 蔵王坊平アスリート
+ ヴィレッジ\nNotes: JAAF calendar\n\nJAAF: https://www.jaaf.or.jp/comp
+ etition/detail/2152/\n\nSources: JAAF · checked 2 Dec 2026
+URL:https://www.jaaf.or.jp/competition/detail/2152/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3d8b76edc2d3@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:TRAIL · 富良野トレイルラン · Hokkaido
+LOCATION:富良野スキー場 北の峰ターミナル（スタート・
+ ゴール）\, 北海道富良野市
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 26 Sep 2027 · H
+ okkaido · 北海道富良野市\n\nDistances: 29 km · 10 km\nEvents: 29k
+  · 10k\nVenue: 富良野スキー場 北の峰ターミナル（スター
+ ト・ゴール）\nEntry: 9 Sep – 9 Sep 2027 · opens 9 Sep 2027\nFee: 
+ 29km 10\,000円／10km 8\,000円（記念品・傷害保険込み）\nCapa
+ city: 29km 200名／10km 200名\nOrganiser: 富良野トレイルラン＆
+ ピクニック実行委員会（企画運営：アクトレップ株式
+ 会社）\n\nOfficial: https://www.actrep-sports.com/hurano-trailrun/\nGui
+ de (TrailRunner.jp): https://trailrunner.jp/race-detail-furano-trail-run.h
+ tml\n\nSources: TrailRunner.jp · checked 2 Dec 2026
+URL:https://www.actrep-sports.com/hurano-trailrun/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a75c4bdb0d8b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:TRAIL · 紫波あづまねトレイル · Iwate
+LOCATION:あづまね温泉保養公園 大会特設会場（※前回実
+ 績）\, 岩手県紫波郡紫波町
+DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 26 Sep 2027 · I
+ wate · 岩手県紫波郡紫波町\n\nDistances: 33 km · 22 km · 11 km\
+ nEvents: 33k · 22k · 11k\nVenue: あづまね温泉保養公園 大会
+ 特設会場（※前回実績）\nEntry: 27 Apr – 13 Sep 2026 · closed
+ \nOrganiser: 紫波あづまねトレイル実行委員会（NPOランフ
+ ィールドジャパン内）\nNotes: Distances from previous edition\n\n
+ Official: https://azumanetrail.com/\nGuide (TrailRunner.jp): https://trail
+ runner.jp/race-detail-shiwa-azumane-trail.html\n\nSources: TrailRunner.jp 
+ · checked 2 Dec 2026
+URL:https://azumanetrail.com/
+CATEGORIES:Trail & Mountain,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-ad26eeb43fa7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:EKIDEN · 第47回全日本実業団対抗女子駅伝競走大会(
+ クイーンズ駅伝) · Miyagi
+LOCATION:松島町文化観光交流館 アトレ・るHall（スタート
+ ）\, 宮城県宮城郡松島町
+DESCRIPTION:ELITE & CHAMPIONSHIPS · エリート・選手権\nSun 28 Nov 2
+ 027 · Miyagi · 宮城県宮城郡松島町\n\nVenue: 松島町文化観
+ 光交流館 アトレ・るHall（スタート）\nNotes: JAAF calendar\n
+ \nOfficial: http://www.jita-trackfield.jp/schedule/\nJAAF: https://www.jaa
+ f.or.jp/competition/detail/2177/\n\nSources: JAAF · checked 2 Dec 2026
+URL:http://www.jita-trackfield.jp/schedule/
+CATEGORIES:Elite & Championships,Hokkaido & Tohoku,Miyagi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

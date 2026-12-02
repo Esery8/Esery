@@ -1,0 +1,1051 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Japan Running 2027//Race Calendar 1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JR27 · Ultramarathon
+NAME:JR27 · Ultramarathon
+X-WR-CALDESC:50 km and beyond · plus timed road ultras. Running events in 
+ Japan during 2027 compiled from RUNNET · Sports Entry · e-moshicom · LA
+ WSON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+DESCRIPTION:50 km and beyond · plus timed road ultras. Running events in J
+ apan during 2027 compiled from RUNNET · Sports Entry · e-moshicom · LAW
+ SON DO! SPORTS · TrailRunner.jp · JAAF · AIMS. Checked 2 Dec 2026.
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+COLOR:#7A5AC8
+X-APPLE-CALENDAR-COLOR:#7A5AC8
+BEGIN:VEVENT
+UID:jr27-0d7bad0e75fe@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:ULTRA · 第10回 屋久島一周ウルトラECOマラニック2027
+  · Kagoshima
+LOCATION:100km 55km 屋久島町役場本庁 ｜ 26km いなか浜\, 鹿児
+ 島県屋久島町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 10 Jan 2027 · K
+ agoshima · 鹿児島県屋久島町\n\nDistances: 100 km · 55 km · 26 k
+ m\nEvents: 100km アーリースタート · 100km · 55km · 26km · 26km
+ ファミリー\nStart: 04:50 100km アーリースタート · 05:00 100k
+ m · 05:10 100km · 05:20 100km · 05:30 100km …\nVenue: 100km 55km 屋
+ 久島町役場本庁 ｜ 26km いなか浜\nEntry: 5 Aug – 31 Oct 2026 
+ · closed\nFee: 100kmの部 18000円 55km10500円 26kmの部 個人6500円
+  ファミリー1組8000円\nCapacity: 100km700人 55km100人 26km個人10
+ 0人 ファミリー25組\nTime limits: 100km アーリースタート 16
+ 時間10分（関門あり） · 100km 16時間00分（関門あり） · 
+ 100km 15時間50分（関門あり） · 100km 15時間40分（関門あ
+ り） · 100km 15時間30分（関門あり）\nOrganiser: 屋久島ウ
+ ルトラマラソン実行委員会\nLast edition: 453人\nAbout: 大会
+ コースの20%が世界自然遺産エリアの西部林道。照葉樹
+ の美しい林道では「ヤクジカ」や「ヤクザル」が迎え
+ てくれます。\n\nOfficial: https://yakushima-ultramarathon.com\nEntry
+  (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.
+ do?raceId=394455&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://yakushima-ultramarathon.com
+CATEGORIES:Ultramarathon,Kyushu & Okinawa,Kagoshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-5b860aa28e53@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:ULTRA · THE CHALLENGE RACE NAGOYA 2 · Aichi
+LOCATION:名古屋市西区山田町大字上小田井3527\, 愛知県名
+ 古屋市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 6 Feb 2027 · Ai
+ chi · 愛知県名古屋市\n\nDistances: 50 km · 42.195 km · 30 km · 
+ 21.0975 km · 10 km · 5 km\nEvents: フルマラソン · 30km(非公認
+ ） · ハーフマラソン · 10km · 5km · 1マイル · 【R.LEAGUE
+ 登録者】フルマラソン · 【R.LEAGUE登録者】30km · 【R.LEAG
+ UE登録者】ハーフマラソン · 【R.LEAGUE登録者】10km\nStart:
+  check-in from 08:00\nVenue: 名古屋市西区山田町大字上小田井
+ 3527\nEntry: 12 Aug 2026 – 2 Feb 2027 · open\nFee: ¥3\,000–¥14\,300
+ \nOrganiser: 株式会社OFFICE YAGI\nNotes: JAAF-certified course\nAbout:
+  愛知・名古屋で開催の日本陸連公認レース！IAU 50km世
+ 界選手権 日本代表選考シリーズ 指定大会50km・フルマ
+ ラソン・30kmハーフマラソン・10K・5K・1マイルで開催！
+ 申込規約をご一読の上、エントリーをお願いします。
+ ＜大会の4つの…\n\nOfficial: https://race.rdc-run.com/series/nagoya
+ /\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/106836\nEnt
+ ry (e-moshicom): https://moshicom.com/152363\nEntry (LAWSON DO! SPORTS): h
+ ttps://do.l-tike.com/app/dss/race/detail?acd=nGUpZO6XMzC\n\nSources: Sport
+ s Entry · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/nagoya/
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-3cb84c520683@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ULTRA · AMAMI yori yori RUN2027 · Kagoshima
+LOCATION:奄美リゾート ばしゃ山村\, 鹿児島県
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 7 Feb 2027 · Ka
+ goshima · 鹿児島県\n\nDistances: 100 km · 50 km\nEvents: 【100km】
+ ソロ · 【100km】ワラーチ · 【100km】チーム 4名 · 【100km
+ 】チーム 5名 · 【100km】チーム 6名 · 【100km】チーム 7
+ 名 · 【100km】チーム 8名 · 【100km】チーム 9名 · 【100km
+ 】チーム 10名 · 【50km】ソロ\nVenue: 奄美リゾート ばし
+ ゃ山村\nEntry: 1 Sep – 7 Dec 2026 · open\nFee: ¥14\,000–¥44\,000
+ \nOrganiser: RUN実行委員会\nAbout: 世界自然遺産にも登録さ
+ れた、美しく稀少な生態系を持つ自然の王国「奄美大
+ 島」。山海を駆けめぐり、島の幸をいただく、100kmと50k
+ mのONE＆ONLYな走る旅。マラソン大会・ランニングのイベ
+ ントに参加するなら「スポーツエントリー」\n\nOfficial: 
+ https://amami-run.jp\nEntry (Sports Entry): https://www.sportsentry.ne.jp/
+ event/t/106992\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://amami-run.jp
+CATEGORIES:Ultramarathon,Kyushu & Okinawa,Kagoshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-78a5fc96b097@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:ULTRA · THE CHALLENGE RACE YAMAGUCHI 2 · Yamaguchi
+LOCATION:山口県山口市阿知須10509-50 山口きらら博記念公園
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 20 Feb 2027 · Y
+ amaguchi · 山口県山口市\n\nDistances: 50 km · 42.195 km · 30 km 
+ · 21.0975 km · 10 km · 5 km\nEvents: フルマラソン · 30km · ハ
+ ーフマラソン · 10km · 5km · 1マイル · 【R.LEAGUE登録者】
+ フルマラソン · 【R.LEAGUE登録者】30km · 【R.LEAGUE登録者
+ 】ハーフマラソン · 【R.LEAGUE登録者】10km\nStart: check-in f
+ rom 08:00\nVenue: 山口県山口市阿知須10509-50 山口きらら博
+ 記念公園\nEntry: 12 Aug 2026 – 16 Feb 2027 · open\nFee: ¥3\,000–
+ ¥14\,300\nOrganiser: 株式会社OFFICE YAGI\nNotes: JAAF-certified cours
+ e\nAbout: 山口で開催の日本陸連公認レース！IAU 50km世界
+ 選手権 日本代表選考レースシリーズ 指定大会50km・フ
+ ルマラソン・30kmハーフマラソン・10K・5K・1マイルで開
+ 催！申込規約をご一読の上、エントリーをお願いしま
+ す。＜大会の5つの特…\n\nOfficial: https://race.rdc-run.com/seri
+ es/yamaguchi/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t
+ /106838\nEntry (e-moshicom): https://moshicom.com/152367\nEntry (LAWSON DO
+ ! SPORTS): https://do.l-tike.com/app/dss/race/detail?acd=P5rgVUIpzLc\n\nSo
+ urces: Sports Entry · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 20
+ 26
+URL:https://race.rdc-run.com/series/yamaguchi/
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Yamaguchi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-25f6aaaab938@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ULTRA · ETAJIMA ODYSSEY 2027 · Hiroshima
+LOCATION:小用みなと公園\, 広島県江田島市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 7 Mar 2027 · Hi
+ roshima · 広島県江田島市\n\nDistances: 100 km · 50 km · 30 km ·
+  16 km\nEvents: 100km · 50km · 30km · 16km\nStart: 05:30 100km · 08:00
+  50km · 09:00 30km · 10:00 16km\nVenue: 小用みなと公園\nEntry: 18
+  Nov 2026 – 31 Jan 2027 · open\nFee: 100km/20\,000円・50km/15\,000円
+ ・30km/10\,000円・16km/7\,000円 ※U25割（大会当日時点で25歳
+ 以下の方は、25％割引）、グループ割（4名以上で25％割
+ 引）あり。併用不可。\nCapacity: 100km/150名・50km/200名・30k
+ m/250名・16km/400名\nTime limits: 100km 15時間 ※関門あり · 50k
+ m 10時間 ※関門あり · 30km 7時間 ※関門あり · 16km 5時間
+  ※関門あり\nOrganiser: えたじまオデッセイ実行委員会\nA
+ bout: 江田島の自然や歴史、文化、人との出会いを楽し
+ みながら島を巡るジャーニーランを開催。\n\nEntry (RUNNET
+ ): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=403633&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=403633&div=1
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-1f9b6e163b69@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ULTRA · 第11回 南房総100km・75kmみちくさウルトラマ
+ ラソン · Chiba
+LOCATION:三日月シーパークホテル勝浦 ※ウェーブスター
+ ト\, 千葉県勝浦市、御宿町、鴨川市、南房総市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 13 Mar 2027 · C
+ hiba · 千葉県勝浦市、御宿町、鴨川市、南房総市\n\nDista
+ nces: 100 km · 75 km\nEvents: 100km · 75km\nStart: 05:00\nVenue: 三日
+ 月シーパークホテル勝浦 ※ウェーブスタート\nEntry: 1 Oc
+ t 2026 – 31 Jan 2027 · open\nFee: 100km2万円 75km1万6000円\nCapacit
+ y: 100km200人 75km300人\nTime limits: 100km 14時間15分 関門65.7km
+ 地点9時間15分 · 75km 14時間15分 関門41.3km地点9時間15分\nO
+ rganiser: みちくさマラニック走援隊\nLast edition: 600人\nAbou
+ t: みちくさ大人気の大会のひとつ！ 南房総の豊かな海
+ ・山を 贅沢に走るウルトラマラソン！ 日の出から、日
+ 没まで続く海岸線の美しいコースとみちくさ名物の人
+ 情の溢れる ゲキウマエイドを、是非お楽しみください
+ ！ スタッフ、開催地域のボランティア一同…\n\nOfficial:
+  http://michikusa-ultra.com/\nEntry (RUNNET): https://runnet.jp/entry/runt
+ es/user/pc/competitionDetailAction.do?raceId=398973&div=1\nEntry (Sports E
+ ntry): https://www.sportsentry.ne.jp/event/t/107111\n\nSources: RUNNET · 
+ Sports Entry · checked 2 Dec 2026
+URL:http://michikusa-ultra.com/
+CATEGORIES:Ultramarathon,Kanto,Chiba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-6acf0a758286@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ULTRA · THE CHALLENGE RACE HIROSHIMA 2 · Hiroshima
+LOCATION:福山市千代田町1-2-23 芦田川かわまち広場\, 広島
+ 県福山市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 14 Mar 2027 · H
+ iroshima · 広島県福山市\n\nDistances: 50 km · 42.195 km · 30 km 
+ · 21.0975 km · 10 km · 5 km\nEvents: フルマラソン · 30km · ハ
+ ーフマラソン · 10km · 5km · 1マイル · 【R.LEAGUE登録者】
+ フルマラソン · 【R.LEAGUE登録者】30km · 【R.LEAGUE登録者
+ 】ハーフマラソン · 【R.LEAGUE登録者】10km\nStart: check-in f
+ rom 08:00\nVenue: 福山市千代田町1-2-23 芦田川かわまち広場\
+ nEntry: 11 Jul 2026 – 9 Mar 2027 · open\nFee: ¥3\,000–¥14\,300\nOrg
+ aniser: 株式会社OFFICE YAGI\nNotes: JAAF-certified course\nAbout: 広
+ 島・福山で開催の日本陸連公認レース！IAU 50km世界選手
+ 権 日本代表選考レースシリーズ 指定大会50km・フルマ
+ ラソン・30kmハーフマラソン・10K・5K・1マイルで開催！
+ 申込規約をご一読の上、エントリーをお願いします。
+ ＜大会の4…\n\nOfficial: https://race.rdc-run.com/series/hiroshima\nE
+ ntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/106461\nEntry (
+ e-moshicom): https://moshicom.com/150403\nEntry (LAWSON DO! SPORTS): https
+ ://do.l-tike.com/app/dss/race/detail?acd=o1cgtSrxRdN\n\nSources: Sports En
+ try · e-moshicom · LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/hiroshima
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-10cd2f0e3032@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ULTRA · 第9回 茨城100Kウルトラマラソン in 鹿行 · Ib
+ araki
+LOCATION:北浦公民館\, 茨城県行方市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 14 Mar 2027 · I
+ baraki · 茨城県行方市\n\nDistances: 100 km\nEvents: 100km\nStart: 0
+ 5:00\nVenue: 北浦公民館\nEntry: 1 Oct – 15 Dec 2026 · closed\nFee:
+  100km：20\,000円\nCapacity: 800名\nTime limits: 100km 14時間、関
+ 門あり\nOrganiser: 茨城100Kウルトラマラソン実行委員会・
+ 行方市\nAbout: 非公認コースではありますが、序盤は世
+ 界記録更新を上回るペースで走れるほどフラットなコ
+ ースです。初めてウルトラマラソンに挑戦する方や、
+ 自己記録更新を目指す方にはおすすめの大会です。\n\nE
+ ntry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAct
+ ion.do?raceId=398338&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=398338&div=1
+CATEGORIES:Ultramarathon,Kanto,Ibaraki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2b330876655c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:ULTRA · 2027 BIWAKO 24 · Shiga
+LOCATION:大津湖岸なぎさ公園（スタート／フィニッシュ会
+ 場）\, 滋賀県大津市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 20 – Sun 21 Ma
+ r 2027 · Shiga · 滋賀県大津市\n\nFormat: 24 h · 12 h · 6 h · 4 
+ h\nEvents: BIWAKO 24 24時間走（レイトエントリー） · BIWAKO 2
+ 4 12時間走（レイトエントリー） · BIWAKO 24 6時間走（レ
+ イトエントリー） · BIWAKO 24 4時間走（レイトエントリ
+ ー）\nStart: check-in from 08:30\nVenue: 大津湖岸なぎさ公園（
+ スタート／フィニッシュ会場）\nEntry: 2 Dec 2026 – 15 Jan 2
+ 027 · open\nFee: ¥7\,000–¥18\,000\nOrganiser: トレイルフェス
+ トランニングカンパニー\nAbout: 琵琶湖のほとり・大津
+ 湖岸なぎさ公園の周回コース（1周 約1.9km・予定）で行
+ う時間走「2027 BIWAKO 24」（2027/3/20〜21）のレイトエント
+ リーページです。24時間走・12時間走・6時間走・4時間
+ 走の4種目。受付は20…\n\nOfficial: https://go-trail.net/pages/biw
+ ako24\nEntry (e-moshicom): https://moshicom.com/159337\n\nSources: e-moshi
+ com · checked 2 Dec 2026
+URL:https://go-trail.net/pages/biwako24
+CATEGORIES:Ultramarathon,Kansai,Shiga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-82728153b570@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ULTRA · THE CHALLENGE RACE 49 · Tokyo
+LOCATION:荒川河川敷(戸田橋陸上競技場前発着コース)\, 東
+ 京都板橋区
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 28 Mar 2027 · T
+ okyo · 東京都板橋区\n\nDistances: 50 km · 42.195 km · 30 km · 21
+ .0975 km · 10 km · 5 km\nEvents: 50km · フルマラソン · 30km · 
+ ハーフマラソン · 10km · 5km · 1マイル\nStart: check-in from 0
+ 8:00\nVenue: 荒川河川敷(戸田橋陸上競技場前発着コース)\n
+ Entry: 27 Oct 2026 – 22 Mar 2027 · open\nFee: ¥3\,300–¥14\,300\nOrg
+ aniser: THE CHALLENGE RACE 実行委員会\nNotes: JAAF-certified course\n
+ About: THE CHALLENGE RACE高低差2m以内の日本一の高速コース
+ ！IAU 50km世界選手権 日本代表選考レースシリーズ種目
+ は50km・フルマラソン・30K・ハーフマラソン・10K・5K・1
+ マイルで、本大会は日本陸連公認レースとなり…\n\nOffi
+ cial: https://race.rdc-run.com/series/tokyo-arakawa\nEntry (Sports Entry):
+  https://www.sportsentry.ne.jp/event/t/107650\nEntry (e-moshicom): https:/
+ /moshicom.com/155480\nEntry (LAWSON DO! SPORTS): https://do.l-tike.com/app
+ /dss/race/detail?acd=JAU_0k4WF4P\n\nSources: Sports Entry · e-moshicom ·
+  LAWSON DO! SPORTS · checked 2 Dec 2026
+URL:https://race.rdc-run.com/series/tokyo-arakawa
+CATEGORIES:Ultramarathon,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-078f651d1894@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:ULTRA · 桜と陶芸の里ウルトラジョグトリップ since 
+ 2013 · Saga
+LOCATION:有田町役場(職員)駐車場\, 佐賀県西松浦郡有田町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 4 Apr 2027 · Sa
+ ga · 佐賀県西松浦郡有田町\n\nEvents: 参加料\nStart: check-in
+  from 06:00\nVenue: 有田町役場(職員)駐車場\nEntry: 14 Nov 2026 
+ – 21 Mar 2027 · open\nFee: ¥8\,000\nCapacity: 110人\nOrganiser: 一
+ 般社団法人ジョグトリップ\nAbout: 今回から有田町役場(
+ 職員)駐車場スタート＆ゴール！ コース上でソメイヨシ
+ ノ・しだれ桜・山桜が見れる！ 陶芸の里から里へめぐ
+ りジョグ旅！ 陶芸の歴史と伝統に彩られた有田の町並
+ み！ 波佐見焼から伊万里焼の大川内山へ！ 伊万里から
+ 有田に向かう有…\n\nOfficial: https://www.jogtrip.org/trip/index.p
+ hp/view/340\nEntry (e-moshicom): https://moshicom.com/158254\n\nSources: e
+ -moshicom · checked 2 Dec 2026
+URL:https://www.jogtrip.org/trip/index.php/view/340
+CATEGORIES:Ultramarathon,Kyushu & Okinawa,Saga
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-df1d3ae560d7@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:ULTRA · 第12回 多摩川ネイチャーマラソン(東京ウル
+ トラ100K) · Tokyo
+LOCATION:大田区羽田～福生市南田園の多摩川左岸\, 東京都
+ 大田区
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 11 Apr 2027 · T
+ okyo · 東京都大田区\n\nDistances: 100 km · 80 km · 60 km · 50 km
+  · 40 km · 30 km\nEvents: ウルトラマラソン\nVenue: 大田区羽
+ 田～福生市南田園の多摩川左岸\nEntry: 12 Nov 2026 – 24 Mar 
+ 2027 · open\nFee: ¥2\,500–¥14\,000\nCapacity: ［100キロ］150人 
+ ［80キロ］100人 ［60キロ］100人 ［50キロ］50人 ［50キロ
+ ペア］25組 ［40キロウォーク］150人 ［30キロウォーク］
+ 100人 ［20キロウォーク］100人 ※定員になり次第…\nOrgan
+ iser: イベント情報センター\nAbout: 信号が1本もない多摩
+ 川を羽田から福生まで50km往復。新しい自分と仲間を発
+ 見する日となります。電車で行って電車で帰れるカジ
+ ュアル＆ハードなウルトラマラソン。100・80・60・50kmの
+ 4種目のほか、40km・30km・20kmウォークも…\n\nOfficial: https
+ ://earthrunclub.net/\nEntry (Sports Entry): https://www.sportsentry.ne.jp/
+ event/t/107708\n\nSources: Sports Entry · checked 2 Dec 2026
+URL:https://earthrunclub.net/
+CATEGORIES:Ultramarathon,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-da81ab7a4d06@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:ULTRA · 第12回多摩川ネイチャーマラソン&ウォーク(
+ 東京ウルトラ100K) · Kanagawa
+LOCATION:大田区田園調布本町先の丸子橋緑地（丸子の渡し
+ 跡地）\, 神奈川県大田区～福生市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 11 Apr 2027 · K
+ anagawa · 神奈川県大田区～福生市\n\nDistances: 100 km · 80 km
+  · 60 km · 50 km · 40 km · 30 km\nEvents: 100km · 80km · 60km · 50k
+ m · 40kmウォーク · 30kmウォーク · 20kmウォーク\nStart: 06:0
+ 0 100km · 07:00 80km · 07:30 60km · 07:30 50km · 06:30 40kmウォー
+ ク …\nVenue: 大田区田園調布本町先の丸子橋緑地（丸子
+ の渡し跡地）\nEntry: 21 Nov 2026 – 22 Mar 2027 · open\nFee: 100km
+ 1万4000円 80km1万2000円 60km9000円 50km8000円（ペア1万円） 40k
+ m・30km・20kmウォーク各2500円\nCapacity: 100km200人 80km・60km
+ ・50km各100人 50kmペア25組 40km・30km・20kmウォーク各150人\n
+ Time limits: 100km 13時間 ※各チェックポイントで関門あり 
+ · 80km 10時間 ※各チェックポイントで関門あり · 60km 8
+ 時間 ※各チェックポイントで関門あり · 50km 7時間 ※
+ 各チェックポイントで関門あり · 40kmウォーク 11時間※
+ 各チェックポイントで関門あり\nOrganiser: ＮＰＯ法人日
+ 本アウトフィットネス協会／アースランクラブ\nLast edit
+ ion: 450名\nAbout: 信号が1本もない多摩川を羽田から福生
+ まで50km往復。電車で行って電車で帰ってくるカジュア
+ ル＆ハードなウルトラマラソン。100・80・60・50kmの4種
+ 目のほか、40km・30km・20kmウォークもあり。スタートは
+ 丸子橋下流300ｍの…\n\nOfficial: https://earthrunclub.net/competit
+ ion/20270411_tamagawa_nature_12/\nEntry (RUNNET): https://runnet.jp/entry/
+ runtes/user/pc/competitionDetailAction.do?raceId=404153&div=1\n\nSources: 
+ RUNNET · checked 2 Dec 2026
+URL:https://earthrunclub.net/competition/20270411_tamagawa_nature_12/
+CATEGORIES:Ultramarathon,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-0e06cf1eba9c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:ULTRA · 第6回 渥美半島ウルトラネイチャーラン · A
+ ichi
+LOCATION:田原市ふるさと教育センター\, 愛知県田原市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 17 Apr 2027 · A
+ ichi · 愛知県田原市\n\nDistances: 100 km · 71 km\nEvents: 100km（
+ エキスパートコース） · 71km（チャレンジコース）\nStar
+ t: 05:00 100km（エキスパートコース · 07:00 71km（チャレン
+ ジコース\nVenue: 田原市ふるさと教育センター\nEntry: 6 Nov
+  2026 – 20 Mar 2027 · open\nFee: 100km18\,000円／71km15\,000円\nCapa
+ city: 100km 200名／71km 300名\nTime limits: 100km（エキスパート
+ コース） 14時間 ※関門あり · 71km（チャレンジコース
+ ） 12時間 ※関門あり\nOrganiser: 渥美半島ウルトラネイチ
+ ャーラン実行委員会\nLast edition: 562人\nAbout: 愛知県最南
+ 端の渥美半島で、自然（ネイチャー）を楽しむ100km、71k
+ mのウルトラランニング。「田原市ふるさと教育センタ
+ ー」をスタート・ゴールとして田原市全域の道・山・
+ 海岸の自然の地形を走ります。 常に変化する景色と路
+ 面は飽きさせることな…\n\nOfficial: https://www.aunr.website/\n
+ Entry (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAc
+ tion.do?raceId=401833&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://www.aunr.website/
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d677e2a080bd@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 周防大島ウルトラマラニック2027 · Yamaguchi
+LOCATION:片添ヶ浜海浜公園オートキャンプ場 円形広場\, 
+ 山口県大島郡周防大島町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · Y
+ amaguchi · 山口県大島郡周防大島町\n\nDistances: 100 km · 70 k
+ m · 35 km · 30 km\nEvents: 100km（アーリー） · 70km（アーリ
+ ー） · 35km（アーリー） · 100km（通常） · 70km（通常） 
+ · 35km（通常）\nStart: check-in from 03:30\nVenue: 片添ヶ浜海浜
+ 公園オートキャンプ場 円形広場\nEntry: 14 Oct – 31 Dec 2026
+  · open\nFee: ¥9\,000–¥20\,000\nOrganiser: 株式会社フラッグ
+ ・プロダクション\nAbout: 山口県東部にある“瀬戸内の
+ ハワイ”「周防大島」。 潮風に包まれた美しい自然の
+ 中を走りながら、エイドステーションで島の恵みを堪
+ 能し、地元の人々と心温まる交流を楽しめます。 周防
+ 大島の魅力を丸ごと全身で感じられる、アロハで特別
+ な1日にきっとな…\n\nOfficial: https://suooshima-maranic.jp/\nEntr
+ y (e-moshicom): https://moshicom.com/155942\n\nSources: e-moshicom · chec
+ ked 2 Dec 2026
+URL:https://suooshima-maranic.jp/
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Yamaguchi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-2a8b196e1c58@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第10回室戸阿南海岸国定公園ウルトラマラ
+ ソン大会 · Kochi
+LOCATION:室戸世界ジオパークセンター\, 高知県室戸市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · K
+ ochi · 高知県室戸市\n\nEvents: A.参加チケット（当日参加
+ 者） · B.前泊参加チケット(単身参加者）（夕食送迎付
+ き） · C.前泊参加チケット(サポート者同泊コース）\nSt
+ art: check-in from 03:00\nVenue: 室戸世界ジオパークセンター\n
+ Entry: 15 Jan – 15 Feb 2027 · opens 15 Jan 2027\nFee: ¥25\,000–¥55\
+ ,000\nOrganiser: NPO法人阿南未来創造社\nAbout: 高知県室戸ジ
+ オパークセンターを午前4時にスタートし徳島県阿南市
+ かもだ岬温泉に午後7時までの120ｋｍを15時間で完走を
+ 目指すウルトラマラソン大会\n\nOfficial: https://www.muroto-an
+ an.com/\nEntry (e-moshicom): https://moshicom.com/156632\n\nSources: e-mos
+ hicom · checked 2 Dec 2026
+URL:https://www.muroto-anan.com/
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Kochi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-9bec9e6fa628@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第18回 水都大阪100kmウルトラマラニック · O
+ saka
+LOCATION:大阪府大阪市中央区大阪城３−３ 教育塔広場
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · O
+ saka · 大阪府大阪市\n\nDistances: 100 km · 70 km\nEvents: 100km【
+ 5:30アーリースタート】 · 100km【6:00アーリースタート】
+  · 100km【6:30スタート】 · 70km【5:30アーリースタート】 
+ · 70km【6:00アーリースタート】 · 70km【6:30スタート】\nS
+ tart: 05:30 100km【5:30アーリースタート】 · 06:00 100km【6:00
+ アーリースタート】 · 06:30 100km【6:30スタート】 · 05:30 
+ 70km【5:30アーリースタート】 · 06:00 70km【6:00アーリース
+ タート】 …\nVenue: 大阪府大阪市中央区大阪城３−３ 教
+ 育塔広場\nEntry: 20 Dec 2026 – 10 Feb 2027 · opens 20 Dec 2026\nFee
+ : 100km1万6000 円 70km1万4000 円\nCapacity: 100km 500人、70km 400人
+ \nTime limits: 100km【5:30アーリースタート】 15時間（関門
+ 数か所あり） · 100km【6:00アーリースタート】 14時間30
+ 分（関門数か所あり） · 100km【6:30スタート】 14時間（
+ 関門数か所あり） · 70km【5:30アーリースタート】 12時
+ 間（関門数か所あり） · 70km【6:…\nOrganiser: 大阪ウルト
+ ラ実行委員会\nLast edition: 800人\nAbout: 大阪の中心地・大
+ 阪城からの、日帰りできる100kmウルトラマラニックです
+ 。\n\nOfficial: https://osakaultra.com\nEntry (RUNNET): https://runnet.jp
+ /entry/runtes/user/pc/competitionDetailAction.do?raceId=404173&div=1\nEntr
+ y (Sports Entry): https://www.sportsentry.ne.jp/event/t/107746\n\nSources:
+  RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://osakaultra.com
+CATEGORIES:Ultramarathon,Kansai,Osaka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e5fadeab526b@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第27回 奥熊野いだ天ウルトラマラソン · Wak
+ ayama
+LOCATION:那智の滝(神)～補陀洛山寺(仏)【那智勝浦町】\, 
+ 和歌山県東牟婁郡那智勝浦町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · W
+ akayama · 和歌山県東牟婁郡那智勝浦町\n\nDistances: 100 km ·
+  80 km · 65 km\nEvents: 100km · 80km(65歳以上) · 65km\nStart: check-
+ in from 03:50\nVenue: 那智の滝(神)～補陀洛山寺(仏)【那智勝
+ 浦町】\nEntry: 4 Nov – 20 Nov 2026 · closed\nFee: ¥19\,000–¥24\,
+ 000\nOrganiser: 奥熊野いだ天ウルトラマラソン実行委員会\
+ nAbout: 世界遺産「紀伊山地の霊場と参詣道」の構成資産
+ である熊野那智大社・那智の滝前をスタートし、熊野
+ 灘を望む絶景や、「にほんの里100選」に選ばれた口色
+ 川の里山を駆け抜け、同じく世界遺産である補陀洛山
+ 寺を目指します。 熊野の豊かな自然と、地域の人…\n\n
+ Official: http://okukumano.com/\nEntry (e-moshicom): https://moshicom.com/
+ 153722\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:http://okukumano.com/
+CATEGORIES:Ultramarathon,Kansai,Wakayama
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-033db9acdc64@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第37回チャレンジ富士五湖ウルトラマラソ
+ ン · Yamanashi
+LOCATION:富士北麓公園\, 山梨県富士吉田市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · Y
+ amanashi · 山梨県富士吉田市\n\nDistances: 120 km · 100 km · 80 
+ km · 62 km\nEvents: FUJI 5LAKES 120km · FUJI 4LAKES 100km · FUJI 4LAKES
+  80km · FUJI 3LAKES 62km · FUJI100K RECORD CHALLENGE【エリート】
+ （公認取得計画中） · FUJI100K RECORD CHALLENGE【一般】（公
+ 認取得計画中）\nStart: 04:00 FUJI 5LAKES 120km · 04:30 FUJI 4LAKES
+  100km · 06:00 FUJI 4LAKES 80km · 06:45 FUJI 3LAKES 62km · 05:30 FUJI10
+ 0K RECORD CHALL… …\nVenue: 富士北麓公園\nEntry: 30 Oct 2026 – 
+ 31 Jan 2027 · open\nFee: FUJI 5LAKES 120km25\,000円（U25 20\,000円） 
+ FUJI 4LAKES 100km23\,000円（U25 18\,400円） FUJI 4LAKES 80km21\,500円
+ （U25 17\,200円） FUJI 3LAKES 62km19\,500円（U25 15\,600円）…\nCa
+ pacity: 120km（一般）650人（U25）30人、100km（一般）2\,000人
+ （U25）90人、 80km（一般）1\,000人（U25）40人、 62km（一般
+ ）650人（U25）40人 FUJI100K RECORD C…\nTime limits: FUJI 5LAKES 120
+ km 15時間15分、関門あり · FUJI 4LAKES 100km 14時間、関門あ
+ り · FUJI 4LAKES 80km 12時間30分、関門あり · FUJI 3LAKES 62km 1
+ 1時間、関門あり · FUJI100K RECORD CHALLENGE…\nOrganiser: チャ
+ レンジ富士五湖実行委員会\nLast edition: 4\,494名\nAbout: 世
+ 界遺産である雄大な富士山と美しい湖、満開の桜並木
+ を眺めながら、ウルトラマラソンを存分にご堪能くだ
+ さい。新種目【FUJI100K RECORD CHALLENGE】は日本陸上競技連
+ 盟から公認の取得を計画中です。※審査等の結果によ
+ り、公認さ…\n\nOfficial: https://www.r-wellness.com/fuji5/\nEntry (
+ RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do
+ ?raceId=398347&div=1\nEntry (RUNNET · 二次エントリー): https://run
+ net.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=404155&div=1
+ \nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107459\n\nSo
+ urces: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.r-wellness.com/fuji5/
+CATEGORIES:Ultramarathon,Chubu,Yamanashi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e89e904e8e92@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:ULTRA · 第8回 山寺蔵王ウルトラジャーニー · Yamagat
+ a
+LOCATION:山寺駐車場（スタート・ゴール会場）\, 山形県
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 18 Apr 2027 · Y
+ amagata · 山形県\n\nDistances: 110 km · 101 km · 52 km\nEvents: ウ
+ ルトラマラソン\nVenue: 山寺駐車場（スタート・ゴール
+ 会場）\nEntry: 1 Oct 2026 – 31 Jan 2027 · open\nFee: ¥15\,500–¥1
+ 9\,500\nCapacity: 400人（入金先着順） ※定員になり次第、
+ 締切り\nOrganiser: 山寺蔵王ウルトラジャーニー実行委員
+ 会\nAbout: 平成30年5月24日、「山寺と紅花」をテーマとし
+ た歴史や文化が「日本遺産」の認定をうけました。本
+ 大会は、山寺をスタートし天童・中山・山辺・上山と5
+ 市町村を巡る事が出来る大会です。桜と雪景色が織り
+ なす風景や、観光名所・温泉・山形の食を楽しみ…\n\nO
+ fficial: ［大会HP］https://jogtrail.wixsite.com/website-2\;［Facebook
+ ］https://www.facebook.com/yamaderaultra/\nEntry (Sports Entry): https://
+ www.sportsentry.ne.jp/event/t/107007\n\nSources: Sports Entry · checked 2
+  Dec 2026
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Yamagata
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-812675424e16@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270505
+SUMMARY:ULTRA · 長崎橘湾岸マラニック 2027春の長崎・諫早
+ ステージ · Nagasaki
+LOCATION:江戸町公園\, 長崎県長崎市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nMon 3 – Tue 4 May 
+ 2027 · Nagasaki · 長崎県長崎市\n\nDistances: 80 km · 55 km\nEvent
+ s: S55km部門 中期 · S55km部門 中期バス代込み · S55km部門 
+ 後期 · S55km部門 後期バス代込み · S55km部門 直前期 · S5
+ 5km部門直前期バス代込み · M80km部門 中期 · M80km部門 中
+ 期バス代込み · M80部門 後期 · M80km部門 後期バス代込
+ み\nStart: check-in from 04:00\nVenue: 江戸町公園\nEntry: 16 Dec 202
+ 6 – 21 Mar 2027 · opens 16 Dec 2026\nFee: ¥12\,000–¥18\,600\nOrgani
+ ser: NPO法人ナガサキドラゴンロードジャパン\nAbout: 野母
+ 崎半島から橘湾沿いに雲仙市小浜温泉に至る世界遺産
+ を含めたビューポイントを設定したコースです。車両
+ 交通量の少ない地元の人さえ知らない海岸線の道路は
+ 、日本の原風景を垣間見ることにもなるでしょう。反
+ 面アップダウンの連続は、超ウルトラの完走へ…\n\nOffi
+ cial: https://www.tachibanawangan.net/\nEntry (e-moshicom): https://moshic
+ om.com/158958\n\nSources: e-moshicom · checked 2 Dec 2026
+URL:https://www.tachibanawangan.net/
+CATEGORIES:Ultramarathon,Kyushu & Okinawa,Nagasaki
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-4104af559c67@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:ULTRA · ICT100 2027 · Iwate
+LOCATION:岩手県下閉伊郡普代村「普代浜園地キラウミ」
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 8 – Sun 9 May 
+ 2027 · Iwate · 岩手県普代村・田野畑村・岩泉町・宮古市
+ \n\nDistances: 100 km\nEvents: 100km\nStart: 13:00\nVenue: 岩手県下閉
+ 伊郡普代村「普代浜園地キラウミ」\nEntry: 5 Nov 2026 – 28
+  Feb 2027 · open\nFee: 選手23\,000円、ペーサー7\,500円\nCapacity
+ : 250名\nTime limits: 100km 24時間 関門あり\nOrganiser: ICT100実
+ 行委員会\nLast edition: 85名\nAbout: 大会独自のマーキング
+ なし、エイドステーションなし、必要であればコンビ
+ ニや自販機で補給する。事前準備と判断力が試される
+ セルフナビゲーションの過酷なレースです。\n\nOfficial: 
+ https://iwate-coastal-trail-100km.com/\nEntry (RUNNET): https://runnet.jp/
+ entry/runtes/user/pc/competitionDetailAction.do?raceId=402813&div=1\n\nSou
+ rces: RUNNET · checked 2 Dec 2026
+URL:https://iwate-coastal-trail-100km.com/
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-d822281cfdde@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ULTRA · 第7回 君津ウルトラマラソン · Chiba
+LOCATION:君津市\, 千葉県君津市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 8 May 2027 · Ch
+ iba · 千葉県君津市\n\nDistances: 55 km\nEvents: ウルトラマラ
+ ソン\nVenue: 君津市\nEntry: 4 Dec 2026 – 5 Apr 2027 · opens 4 Dec 
+ 2026\nFee: ¥12\,000\nCapacity: 500人 ※定員になり次第、締め
+ 切り\nOrganiser: 君津ウルトラマラソン実行委員会\nAbout: 
+ 君津の“まちの魅力”を本事業を通じ国内外へ発信す
+ るという思いに集った有志による都心から1時間、君津
+ 市内を周遊する55kmのコースです、お楽しみください。
+ ※尚台風25号の災害でコースの一部の復旧が間に合わな
+ い場合、コースの変更も含め予定が変…\n\nEntry (Sports En
+ try): https://www.sportsentry.ne.jp/event/t/107925\n\nSources: Sports Entr
+ y · checked 2 Dec 2026
+URL:https://www.sportsentry.ne.jp/event/t/107925
+CATEGORIES:Ultramarathon,Kanto,Chiba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-fe5b0d5fab5c@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:ULTRA · 第33回 星の郷八ヶ岳野辺山高原100kmウルト
+ ラマラソン · Nagano
+LOCATION:南牧村社会体育館\, 長野県南牧村・小海町・北相
+ 木村・南相木村・川上村
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 16 May 2027 · N
+ agano · 長野県南牧村・小海町・北相木村・南相木村・
+ 川上村\n\nDistances: 100 km · 68 km · 42.195 km\nEvents: 100km（一
+ 般） · 68km（一般） · 42km（一般） · 100km（U25） · 68km
+ （U25） · 42km（U25）\nStart: 04:55 100km（一般 · 05:10 68km（
+ 一般 · 05:10 42km（一般 · 04:55 100km（U25 · 05:10 68km（U25 …
+ \nVenue: 南牧村社会体育館\nEntry: 6 Nov 2026 – 12 Mar 2027 · op
+ en\nFee: 【一般】100km 2万3000円、68km 1万9500円、42km 1万2500
+ 円 【U25】100km 1万8400円、68km 1万5600円、42km 1万円\nCapacity
+ : 【一般】2\,670名（100km）、290名（68km）、290名（42km）
+ 【U25】30名（100km）、10名（68km）、10名（42km）\nTime limits
+ : 100km（一般） 14時間、関門あり · 68km（一般） 9時間50
+ 分、関門あり · 42km（一般） 6時間30分、関門あり · 100k
+ m（U25） 14時間、関門あり · 68km（U25） 9時間50分、関門
+ あり\nOrganiser: 星の郷八ヶ岳野辺山高原100kmウルトラマ
+ ラソン実行委員会\nLast edition: 3265名\nAbout: 多くのウルト
+ ラランナーの皆さまに愛され、支えられながら、おか
+ げさまで30回を超える歴史ある大会へと成長することが
+ できました。種目は実力に合わせて選べる「100km、68km
+ 、42km」3種目！ 新緑の山々に囲まれて、雄大な自然を
+ 間近に体感…\n\nOfficial: https://www.r-wellness.com/nobeyama/\nEntr
+ y (RUNNET): https://runnet.jp/entry/runtes/user/pc/competitionDetailAction
+ .do?raceId=401673&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.
+ jp/event/t/107547\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.r-wellness.com/nobeyama/
+CATEGORIES:Ultramarathon,Chubu,Nagano
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-e9c4876160a1@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ULTRA · 第11回 横須賀・三浦みちくさマラソン · Kan
+ agawa
+LOCATION:三浦半島全般スタート・フィニッシュ：三浦海岸
+ \, 神奈川県
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 22 May 2027 · K
+ anagawa · 神奈川県\n\nDistances: 72 km · 63 km · 42.195 km\nEvents:
+  ウルトラマラソン · フルマラソン\nVenue: 三浦半島全般
+ スタート・フィニッシュ：三浦海岸\nEntry: 25 Dec 2026 – 2
+ 2 Mar 2027 · opens 25 Dec 2026\nFee: ¥14\,500–¥18\,500\nCapacity: 72k
+ m：300名 63km：300名 42km（ぼちぼちラン&ウォーク）：300
+ 名 ※定員になり次第、締め切り\nOrganiser: みちくさマラ
+ ニック走援隊\nAbout: 全国でも屈指の風光明媚な海岸線
+ を持つ三浦半島の横須賀市・三浦市をまるごと走る、
+ 神奈川県の唯一のウルトラマラソン大会です。豊かな
+ 海の幸や畑の幸を存分に味わっていただき、絶景を見
+ ながらアップダウンの続く難コースを走り達成感をあ
+ じわっていただき…\n\nOfficial: http://michikusa-ultra.com/\nEntr
+ y (Sports Entry): https://www.sportsentry.ne.jp/event/t/107932\n\nSources:
+  Sports Entry · checked 2 Dec 2026
+URL:http://michikusa-ultra.com/
+CATEGORIES:Ultramarathon,Kanto,Kanagawa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-20c58e10ab7a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ULTRA · 第7回ランニング&ビーフフェスタin段戸山 ·
+  Aichi
+LOCATION:ばんじゃーる駒ヶ原\, 愛知県北設楽郡設楽町
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSat 22 May 2027 · A
+ ichi · 愛知県北設楽郡設楽町\n\nDistances: 46 km · 9.2 km\nEven
+ ts: ４６ｋｍの部 : · 9.2ｋｍファンラン＆ウォーキング
+ の部 : · 9.2kmファンラン＆ウォーキングの部：（中学生
+ ） : · 9.2kmファンラン＆ウォーキングの部（小学生以下
+ ）★参加賞Tシャツ無し :\nStart: check-in from 08:00\nVenue: ば
+ んじゃーる駒ヶ原\nEntry: 29 Nov 2026 – 18 May 2027 · open\nFee:
+  ¥5\,000–¥12\,500\nCapacity: 160人\nOrganiser: ＲＩＦプロジェ
+ クト\nAbout: 標高９００ｍの段戸山麓黒田湖周回・１周
+ ９．２ｋｍを１人で５周４６ｋｍ走るソロの部、１周
+ ９．２ｋｍをのんびりとファンラン＆ウォーキングの
+ 部の２部門。段戸牛のＢＢＱ、記念Ｔシャツ付きです
+ 。走る前は「お楽しみ抽選会」。走った後は「お肉で
+ 栄養補給…\n\nOfficial: http://sakura-seitai.jpn.com/dandosan\nEntry 
+ (e-moshicom): https://moshicom.com/159049\n\nSources: e-moshicom · checke
+ d 2 Dec 2026
+URL:http://sakura-seitai.jpn.com/dandosan
+CATEGORIES:Ultramarathon,Chubu,Aichi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-f08a1c44f713@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:ULTRA · しまなみサラウンド 2027 · Hiroshima
+LOCATION:瀬戸田市民会館\, 広島県尾道市(向島・因島・生
+ 口島
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 30 May 2027 · H
+ iroshima · 広島県尾道市(向島・因島・生口島\n\nDistances: 1
+ 00 km · 60 km · 23 km\nEvents: 100km · 60km · 23km\nStart: 05:30 100km
+  · 05:30 60km · 10:00 23km\nVenue: 瀬戸田市民会館\nEntry: 9 Dec 2
+ 026 – 2 May 2027 · opens 9 Dec 2026\nFee: 100km 20\,000円 60km 17\,000
+ 円 23km 8\,000円\nCapacity: 100km 350名・60km 350名・23km 750名\nTi
+ me limits: 100km 15時間、関門あり · 60km 12時間、関門あり 
+ · 23km 5時間、関門あり\nOrganiser: しまなみサラウンド実
+ 行委員会\nLast edition: 1254名\nAbout: 広島県尾道市のしまな
+ み海道を舞台に、瀬戸内の3つの島を巡るマラニック大
+ 会。瀬戸内の多島美、地域の人とのふれあい、島のグ
+ ルメが楽しめる。種目は100km/60km/23km。\n\nOfficial: https://s
+ himanami-surround.com/\nEntry (RUNNET): https://runnet.jp/entry/runtes/use
+ r/pc/competitionDetailAction.do?raceId=400834&div=1\n\nSources: RUNNET · 
+ checked 2 Dec 2026
+URL:https://shimanami-surround.com/
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Hiroshima
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-a0f0b9d132f6@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:ULTRA · 第2回奈良ウルトラマラソン · Nara
+LOCATION:藤原宮跡 朝堂院南門跡付近\, 奈良県橿原市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 30 May 2027 · N
+ ara · 奈良県橿原市\n\nDistances: 100 km\nEvents: 100km\nStart: 04:3
+ 0\nVenue: 藤原宮跡 朝堂院南門跡付近\nEntry: 13 Nov 2026 – 26
+  Feb 2027 · closed\nFee: 一般 23\,000円、Ｕ25 18\,400円\nCapacity: 
+ 100km（一般）3\,150名 （U25）50名（ふるさと納税枠）100名
+  合計3\,300名\nTime limits: 100km 14時間30分、関門あり\nOrganis
+ er: 奈良ウルトラマラソン実行委員会\nLast edition: 2\,979名
+ \nAbout: 飛鳥の史跡、吉野の山並み、そして自然豊かな
+ 村々。 奈良中南部の文化遺産を駆け抜けるウルトラマ
+ ラソン\n\nOfficial: https://www.r-wellness.com/nara/\nEntry (RUNNET): h
+ ttps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=39
+ 8348&div=1\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/10
+ 7605\n\nSources: RUNNET · Sports Entry · checked 2 Dec 2026
+URL:https://www.r-wellness.com/nara/
+CATEGORIES:Ultramarathon,Kansai,Nara
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-71868896739a@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:ULTRA · 第11回 JAL 向津具(むかつく)ダブルマラソン 
+ · Yamaguchi
+LOCATION:長門市油谷総合運動公園\, 山口県長門市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 13 Jun 2027 · Y
+ amaguchi · 山口県長門市\n\nDistances: 84.4 km · 42.195 km · 30 km
+ \nEvents: ダブルフルマラソン（84.39km） · シングルフル
+ マラソン（42.195km） · 棚田ウォーク（約30km）\nStart: 06:0
+ 0 ダブルフルマラソン（84.39km · 08:30 シングルフルマラ
+ ソン（42.195km · 09:00 棚田ウォーク（約30km\nVenue: 長門市
+ 油谷総合運動公園\nEntry: 26 Nov 2026 – 26 Feb 2027 · open\nFee:
+  ダブルフルマラソン1万8000円 シングルフルマラソン1万
+ 4000円 棚田ウォーク8000円（小学生3000円）\nCapacity: ダブ
+ ルフルマラソン629人、シングルフルマラソン629人、棚
+ 田ウォーク300人\nTime limits: ダブルフルマラソン（84.39km
+ ） 13時間、関門あり · シングルフルマラソン（42.195km
+ ） 10時間、関門あり · 棚田ウォーク（約30km） 10時間、
+ 関門あり\nOrganiser: JAL 向津具ダブルマラソン実行委員会
+ \nLast edition: 1\,605人（第10回大会）\nAbout: 「むかつく」
+ 激坂と風光明媚な景色をめぐるコース設定。地元特産
+ 品を提供するエイドステーションでは、ホスピタリテ
+ ィあふれるボランティアスタッフが皆さまを温かくお
+ 迎えします。\n\nEntry (RUNNET): https://runnet.jp/entry/runtes/user/
+ pc/competitionDetailAction.do?raceId=401513&div=1\n\nSources: RUNNET · ch
+ ecked 2 Dec 2026
+URL:https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceI
+ d=401513&div=1
+CATEGORIES:Ultramarathon,Chugoku & Shikoku,Yamaguchi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-27c88bc36480@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:ULTRA · 第21回いわて銀河ウルトラマラソン · Iwate
+LOCATION:【ウルトラ100・ウルトラ50】サンディスクスタジ
+ アムきたかみ（北上総合運動公園 北上陸上競技場）\, 
+ 岩手県北上市・金ケ崎町・奥州市
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 13 Jun 2027 · I
+ wate · 岩手県北上市・金ケ崎町・奥州市\n\nDistances: 100 km
+  · 50 km\nEvents: ウルトラ100（100km） · ウルトラ50（50km）\
+ nStart: 04:00 ウルトラ100（100km · 10:00 ウルトラ50（50km\nVenu
+ e: 【ウルトラ100・ウルトラ50】サンディスクスタジアム
+ きたかみ（北上総合運動公園 北上陸上競技場）\nEntry: 1
+ 4 Nov 2026 – 5 May 2027 · open\nFee: 【ウルトラ100】23\,000円、
+ 【ウルトラ50】18\,000円 ※ナンバーカード、競技中の飲
+ 食、保険料、記念品、ゴール後の飲食、シャトルバス
+ 料金を含む。\nCapacity: ウルトラ100／2\,000人、ウルトラ50
+ ／500人\nTime limits: ウルトラ100（100km） 14時間、関門5カ
+ 所 · ウルトラ50（50km） 8時間、関門3カ所\nOrganiser: いわ
+ て銀河ウルトラマラソン大会実行委員会\nLast edition: 1\,5
+ 67人\nAbout: みちのくの大自然を満喫して走る岩手唯一の
+ ウルトラマラソン！ ゴール後の無料飲食サービスは大
+ 好評です。\n\nOfficial: https://iwate-ginga100.jp\nEntry (RUNNET): ht
+ tps://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?raceId=398
+ 380&div=1\n\nSources: RUNNET · checked 2 Dec 2026
+URL:https://iwate-ginga100.jp
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Iwate
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-405bfeec0c5f@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:ULTRA · サロマ湖100kmウルトラマラソン · Hokkaido
+LOCATION:北海道
+DESCRIPTION:ULTRAMARATHON · ウルトラマラソン\nSun 27 Jun 2027 · H
+ okkaido · 北海道\n\nDistances: 100 km · 42.195 km\nEnglish name: Lake
+  Saroma 100km Ultra Marathon\nNotes: AIMS member race\n\nOfficial: https:/
+ /saromanblue.jp/index.shtml\nAIMS: https://aims-worldrunning.org/races/758
+ .html\n\nSources: AIMS · checked 2 Dec 2026
+URL:https://saromanblue.jp/index.shtml
+CATEGORIES:Ultramarathon,Hokkaido & Tohoku,Hokkaido
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR
