@@ -222,35 +222,6 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:jr27-521f80c747e5@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:30K · やんちゃ村の初詣マラニック 「京都三弘法
- と未めぐり」約25km(集団走) · Kyoto
-LOCATION:JR花園駅前\, 京都府京都市
-DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 3 Jan 
- 2027 · Kyoto · 京都府京都市\n\nDistances: 25 km\nEvents: 京都三
- 弘法と未めぐり · 京都三弘法と未めぐり チームやんち
- ゃ村会員\nStart: check-in from 08:30\nVenue: JR花園駅前\nEntry: 24
-  Nov – 23 Dec 2026 · open\nFee: ¥2\,500–¥2\,700\nOrganiser: やん
- ちゃ村\nAbout: お正月三が日に弘法大師ゆかりの3つのお
- 寺をお参りすると、一年の厄を逃れるといわれていま
- す。仁和寺、神光院、教王護国寺(東寺)の他、2027年の
- 干支である未(ひつじ)にまつわるスポットにも立ち寄り
- ながらご利益をいただいて、初春の京都ランを楽…\n\nO
- fficial: http://kyoto-yanchamura.com/sub24.html\nEntry (e-moshicom): https
- ://moshicom.com/158755\n\nSources: e-moshicom · checked 2 Dec 2026
-URL:http://kyoto-yanchamura.com/sub24.html
-CATEGORIES:10K\, 5K & Fun Runs,Kansai,Kyoto
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 UID:jr27-864fbd1e6c66@japan-running-2027
 DTSTAMP:20261202T060000Z
 DTSTART;VALUE=DATE:20270104
@@ -1584,35 +1555,6 @@ DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
  nSources: Sports Entry · e-moshicom · checked 2 Dec 2026
 URL:http://www.kamakurun.jp/tochigiken-getsurei
 CATEGORIES:10K\, 5K & Fun Runs,Kanto,Tochigi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:jr27-a707e2d49292@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:RUN · クリール・シューズトライアル2027 · Tokyo
-LOCATION:江東区有明3-8-35 東京臨海広域防災公園\, 東京都
- 江東区
-DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
-  2027 · Tokyo · 東京都江東区\n\nVenue: 江東区有明3-8-35 東
- 京臨海広域防災公園\nEntry: 8 Oct 2026 – 9 Jan 2027 · open\nFee
- : ¥1\,600\nCapacity: 200人 ※定員になり次第、締め切り\nOrga
- niser: ランニングマガジン・クリール編集部\nAbout: 自分
- に合うシューズを見つけるには、コンクリートの上で
- 自分のペースで走ってみるのが最良の方法です。そこ
- で、各メーカーにご協力いただき、シューズを実際に
- 履いて走って試せる「シューズトライアル」を開催し
- ます。10時に開会式を行った後、14時30…\n\nOfficial: https:
- //www.facebook.com/shoestrial\nEntry (Sports Entry): https://www.sportsent
- ry.ne.jp/event/t/107431\n\nSources: Sports Entry · checked 2 Dec 2026
-URL:https://www.facebook.com/shoestrial
-CATEGORIES:10K\, 5K & Fun Runs,Kanto,Tokyo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0

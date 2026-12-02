@@ -2858,35 +2858,6 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:jr27-a707e2d49292@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:RUN · クリール・シューズトライアル2027 · Tokyo
-LOCATION:江東区有明3-8-35 東京臨海広域防災公園\, 東京都
- 江東区
-DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
-  2027 · Tokyo · 東京都江東区\n\nVenue: 江東区有明3-8-35 東
- 京臨海広域防災公園\nEntry: 8 Oct 2026 – 9 Jan 2027 · open\nFee
- : ¥1\,600\nCapacity: 200人 ※定員になり次第、締め切り\nOrga
- niser: ランニングマガジン・クリール編集部\nAbout: 自分
- に合うシューズを見つけるには、コンクリートの上で
- 自分のペースで走ってみるのが最良の方法です。そこ
- で、各メーカーにご協力いただき、シューズを実際に
- 履いて走って試せる「シューズトライアル」を開催し
- ます。10時に開会式を行った後、14時30…\n\nOfficial: https:
- //www.facebook.com/shoestrial\nEntry (Sports Entry): https://www.sportsent
- ry.ne.jp/event/t/107431\n\nSources: Sports Entry · checked 2 Dec 2026
-URL:https://www.facebook.com/shoestrial
-CATEGORIES:10K\, 5K & Fun Runs,Kanto,Tokyo
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 UID:jr27-3dcad4775f06@japan-running-2027
 DTSTAMP:20261202T060000Z
 DTSTART;VALUE=DATE:20270123

@@ -73,5 +73,5 @@ def main():
         fh.write("[\n"+",\n".join(json.dumps(r,ensure_ascii=False,separators=(',',':')) for r in rows)+"\n]\n")
     print(len(rows),os.path.getsize(S+"/out/site/events.min.json"),os.path.getsize(S+"/out/README.md"))
     json.dump(dict(base=BASE,feeds=rep,meta=meta,months_confirmed=dict(sorted(Counter(int(e['start'][5:7]) for e in R).items())),months_forecast=dict(sorted(Counter(int(e['start'][5:7]) for e in F).items())),
-        prefs=len({e['pref'] for e in R if e['pref']}),training=len(P),hit=hit),open(S+"/page_meta.json","w"),ensure_ascii=False)
+        prefs=len({e['pref'] for e in R if e['pref']}),prefs_all=len({e['pref'] for e in R+F if e['pref']}),training=len(P),hit=hit),open(S+"/page_meta.json","w"),ensure_ascii=False)
 if __name__=="__main__": main()

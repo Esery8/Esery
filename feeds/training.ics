@@ -303,16 +303,16 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:TRAINING · 【走り初め&初詣ラン】京都・東山トレイ
  ルラン21km · Kyoto
-LOCATION:9:30 京阪本線 伏見稲荷駅（ふしみいなりえき） 
- 東口改札前（伏見稲荷側）に着替えて集合（受付9:20～
+LOCATION:府9:30 京阪本線 伏見稲荷駅（ふしみいなりえき）
+  東口改札前（伏見稲荷側）に着替えて集合（受付9:20～
  ）\, 京都府京都市
 DESCRIPTION:TRAINING SESSION · 練習会・講習会\nSat 2 Jan 2027 · Ky
- oto · 京都府京都市\n\nStart: check-in from 09:20\nVenue: 9:30 京
- 阪本線 伏見稲荷駅（ふしみいなりえき） 東口改札前（
- 伏見稲荷側）に着替えて集合（受付9:20～）\nEntry: 3 Nov 2
- 026 – 1 Jan 2027 · open\n\nOfficial: https://www.trailrunrun.com/blog/\
- nEntry (e-moshicom): https://moshicom.com/157577
-URL:https://www.trailrunrun.com/blog/
+ oto · 京都府京都市\n\nStart: check-in from 09:20\nVenue: 府9:30 
+ 京阪本線 伏見稲荷駅（ふしみいなりえき） 東口改札前
+ （伏見稲荷側）に着替えて集合（受付9:20～）\nEntry: 3 No
+ v 2026 – 1 Jan 2027 · open\n\nOfficial: http://www.trailrunrun.com/blog
+ /\nEntry (Sports Entry): https://www.sportsentry.ne.jp/event/t/107711
+URL:http://www.trailrunrun.com/blog/
 CATEGORIES:Training,Kansai,Kyoto
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -601,6 +601,27 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:jr27-f9dea1e91b8d@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:TRAINING · やんちゃ村の初詣マラニック 「京都三弘
+ 法と未めぐり」約25km(集団走) · Kyoto
+LOCATION:JR花園駅前\, 京都府京都市
+DESCRIPTION:TRAINING SESSION · 練習会・講習会\nSun 3 Jan 2027 · Ky
+ oto · 京都府京都市\n\nStart: check-in from 08:30\nVenue: JR花園
+ 駅前\nEntry: 24 Nov – 23 Dec 2026 · open\n\nOfficial: http://kyoto-ya
+ nchamura.com/sub24.html\nEntry (e-moshicom): https://moshicom.com/158755
+URL:http://kyoto-yanchamura.com/sub24.html
+CATEGORIES:Training,Kansai,Kyoto
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:jr27-5854d814c041@japan-running-2027
 DTSTAMP:20261202T060000Z
 DTSTART;VALUE=DATE:20270103
@@ -742,9 +763,9 @@ DESCRIPTION:TRAINING SESSION · 練習会・講習会\nSun 3 Jan 2027 · Os
  大阪急行「千里中央駅」7番バス乗り場に集合（受付8:50
  〜）。 ※千里阪急百貨店側のバスロータリー（阪急バ
  ス千里中央案内所付近…\nEntry: 24 Jul 2026 – 2 Jan 2027 · op
- en\n\nOfficial: https://www.trailrunrun.com/blog/\nEntry (e-moshicom): htt
- ps://moshicom.com/151163
-URL:https://www.trailrunrun.com/blog/
+ en\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Sports Entry): ht
+ tps://www.sportsentry.ne.jp/event/t/106693
+URL:http://www.trailrunrun.com/blog/
 CATEGORIES:Training,Kansai,Osaka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5272,6 +5293,28 @@ DESCRIPTION:TRAINING SESSION · 練習会・講習会\nSat 23 Jan 2027 · T
  ンター地下1F\nEntry: 25 Nov 2026 – 16 Jan 2027 · open\n\nOfficial:
   https://www.joglis.jp/\nEntry (e-moshicom): https://moshicom.com/158830
 URL:https://www.joglis.jp/
+CATEGORIES:Training,Kanto,Tokyo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+LAST-MODIFIED:20261202T060000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jr27-73607b52bdaf@japan-running-2027
+DTSTAMP:20261202T060000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRAINING · クリール・シューズトライアル2027 · Tokyo
+LOCATION:江東区有明3-8-35 東京臨海広域防災公園\, 東京都
+ 江東区
+DESCRIPTION:TRAINING SESSION · 練習会・講習会\nSat 23 Jan 2027 · T
+ okyo · 東京都江東区\n\nVenue: 江東区有明3-8-35 東京臨海広
+ 域防災公園\nEntry: 8 Oct 2026 – 9 Jan 2027 · open\n\nOfficial: htt
+ ps://www.facebook.com/shoestrial\nEntry (Sports Entry): https://www.sports
+ entry.ne.jp/event/t/107431
+URL:https://www.facebook.com/shoestrial
 CATEGORIES:Training,Kanto,Tokyo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

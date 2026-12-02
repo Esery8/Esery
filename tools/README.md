@@ -13,7 +13,7 @@ Run in this order:
 | Forecast input | `runnet_list26.py` | RUNNET races held April–December 2026 |
 | Merge | `assemble.py` | `work/events.json` (calls `load.py`, `build.py`, `forecast.py`) |
 | Feeds | `make_ics.py` | `work/out/*.ics`, `work/out/feeds/`, `work/out/data/` |
-| Page data and README | `make_readme.py` | `work/out/README.md`, `work/out/site/events.min.json` |
+| Page data and README | `make_readme.py` → `make_page.py` | `work/out/README.md`, `work/out/site/` |
 
 What the merge does, in `build.py`:
 

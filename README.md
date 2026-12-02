@@ -1,6 +1,6 @@
 # Japan Running 2027
 
-A subscribable calendar of running events in Japan for the whole of 2027: **939 confirmed races**, plus **823 forecast entries** for races whose 2027 date has not been announced yet. Works in Google Calendar, Apple Calendar, Outlook and anything else that reads iCalendar.
+A subscribable calendar of running events in Japan for the whole of 2027: **935 confirmed races**, plus **823 forecast entries** for races whose 2027 date has not been announced yet. Works in Google Calendar, Apple Calendar, Outlook and anything else that reads iCalendar.
 
 Data checked on 2 Dec 2026. Every entry links back to its official site and entry page.
 
@@ -22,9 +22,9 @@ Each race belongs to exactly one of these eight calendars, so you can subscribe 
 |---|---:|---:|---|---|
 | **Marathon** · フルマラソン | 135 | 254 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fmarathon.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/marathon.ics` |
 | **Half Marathon** · ハーフマラソン | 270 | 490 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fhalf.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/half.ics` |
-| **10K, 5K & Fun Runs** · 10km・5km・ファンラン | 188 | 314 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Froad.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/road.ics` |
+| **10K, 5K & Fun Runs** · 10km・5km・ファンラン | 186 | 311 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Froad.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/road.ics` |
 | **Ultramarathon** · ウルトラマラソン | 31 | 54 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fultra.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/ultra.ics` |
-| **Trail & Mountain** · トレイル・山岳 | 184 | 287 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Ftrail.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/trail.ics` |
+| **Trail & Mountain** · トレイル・山岳 | 182 | 284 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Ftrail.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/trail.ics` |
 | **Ekiden & Relay** · 駅伝・リレーマラソン | 95 | 170 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fekiden.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/ekiden.ics` |
 | **Track, XC & Time Trials** · 記録会・クロスカントリー | 18 | 34 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Ftrack.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/track.ics` |
 | **Elite & Championships** · エリート・選手権 | 18 | 18 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Felite.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/elite.ics` |
@@ -36,9 +36,9 @@ The same confirmed races, split by where they are held.
 | Calendar | Races | Size | Google | Apple / other |
 |---|---:|---:|---|---|
 | **Hokkaido & Tohoku** | 53 | 89 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-hokkaido-tohoku.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-hokkaido-tohoku.ics` |
-| **Kanto** | 361 | 636 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-kanto.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-kanto.ics` |
+| **Kanto** | 360 | 635 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-kanto.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-kanto.ics` |
 | **Chubu** | 147 | 254 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-chubu.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-chubu.ics` |
-| **Kansai** | 181 | 309 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-kansai.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-kansai.ics` |
+| **Kansai** | 178 | 305 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-kansai.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-kansai.ics` |
 | **Chugoku & Shikoku** | 78 | 133 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-chugoku-shikoku.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-chugoku-shikoku.ics` |
 | **Kyushu & Okinawa** | 116 | 194 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fregion-kyushu-okinawa.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/region-kyushu-okinawa.ics` |
 
@@ -47,8 +47,8 @@ The same confirmed races, split by where they are held.
 | Calendar | Entries | Size | Google | Apple / other |
 |---|---:|---:|---|---|
 | **Forecast** · races with no 2027 date yet | 823 | 950 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fforecast.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/forecast.ics` |
-| **Training sessions** · practice runs, course previews, clinics | 492 | 430 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Ftraining.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/training.ics` |
-| **Everything, full detail** · best for Apple Calendar | 939 | 1616 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fall-detailed.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/all-detailed.ics` |
+| **Training sessions** · practice runs, course previews, clinics | 494 | 431 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Ftraining.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/training.ics` |
+| **Everything, full detail** · best for Apple Calendar | 935 | 1610 KB | [Add to Google](https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FEsery8%2FEsery%2Fccr-e09f6f37-p6pwjy%2Ffeeds%2Fall-detailed.ics) | `webcal://raw.githubusercontent.com/Esery8/Esery/ccr-e09f6f37-p6pwjy/feeds/all-detailed.ics` |
 
 ## What an entry looks like
 
@@ -79,9 +79,9 @@ Titles start with a tag you can scan in month view: `FULL`, `HALF`, `30K`, `10K`
 
 ## Coverage
 
-- **2,594 listings** read from nine sources, merged into 939 distinct confirmed races (the same race is often listed on three or four entry sites, and once per entry category).
+- **2,594 listings** read from nine sources, merged into 935 distinct confirmed races (the same race is often listed on three or four entry sites, and once per entry category).
 - Sources: RUNNET, Sports Entry, e-moshicom, LAWSON DO! SPORTS, JTB Sports Station, TrailRunner.jp, the JAAF competition calendar, AIMS and RunDida. Hakone Ekiden was added from its organiser.
-- Confirmed races by month: Jan 288 · Feb 266 · Mar 214 · Apr 84 · May 45 · Jun 21 · Jul 6 · Aug 3 · Sep 3 · Oct 6 · Nov 2 · Dec 1.
+- Confirmed races by month: Jan 284 · Feb 266 · Mar 214 · Apr 84 · May 45 · Jun 21 · Jul 6 · Aug 3 · Sep 3 · Oct 6 · Nov 2 · Dec 1.
 - **Why the second half looks thin.** As of 2 Dec 2026 most races from July onward have not published a 2027 date. The Forecast calendar fills that gap: it takes 823 races held between April and December 2026 that have no 2027 listing yet and places each on the day its usual pattern predicts (same weekend of the month, or the same public holiday). Tested against 84 races that have already announced, that rule was right 81% of the time and otherwise off by a week or so. Forecast entries are marked tentative and say so in the first line.
 - Not included: walking-only events, virtual runs, triathlon and cycling, general track and field meets, races held outside Japan, and events whose organisers have not listed them on any of the sources above. No calendar of this kind can be complete; small local races announced only on a town website will be missing.
 

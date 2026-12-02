@@ -237,31 +237,6 @@ X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
-UID:jr27-74636ced474b@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:TRAIL · 【走り初め&初詣ラン】京都・東山トレイル
- ラン21km · Kyoto
-LOCATION:府9:30 京阪本線 伏見稲荷駅（ふしみいなりえき）
-  東口改札前（伏見稲荷側）に着替えて集合（受付9:20～
- ）\, 京都府
-DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSat 2 Jan 2027 · Ky
- oto · 京都府\n\nDistances: 21.0975 km\nVenue: 府9:30 京阪本線 伏
- 見稲荷駅（ふしみいなりえき） 東口改札前（伏見稲荷
- 側）に着替えて集合（受付9:20～）\nEntry: 3 Nov – 28 Dec 20
- 26 · open\n\nOfficial: http://www.trailrunrun.com/blog/\nEntry (Sports En
- try): https://www.sportsentry.ne.jp/event/t/107711
-URL:http://www.trailrunrun.com/blog/
-CATEGORIES:Trail & Mountain,Kansai,Kyoto
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
 UID:jr27-c571939f7c54@japan-running-2027
 DTSTAMP:20261202T060000Z
 DTSTART;VALUE=DATE:20270103
@@ -277,54 +252,6 @@ DESCRIPTION:MARATHON · フルマラソン\nSun 3 Jan 2027 · Tokyo · 東
  /event/t/107570
 URL:https://athmico.jp/item/gp2701
 CATEGORIES:Marathon,Kanto,Tokyo
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:jr27-521f80c747e5@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:30K · やんちゃ村の初詣マラニック 「京都三弘法
- と未めぐり」約25km(集団走) · Kyoto
-LOCATION:JR花園駅前\, 京都府京都市
-DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSun 3 Jan 
- 2027 · Kyoto · 京都府京都市\n\nDistances: 25 km\nStart: check-in f
- rom 08:30\nVenue: JR花園駅前\nEntry: 24 Nov – 23 Dec 2026 · open\n\
- nOfficial: http://kyoto-yanchamura.com/sub24.html\nEntry (e-moshicom): htt
- ps://moshicom.com/158755
-URL:http://kyoto-yanchamura.com/sub24.html
-CATEGORIES:10K\, 5K & Fun Runs,Kansai,Kyoto
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:jr27-37caaa24f5fb@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:TRAIL · 新春初詣トレイルラン16km|箕面・走り初め&
- 目標宣言 · Osaka
-LOCATION:8:50 北大阪急行「千里中央駅」7番バス乗り場に集
- 合（受付8:50〜）。 ※千里阪急百貨店側のバスロータリ
- ー（阪急バ…\, 大阪府
-DESCRIPTION:TRAIL & MOUNTAIN · トレイル・山岳\nSun 3 Jan 2027 · Os
- aka · 大阪府\n\nDistances: 16 km\nVenue: 8:50 北大阪急行「千里
- 中央駅」7番バス乗り場に集合（受付8:50〜）。 ※千里
- 阪急百貨店側のバスロータリー（阪急バス千里中央案
- 内所付近…\nEntry: 31 Jul – 29 Dec 2026 · open\n\nOfficial: http:/
- /www.trailrunrun.com/blog/\nEntry (Sports Entry): https://www.sportsentry.
- ne.jp/event/t/106693
-URL:http://www.trailrunrun.com/blog/
-CATEGORIES:Trail & Mountain,Kansai,Osaka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
@@ -4099,28 +4026,6 @@ DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
  Sports Entry): https://www.sportsentry.ne.jp/event/t/107534
 URL:http://www.kamakurun.jp/tochigiken-getsurei
 CATEGORIES:10K\, 5K & Fun Runs,Kanto,Tochigi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-LAST-MODIFIED:20261202T060000Z
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-UID:jr27-a707e2d49292@japan-running-2027
-DTSTAMP:20261202T060000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:RUN · クリール・シューズトライアル2027 · Tokyo
-LOCATION:江東区有明3-8-35 東京臨海広域防災公園\, 東京都
- 江東区
-DESCRIPTION:10K\, 5K & FUN RUNS · 10km・5km・ファンラン\nSat 23 Jan
-  2027 · Tokyo · 東京都江東区\n\nVenue: 江東区有明3-8-35 東
- 京臨海広域防災公園\nEntry: 8 Oct 2026 – 9 Jan 2027 · open\n\nO
- fficial: https://www.facebook.com/shoestrial\nEntry (Sports Entry): https:
- //www.sportsentry.ne.jp/event/t/107431
-URL:https://www.facebook.com/shoestrial
-CATEGORIES:10K\, 5K & Fun Runs,Kanto,Tokyo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
